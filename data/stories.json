@@ -1,1 +1,252 @@
-{"stories":[{"date":"2026-12-13","issue":1,"reveal":{"concept":"非遍歷性","explanation":["這個概念叫非遍歷性，也叫遍歷性破缺。它來自統計力學和隨機過程，近年也被用來重新理解經濟與投資決策。","一個系統如果具有遍歷性，那麼一個人沿著一條路徑走很久得到的時間平均，會等於許多人同時經歷一次得到的整體平均。但故事中的財富增長不滿足這一點。","從整體來看，每擲一次的平均倍率是（1.5＋0.6）÷2＝1.05，所以一千個人各擲一次，平均財富增加百分之五。可是同一個人連續擲時，財富是相乘的：一次正面加一次反面，1.5×0.6＝0.9。即使正反面次數完全相同，每兩次仍損失百分之十。洛文十次正面、十次反面，最後得到 100×0.9^10，約等於三十五。","他的典型長期增長率不是每輪增加百分之五，而是每輪約減少百分之五。平均值沒有算錯，錯的是把整體平均當成了個人長期必然經歷的結果。"],"field":"統計力學 · 隨機過程 · 遍歷性經濟學","limits":["這並不表示期望值沒有用。保險公司、賭場或能同時進行大量獨立實驗的機構，確實比較接近「一千名騎士」的處境；但個人和公司通常只有一條時間線，還會遇到無法重來的破產點。嚴格來說，故事裡對數財富的增量是平穩的，不遍歷的是財富本身的平均增長。"],"mapping":[{"from":"一千名騎士各擲一次","to":"整體平均，也叫系綜平均"},{"from":"洛文連續擲二十年","to":"單一個體實際經歷的時間路徑"},{"from":"極少數騎士富可敵國","to":"平均值被右尾的極端幸運者拉高"},{"from":"十次正面、十次反面仍然變窮","to":"百分比漲跌並不對稱；跌百分之四十後，需要漲約百分之六十七才能回到原點"},{"from":"每年押上全部家產","to":"過大的風險暴露；期望值為正的機會，押得太大，長期仍可能走向破產"}],"sources":[{"label":"Peters (2019), The ergodicity problem in economics, Nature Physics","url":"https://www.nature.com/articles/s41567-019-0732-0"}],"takeaway":"面對乘法型風險時，真正重要的不只是「平均會不會賺」，還包括：沿著我實際會活過的那條路徑走下去，我能不能活到最後？"},"story":["海島王國的神殿裡，有一枚聖幣。","每年豐收祭，任何人都可以把自己的錢袋放到祭壇上，擲一次聖幣。正面朝上，袋裡的錢變成原來的一倍半；反面朝上，只剩下原來的六成。","第一年，國王讓一千名騎士各帶一百枚金幣參加。結果約五百人得到一百五十枚，另外五百人只剩六十枚。老賬房把所有人的錢加起來，算出平均每人有一百零五枚。","祭司站在祭壇前宣布：「聖幣每年帶來百分之五的祝福。」","年輕騎士洛文聽了，心想：如果我每年都參加，二十年後，我的一百枚金幣就會變成兩百六十五枚。於是他年年把全部家產放上祭壇。","有些年份，他贏；有些年份，他輸。二十年過去，他一共擲出十次正面、十次反面，堪稱絕對公平。","可是他的錢袋裡，只剩下三十五枚金幣。","洛文衝進神殿，指著祭司說：「你騙人！正反面各十次，我為什麼會變窮？」","祭司沒有回答，只是讓老賬房帶他去看當年的其他騎士。","洛文發現，凡是年年把全部家產押上的人，大多數都變窮了。只有極少數幸運兒連續擲出正面，富得可以買下半個王國。把所有人的財富平均計算，平均數確實比二十年前更高，甚至接近祭司承諾的數字。","「所以祭司沒有說謊？」洛文問。","老賬房搖頭：「他說的是一千個人共同經歷的一年。你活的，卻是一個人連續經歷的二十年。這兩件事，看起來一樣，其實完全不同。」","洛文望著自己僅剩的三十五枚金幣，終於明白：他無法用平行世界裡其他自己的好運，來平均掉自己這一生的結果。"],"subtitle":"一千個人的一年，和一個人的二十年","title":"聖幣"}]}
+{
+  "stories": [
+    {
+      "date": "2026-12-13",
+      "issue": 1,
+      "reveal": {
+        "concept": "非遍歷性",
+        "explanation": [
+          "這個概念叫非遍歷性，也叫遍歷性破缺。它來自統計力學和隨機過程，近年也被用來重新理解經濟與投資決策。",
+          "一個系統如果具有遍歷性，那麼一個人沿著一條路徑走很久得到的時間平均，會等於許多人同時經歷一次得到的整體平均。但故事中的財富增長不滿足這一點。",
+          "從整體來看，每擲一次的平均倍率是（1.5＋0.6）÷2＝1.05，所以一千個人各擲一次，平均財富增加百分之五。可是同一個人連續擲時，財富是相乘的：一次正面加一次反面，1.5×0.6＝0.9。即使正反面次數完全相同，每兩次仍損失百分之十。洛文十次正面、十次反面，最後得到 100×0.9^10，約等於三十五。",
+          "他的典型長期增長率不是每輪增加百分之五，而是每輪約減少百分之五。平均值沒有算錯，錯的是把整體平均當成了個人長期必然經歷的結果。"
+        ],
+        "field": "統計力學 · 隨機過程 · 遍歷性經濟學",
+        "limits": [
+          "這並不表示期望值沒有用。保險公司、賭場或能同時進行大量獨立實驗的機構，確實比較接近「一千名騎士」的處境；但個人和公司通常只有一條時間線，還會遇到無法重來的破產點。嚴格來說，故事裡對數財富的增量是平穩的，不遍歷的是財富本身的平均增長。"
+        ],
+        "mapping": [
+          {
+            "from": "一千名騎士各擲一次",
+            "to": "整體平均，也叫系綜平均"
+          },
+          {
+            "from": "洛文連續擲二十年",
+            "to": "單一個體實際經歷的時間路徑"
+          },
+          {
+            "from": "極少數騎士富可敵國",
+            "to": "平均值被右尾的極端幸運者拉高"
+          },
+          {
+            "from": "十次正面、十次反面仍然變窮",
+            "to": "百分比漲跌並不對稱；跌百分之四十後，需要漲約百分之六十七才能回到原點"
+          },
+          {
+            "from": "每年押上全部家產",
+            "to": "過大的風險暴露；期望值為正的機會，押得太大，長期仍可能走向破產"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Peters (2019), The ergodicity problem in economics, Nature Physics",
+            "url": "https://www.nature.com/articles/s41567-019-0732-0"
+          }
+        ],
+        "takeaway": "面對乘法型風險時，真正重要的不只是「平均會不會賺」，還包括：沿著我實際會活過的那條路徑走下去，我能不能活到最後？"
+      },
+      "story": [
+        "海島王國的神殿裡，有一枚聖幣。",
+        "每年豐收祭，任何人都可以把自己的錢袋放到祭壇上，擲一次聖幣。正面朝上，袋裡的錢變成原來的一倍半；反面朝上，只剩下原來的六成。",
+        "第一年，國王讓一千名騎士各帶一百枚金幣參加。結果約五百人得到一百五十枚，另外五百人只剩六十枚。老賬房把所有人的錢加起來，算出平均每人有一百零五枚。",
+        "祭司站在祭壇前宣布：「聖幣每年帶來百分之五的祝福。」",
+        "年輕騎士洛文聽了，心想：如果我每年都參加，二十年後，我的一百枚金幣就會變成兩百六十五枚。於是他年年把全部家產放上祭壇。",
+        "有些年份，他贏；有些年份，他輸。二十年過去，他一共擲出十次正面、十次反面，堪稱絕對公平。",
+        "可是他的錢袋裡，只剩下三十五枚金幣。",
+        "洛文衝進神殿，指著祭司說：「你騙人！正反面各十次，我為什麼會變窮？」",
+        "祭司沒有回答，只是讓老賬房帶他去看當年的其他騎士。",
+        "洛文發現，凡是年年把全部家產押上的人，大多數都變窮了。只有極少數幸運兒連續擲出正面，富得可以買下半個王國。把所有人的財富平均計算，平均數確實比二十年前更高，甚至接近祭司承諾的數字。",
+        "「所以祭司沒有說謊？」洛文問。",
+        "老賬房搖頭：「他說的是一千個人共同經歷的一年。你活的，卻是一個人連續經歷的二十年。這兩件事，看起來一樣，其實完全不同。」",
+        "洛文望著自己僅剩的三十五枚金幣，終於明白：他無法用平行世界裡其他自己的好運，來平均掉自己這一生的結果。"
+      ],
+      "subtitle": "一千個人的一年，和一個人的二十年",
+      "title": "聖幣",
+      "i18n": {
+        "zh": {
+          "title": "聖幣",
+          "subtitle": "一千個人的一年，和一個人的二十年",
+          "story": [
+            "海島王國的神殿裡，有一枚聖幣。",
+            "每年豐收祭，任何人都可以把自己的錢袋放到祭壇上，擲一次聖幣。正面朝上，袋裡的錢變成原來的一倍半；反面朝上，只剩下原來的六成。",
+            "第一年，國王讓一千名騎士各帶一百枚金幣參加。結果約五百人得到一百五十枚，另外五百人只剩六十枚。老賬房把所有人的錢加起來，算出平均每人有一百零五枚。",
+            "祭司站在祭壇前宣布：「聖幣每年帶來百分之五的祝福。」",
+            "年輕騎士洛文聽了，心想：如果我每年都參加，二十年後，我的一百枚金幣就會變成兩百六十五枚。於是他年年把全部家產放上祭壇。",
+            "有些年份，他贏；有些年份，他輸。二十年過去，他一共擲出十次正面、十次反面，堪稱絕對公平。",
+            "可是他的錢袋裡，只剩下三十五枚金幣。",
+            "洛文衝進神殿，指著祭司說：「你騙人！正反面各十次，我為什麼會變窮？」",
+            "祭司沒有回答，只是讓老賬房帶他去看當年的其他騎士。",
+            "洛文發現，凡是年年把全部家產押上的人，大多數都變窮了。只有極少數幸運兒連續擲出正面，富得可以買下半個王國。把所有人的財富平均計算，平均數確實比二十年前更高，甚至接近祭司承諾的數字。",
+            "「所以祭司沒有說謊？」洛文問。",
+            "老賬房搖頭：「他說的是一千個人共同經歷的一年。你活的，卻是一個人連續經歷的二十年。這兩件事，看起來一樣，其實完全不同。」",
+            "洛文望著自己僅剩的三十五枚金幣，終於明白：他無法用平行世界裡其他自己的好運，來平均掉自己這一生的結果。"
+          ],
+          "reveal": {
+            "concept": "非遍歷性",
+            "explanation": [
+              "這個概念叫非遍歷性，也叫遍歷性破缺。它來自統計力學和隨機過程，近年也被用來重新理解經濟與投資決策。",
+              "一個系統如果具有遍歷性，那麼一個人沿著一條路徑走很久得到的時間平均，會等於許多人同時經歷一次得到的整體平均。但故事中的財富增長不滿足這一點。",
+              "從整體來看，每擲一次的平均倍率是（1.5＋0.6）÷2＝1.05，所以一千個人各擲一次，平均財富增加百分之五。可是同一個人連續擲時，財富是相乘的：一次正面加一次反面，1.5×0.6＝0.9。即使正反面次數完全相同，每兩次仍損失百分之十。洛文十次正面、十次反面，最後得到 100×0.9^10，約等於三十五。",
+              "他的典型長期增長率不是每輪增加百分之五，而是每輪約減少百分之五。平均值沒有算錯，錯的是把整體平均當成了個人長期必然經歷的結果。"
+            ],
+            "field": "統計力學 · 隨機過程 · 遍歷性經濟學",
+            "limits": [
+              "這並不表示期望值沒有用。保險公司、賭場或能同時進行大量獨立實驗的機構，確實比較接近「一千名騎士」的處境；但個人和公司通常只有一條時間線，還會遇到無法重來的破產點。嚴格來說，故事裡對數財富的增量是平穩的，不遍歷的是財富本身的平均增長。"
+            ],
+            "mapping": [
+              {
+                "from": "一千名騎士各擲一次",
+                "to": "整體平均，也叫系綜平均"
+              },
+              {
+                "from": "洛文連續擲二十年",
+                "to": "單一個體實際經歷的時間路徑"
+              },
+              {
+                "from": "極少數騎士富可敵國",
+                "to": "平均值被右尾的極端幸運者拉高"
+              },
+              {
+                "from": "十次正面、十次反面仍然變窮",
+                "to": "百分比漲跌並不對稱；跌百分之四十後，需要漲約百分之六十七才能回到原點"
+              },
+              {
+                "from": "每年押上全部家產",
+                "to": "過大的風險暴露；期望值為正的機會，押得太大，長期仍可能走向破產"
+              }
+            ],
+            "sources": [
+              {
+                "label": "Peters (2019), The ergodicity problem in economics, Nature Physics",
+                "url": "https://www.nature.com/articles/s41567-019-0732-0"
+              }
+            ],
+            "takeaway": "面對乘法型風險時，真正重要的不只是「平均會不會賺」，還包括：沿著我實際會活過的那條路徑走下去，我能不能活到最後？"
+          }
+        },
+        "en": {
+          "title": "The Sacred Coin",
+          "subtitle": "One year for a thousand people, and twenty years for one",
+          "story": [
+            "In the temple of an island kingdom there was a sacred coin.",
+            "Every year at the harvest festival, anyone could place their purse on the altar and toss the coin once. Heads, and the money in the purse became one and a half times what it was. Tails, and only six-tenths of it remained.",
+            "In the first year, the king sent a thousand knights, each carrying a hundred gold coins. About five hundred of them received a hundred and fifty; the other five hundred were left with sixty. The old accountant added up everyone's money and found that, on average, each knight had a hundred and five coins.",
+            "The priest stood before the altar and announced: “The sacred coin brings a blessing of five percent every year.”",
+            "A young knight named Rowan heard this and thought: if I take part every year, then after twenty years my hundred coins will have become two hundred and sixty-five. So year after year he placed his entire fortune on the altar.",
+            "Some years he won; some years he lost. Twenty years passed, and he had tossed ten heads and ten tails — perfectly fair.",
+            "Yet in his purse there were only thirty-five gold coins left.",
+            "Rowan stormed into the temple and pointed at the priest. “You lied! Ten heads and ten tails — why am I poorer?”",
+            "The priest said nothing. He simply had the old accountant take Rowan to see the other knights from that first year.",
+            "Rowan discovered that most of those who had staked their whole fortune year after year had grown poor. Only a very few lucky ones had tossed head after head and become rich enough to buy half the kingdom. When everyone's wealth was averaged together, the average was indeed higher than twenty years before — close, even, to what the priest had promised.",
+            "“So the priest did not lie?” Rowan asked.",
+            "The old accountant shook his head. “What he described was one year shared by a thousand people. What you lived was twenty years endured by one person. The two look the same. They are entirely different.”",
+            "Rowan looked at his remaining thirty-five coins and finally understood: he could not average away the outcome of his own life with the good luck of his other selves in parallel worlds."
+          ],
+          "reveal": {
+            "concept": "Non-ergodicity",
+            "field": "Statistical mechanics · Stochastic processes · Ergodicity economics",
+            "explanation": [
+              "This concept is called non-ergodicity, or ergodicity breaking. It comes from statistical mechanics and stochastic processes, and in recent years it has also been used to rethink decisions in economics and investing.",
+              "If a system is ergodic, the time average obtained by one person travelling along a single path for a long time equals the ensemble average obtained by many people experiencing it once at the same time. The growth of wealth in this story does not satisfy that condition.",
+              "Across the whole group, the average multiplier per toss is (1.5 + 0.6) ÷ 2 = 1.05, so a thousand people tossing once each gain five percent on average. But when the same person tosses repeatedly, wealth multiplies: one head and one tail give 1.5 × 0.6 = 0.9. Even with exactly as many heads as tails, every pair of tosses loses ten percent. Rowan's ten heads and ten tails leave him with 100 × 0.9^10, which is about thirty-five.",
+              "His typical long-run growth rate is not a gain of five percent per round, but a loss of about five percent per round. The average was not miscalculated. The mistake was treating the ensemble average as the outcome an individual will necessarily live through over time."
+            ],
+            "mapping": [
+              {
+                "from": "A thousand knights tossing once each",
+                "to": "The ensemble average"
+              },
+              {
+                "from": "Rowan tossing for twenty years in a row",
+                "to": "The single time path an individual actually lives through"
+              },
+              {
+                "from": "The very few knights rich enough to buy half the kingdom",
+                "to": "The mean being pulled up by the extreme winners in the right tail"
+              },
+              {
+                "from": "Ten heads and ten tails, yet poorer",
+                "to": "Percentage gains and losses are not symmetric: after losing forty percent, you need a gain of about sixty-seven percent just to get back to where you started"
+              },
+              {
+                "from": "Staking his entire fortune every year",
+                "to": "Excessive risk exposure: an opportunity with positive expected value can still ruin you in the long run if you bet too much of what you have"
+              }
+            ],
+            "limits": [
+              "This does not mean expected value is useless. An insurer, a casino, or any institution that can run many independent trials at once really is closer to the position of the thousand knights. But an individual, or a company, usually has only one timeline, and along it there are points of ruin from which there is no coming back. Strictly speaking, the increments of log-wealth in this story are stationary; what is non-ergodic is the average growth of wealth itself."
+            ],
+            "takeaway": "When risk multiplies, what matters is not only whether you gain on average, but whether you can survive the one path you will actually live.",
+            "sources": [
+              {
+                "label": "Peters (2019), The ergodicity problem in economics, Nature Physics",
+                "url": "https://www.nature.com/articles/s41567-019-0732-0"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "title": "聖なるコイン",
+          "subtitle": "千人の一年と、一人の二十年",
+          "story": [
+            "島の王国の神殿に、一枚の聖なるコインがあった。",
+            "毎年の収穫祭には、誰でも自分の財布を祭壇に置き、コインを一度投げることができた。表が出れば財布の中身は一・五倍になり、裏が出れば元の六割だけが残った。",
+            "最初の年、王は千人の騎士を参加させた。一人ひとりが金貨百枚を持っていた。約五百人が百五十枚を受け取り、残りの五百人は六十枚だけが残った。老会計係が全員の金を合計すると、平均して一人あたり百五枚だった。",
+            "祭司は祭壇の前に立ち、宣言した。「聖なるコインは毎年五パーセントの祝福をもたらす」。",
+            "若い騎士ローワンはそれを聞いて考えた。毎年参加すれば、二十年後には百枚が二百六十五枚になる。そこで彼は毎年、全財産を祭壇に置いた。",
+            "勝つ年もあれば、負ける年もあった。二十年が過ぎ、彼は表を十回、裏を十回出した。まったく公平だった。",
+            "しかし財布の中には、金貨が三十五枚しか残っていなかった。",
+            "ローワンは神殿に駆け込み、祭司を指さして言った。「嘘をついたな！　表も裏も十回ずつなのに、なぜ貧しくなるんだ？」",
+            "祭司は何も答えず、老会計係に、最初の年の他の騎士たちを見せてくるよう言った。",
+            "ローワンは気づいた。毎年全財産を賭け続けた者のほとんどが貧しくなっていた。表を出し続けたごく少数の幸運な者だけが、王国の半分を買えるほど裕福になっていた。全員の富を平均すると、その平均は確かに二十年前より高く、祭司の約束した数字に近かった。",
+            "「では祭司は嘘をついていなかったのか？」とローワンは尋ねた。",
+            "老会計係は首を振った。「あれは千人が共有した一年の話だ。お前が生きてきたのは、一人が続けて経験した二十年だ。二つは同じに見えて、まったく違う」。",
+            "ローワンは残った三十五枚を見つめ、ようやく理解した。並行世界にいる別の自分の幸運で、自分の人生の結果を平均して消すことはできないのだと。"
+          ],
+          "reveal": {
+            "concept": "非エルゴード性",
+            "field": "統計力学 · 確率過程 · エルゴード経済学",
+            "explanation": [
+              "この概念は非エルゴード性、あるいはエルゴード性の破れと呼ばれる。統計力学と確率過程に由来し、近年では経済や投資の意思決定を捉え直すためにも使われている。",
+              "系がエルゴード的であれば、一人が一つの経路を長くたどって得る時間平均は、多くの人が同時に一度ずつ経験して得る集団平均（アンサンブル平均）と一致する。しかし物語における富の成長は、この条件を満たさない。",
+              "集団全体で見れば、一回あたりの平均倍率は（1.5＋0.6）÷2＝1.05であり、千人が一度ずつ投げれば平均で五パーセント増える。しかし同じ一人が繰り返し投げると、富は掛け算になる。表一回と裏一回で1.5×0.6＝0.9。表と裏の回数がまったく同じでも、二回ごとに一割ずつ減っていく。ローワンの表十回・裏十回では、100×0.9^10、およそ三十五になる。",
+              "彼の典型的な長期成長率は、一回あたり五パーセントの増加ではなく、およそ五パーセントの減少である。平均の計算が間違っていたのではない。集団平均を、個人が時間の中で必然的に経験する結果だと取り違えたことが誤りだった。"
+            ],
+            "mapping": [
+              {
+                "from": "千人の騎士が一度ずつ投げる",
+                "to": "集団平均（アンサンブル平均）"
+              },
+              {
+                "from": "ローワンが二十年続けて投げる",
+                "to": "個人が実際に生きる一つの時間経路"
+              },
+              {
+                "from": "王国の半分を買えるほど裕福なごく少数の騎士",
+                "to": "右側の裾にいる極端な勝者によって平均が引き上げられること"
+              },
+              {
+                "from": "表も裏も十回ずつなのに貧しくなる",
+                "to": "パーセントの増減は対称ではない。四割失ったあと元に戻るには、約六十七パーセントの増加が必要になる"
+              },
+              {
+                "from": "毎年全財産を賭ける",
+                "to": "過大なリスクへの露出。期待値が正の機会でも、賭ける割合が大きすぎれば長期的には破滅しうる"
+              }
+            ],
+            "limits": [
+              "だからといって期待値が無用なわけではない。保険会社やカジノ、あるいは多くの独立した試行を同時に実行できる組織は、確かに「千人の騎士」に近い立場にある。しかし個人や企業には通常、時間の流れが一つしかなく、その途上には二度と戻れない破滅の地点がある。厳密に言えば、物語における対数富の増分は定常であり、非エルゴードなのは富そのものの平均成長である。"
+            ],
+            "takeaway": "リスクが掛け算で効くとき、大切なのは「平均して得をするか」だけではない。実際に生きる一つの経路の終わりまで、生き残れるかどうかである。",
+            "sources": [
+              {
+                "label": "Peters (2019), The ergodicity problem in economics, Nature Physics",
+                "url": "https://www.nature.com/articles/s41567-019-0732-0"
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

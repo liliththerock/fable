@@ -10,7 +10,7 @@
 
 ## 寫作
 
-- 繁體中文，標準普通話語法，不用粵語白話。
+- 三語同步產出：繁體中文（zh，標準普通話語法，不用粵語白話）、英文（en）、日文（ja）。三個版本內容對等，不是逐字直譯，要各自讀起來像母語寫作；標題、副標題、故事、揭曉區全部翻譯。
 - 寓言先行：標題和開頭不得洩露概念名稱，也不要用概念的關鍵詞做標題。
 - 故事長度約六百到一千字，有具體人物和情節，隱喻結構要與概念的機制一一對應，而不是只借一個表面比喻。
 - 盡量到故事快結束時，才讓讀者意識到講的是什麼；最後一兩段可以出現點題句，但概念名稱留到揭曉區。
@@ -25,23 +25,22 @@
 {
   "issue": 2,
   "date": "2026-12-14",
-  "title": "故事標題",
-  "subtitle": "一句副標題，不洩露答案",
-  "story": ["第一段", "第二段"],
-  "reveal": {
-    "concept": "概念名稱",
-    "field": "領域 · 子領域",
-    "explanation": ["解釋段落"],
-    "mapping": [{"from": "故事元素", "to": "概念對應"}],
-    "limits": ["隱喻的邊界"],
-    "takeaway": "一句話帶走",
-    "sources": [{"label": "來源名稱", "url": "https://..."}]
+  "title": "中文標題（與 i18n.zh.title 相同，供 RSS 與舊版讀取）",
+  "subtitle": "中文副標題",
+  "story": ["中文段落"],
+  "reveal": { "concept": "中文概念名稱" },
+  "i18n": {
+    "zh": {"title": "…", "subtitle": "…", "story": ["…"], "reveal": {"concept": "…", "field": "…", "explanation": ["…"], "mapping": [{"from": "…", "to": "…"}], "limits": ["…"], "takeaway": "…", "sources": [{"label": "…", "url": "https://..."}]}},
+    "en": {"title": "…", "subtitle": "…", "story": ["…"], "reveal": {"concept": "…", "field": "…", "explanation": ["…"], "mapping": [{"from": "…", "to": "…"}], "limits": ["…"], "takeaway": "…", "sources": [{"label": "…", "url": "https://..."}]}},
+    "ja": {"title": "…", "subtitle": "…", "story": ["…"], "reveal": {"concept": "…", "field": "…", "explanation": ["…"], "mapping": [{"from": "…", "to": "…"}], "limits": ["…"], "takeaway": "…", "sources": [{"label": "…", "url": "https://..."}]}}
   }
 }
 ```
 
+網站按讀者瀏覽器語言自動選 zh / en / ja（其他語言用 en），讀者也可手動切換；三個語言版本缺一不可。
+
 - `issue` 遞增，`date` 是香港時間的發布日期。
-- 同步在 `feed.xml` 最前面加一個 `<item>`（標題用故事標題，不要洩露概念）。
+- 同步在 `feed.xml` 最前面加一個 `<item>`（標題用中文故事標題，不要洩露概念）。
 
 ## 發布
 
