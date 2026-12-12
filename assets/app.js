@@ -18,6 +18,15 @@
       archive: "往日寓言",
       titleSuffix: " — Fable",
       quote: function (t) { return "《" + t + "》"; },
+      guessPrompt: "先猜一猜：這個故事講的是哪個概念？",
+      guessRight: "猜中了。",
+      guessWrong: "沒猜中，答案在下面。",
+      quizTitle: "想一想",
+      quizRight: "答對了。",
+      quizWrong: "再想想，解釋在下面。",
+      share: "生成分享卡",
+      shareHint: "你猜到它在講什麼嗎？",
+      stats: function (total, right) { return "你猜過 " + total + " 則，猜中 " + right + " 則。"; },
       meta: "每天一則寓言故事，間接講清一個研究生水平的概念。故事結束後才揭曉答案，並對照每一個隱喻。"
     },
     en: {
@@ -35,6 +44,15 @@
       archive: "Past fables",
       titleSuffix: " — Fable",
       quote: function (t) { return "“" + t + "”"; },
+      guessPrompt: "Take a guess first: which concept is this story about?",
+      guessRight: "You got it.",
+      guessWrong: "Not quite. The answer is below.",
+      quizTitle: "Think it over",
+      quizRight: "Correct.",
+      quizWrong: "Not quite. The explanation is below.",
+      share: "Make a share card",
+      shareHint: "Can you guess what it is about?",
+      stats: function (total, right) { return "You have guessed " + total + " fables and got " + right + " right."; },
       meta: "One fable a day that quietly explains a postgraduate-level concept. The answer is revealed only at the end, with every metaphor mapped."
     },
     ja: {
@@ -52,6 +70,15 @@
       archive: "これまでの寓話",
       titleSuffix: " — Fable",
       quote: function (t) { return "『" + t + "』"; },
+      guessPrompt: "まず当ててみてください。この物語はどの概念の話でしょう？",
+      guessRight: "正解です。",
+      guessWrong: "残念。答えは下にあります。",
+      quizTitle: "考えてみよう",
+      quizRight: "正解です。",
+      quizWrong: "もう一度。解説は下にあります。",
+      share: "シェアカードを作る",
+      shareHint: "何についての話か分かりますか？",
+      stats: function (total, right) { return "これまで" + total + "話を予想し、" + right + "話正解しました。"; },
       meta: "毎日ひとつの寓話で、大学院レベルの概念を静かに解き明かします。答えは最後に明かされ、比喩の対応も示されます。"
     }
   };
@@ -163,6 +190,23 @@
         "<span class=\"date\">" + esc(s.date) + "</span></a></li>";
     }).join("");
 
+    var guessHtml = "";
+    if (story.guess && story.guess.options) {
+      guessHtml = "<div class=\"guess-box\" id=\"guess-box\"><p class=\"guess-prompt\">" + esc(ui.guessPrompt) + "</p>" +
+        story.guess.options.map(function (o, i) {
+          return "<button class=\"guess-option\" type=\"button\" data-idx=\"" + i + "\">" + esc(o) + "</button>";
+        }).join("") +
+        "<p class=\"guess-result\" id=\"guess-result\" hidden></p></div>";
+    }
+    var quizHtml = "";
+    if (story.quiz && story.quiz.options) {
+      quizHtml = "<div class=\"quiz-box\"><h3>" + esc(ui.quizTitle) + "</h3><p>" + esc(story.quiz.question) + "</p>" +
+        story.quiz.options.map(function (o, i) {
+          return "<button class=\"quiz-option\" type=\"button\" data-idx=\"" + i + "\">" + esc(o) + "</button>";
+        }).join("") +
+        "<p class=\"quiz-result\" id=\"quiz-result\" hidden></p></div>";
+    }
+
     app.innerHTML =
       "<article>" +
         "<div class=\"issue-meta\"><span>" + esc(ui.issue(raw.issue)) + "</span>" +
@@ -172,7 +216,7 @@
         "<div class=\"story-body\">" + paragraphs(story.story) + "</div>" +
         "<p class=\"story-end\">◆ ◆ ◆</p>" +
         "<section class=\"reveal-box\" id=\"reveal-box\">" +
-          "<p class=\"reveal-prompt\">" + esc(ui.revealPrompt) + "</p>" +
+          "<p class=\"reveal-prompt\">" + esc(ui.revealPrompt) + "</p>" + guessHtml +
           "<button class=\"reveal-button\" id=\"reveal-btn\" type=\"button\">" + esc(ui.revealButton) + "</button>" +
           "<div id=\"reveal-content\" hidden>" +
             "<h2 class=\"concept-name\">" + esc(story.reveal.concept) + "</h2>" +
@@ -182,7 +226,9 @@
               (story.reveal.limits ? "<h3>" + esc(ui.limits) + "</h3>" + paragraphs(story.reveal.limits) : "") +
             "</div>" +
             (story.reveal.takeaway ? "<div class=\"takeaway\">" + esc(story.reveal.takeaway) + "</div>" : "") +
+            quizHtml +
             (sources ? "<p class=\"sources\">" + esc(ui.sources) + sources + "</p>" : "") +
+            "<p class=\"share-row\"><button class=\"share-button\" id=\"share-btn\" type=\"button\">" + esc(ui.share) + "</button></p>" +
           "</div>" +
         "</section>" +
         "<nav class=\"pager\">" +
@@ -202,7 +248,108 @@
       content.scrollIntoView({ behavior: "smooth", block: "start" });
     });
 
+    document.querySelectorAll(".guess-option").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var idx = Number(b.getAttribute("data-idx"));
+        var right = idx === story.guess.answer;
+        document.querySelectorAll(".guess-option").forEach(function (x) {
+          x.disabled = true;
+          if (Number(x.getAttribute("data-idx")) === story.guess.answer) x.classList.add("correct");
+          else if (x === b) x.classList.add("wrong");
+        });
+        var total = 0, hits = 0;
+        try {
+          var seen = JSON.parse(window.localStorage.getItem("fable-guesses") || "{}");
+          if (!(raw.date in seen)) {
+            seen[raw.date] = right ? 1 : 0;
+            window.localStorage.setItem("fable-guesses", JSON.stringify(seen));
+          }
+          total = Object.keys(seen).length;
+          hits = Object.values(seen).reduce(function (a, v) { return a + v; }, 0);
+        } catch (e) { /* ignore */ }
+        var res = document.getElementById("guess-result");
+        res.hidden = false;
+        res.textContent = (right ? ui.guessRight : ui.guessWrong) + (total ? " " + ui.stats(total, hits) : "");
+      });
+    });
+
+    document.querySelectorAll(".quiz-option").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var idx = Number(b.getAttribute("data-idx"));
+        var right = idx === story.quiz.answer;
+        document.querySelectorAll(".quiz-option").forEach(function (x) {
+          x.disabled = true;
+          if (Number(x.getAttribute("data-idx")) === story.quiz.answer) x.classList.add("correct");
+          else if (x === b) x.classList.add("wrong");
+        });
+        var res = document.getElementById("quiz-result");
+        res.hidden = false;
+        res.textContent = (right ? ui.quizRight : ui.quizWrong) + " " + (story.quiz.explanation || "");
+      });
+    });
+
+    var shareBtn = document.getElementById("share-btn");
+    if (shareBtn) shareBtn.addEventListener("click", function () { makeShareCard(raw, story); });
+
     if (!keepScroll) window.scrollTo(0, 0);
+  }
+
+  function wrapText(ctx, text, x, y, maxWidth, lineHeight) {
+    var words = String(text).split(/\s+/);
+    if (words.length === 1) words = String(text).split("");
+    var line = "";
+    for (var i = 0; i < words.length; i++) {
+      var test = line ? line + (words[i].length > 1 ? " " : "") + words[i] : words[i];
+      if (ctx.measureText(test).width > maxWidth && line) {
+        ctx.fillText(line, x, y); y += lineHeight; line = words[i];
+      } else line = test;
+    }
+    if (line) { ctx.fillText(line, x, y); y += lineHeight; }
+    return y;
+  }
+
+  function makeShareCard(raw, story) {
+    var canvas = document.createElement("canvas");
+    canvas.width = 1080; canvas.height = 1350;
+    var ctx = canvas.getContext("2d");
+    var dark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    ctx.fillStyle = dark ? "#171310" : "#f6f0e2";
+    ctx.fillRect(0, 0, 1080, 1350);
+    ctx.strokeStyle = dark ? "rgba(236,225,203,0.35)" : "rgba(36,28,20,0.35)";
+    ctx.lineWidth = 2;
+    ctx.strokeRect(48, 48, 984, 1254);
+    ctx.textAlign = "center";
+    ctx.fillStyle = dark ? "#cfa75e" : "#b08a3e";
+    ctx.font = "600 34px 'Noto Sans TC','Noto Sans JP',sans-serif";
+    ctx.fillText("F A B L E", 540, 190);
+    ctx.fillStyle = dark ? "#b7a88f" : "#5c5041";
+    ctx.font = "400 32px 'Noto Sans TC','Noto Sans JP',sans-serif";
+    ctx.fillText(ui.issue(raw.issue) + "  ◆  " + raw.date, 540, 260);
+    ctx.fillStyle = dark ? "#ece1cb" : "#241c14";
+    ctx.font = "900 92px 'Noto Serif TC','Noto Serif JP',serif";
+    var y = wrapText(ctx, ui.quote(story.title), 540, 470, 860, 118);
+    ctx.fillStyle = dark ? "#b7a88f" : "#5c5041";
+    ctx.font = "400 40px 'Noto Serif TC','Noto Serif JP',serif";
+    y = wrapText(ctx, story.subtitle || "", 540, y + 50, 820, 58);
+    ctx.fillStyle = dark ? "#e07856" : "#a63d2a";
+    ctx.font = "700 42px 'Noto Sans TC','Noto Sans JP',sans-serif";
+    wrapText(ctx, ui.shareHint, 540, y + 90, 820, 58);
+    ctx.fillStyle = dark ? "#b7a88f" : "#5c5041";
+    ctx.font = "400 34px 'Noto Sans TC','Noto Sans JP',sans-serif";
+    ctx.fillText("fable.lilith.day", 540, 1210);
+    canvas.toBlob(function (blob) {
+      if (!blob) return;
+      var file = new File([blob], "fable-" + raw.date + ".png", { type: "image/png" });
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+        navigator.share({ files: [file], title: ui.quote(story.title) }).catch(function () {});
+      } else {
+        var a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = file.name;
+        a.click();
+        setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
+      }
+    }, "image/png");
   }
 
   fetch("data/stories.json", { cache: "no-cache" })
@@ -218,6 +365,23 @@
       window.addEventListener("hashchange", function () { render(stories); });
     })
     .catch(function () {
-      app.innerHTML = "<p class=\"error\">" + esc(ui.error) + "</p>";
+      var guessHtml = "";
+    if (story.guess && story.guess.options) {
+      guessHtml = "<div class=\"guess-box\" id=\"guess-box\"><p class=\"guess-prompt\">" + esc(ui.guessPrompt) + "</p>" +
+        story.guess.options.map(function (o, i) {
+          return "<button class=\"guess-option\" type=\"button\" data-idx=\"" + i + "\">" + esc(o) + "</button>";
+        }).join("") +
+        "<p class=\"guess-result\" id=\"guess-result\" hidden></p></div>";
+    }
+    var quizHtml = "";
+    if (story.quiz && story.quiz.options) {
+      quizHtml = "<div class=\"quiz-box\"><h3>" + esc(ui.quizTitle) + "</h3><p>" + esc(story.quiz.question) + "</p>" +
+        story.quiz.options.map(function (o, i) {
+          return "<button class=\"quiz-option\" type=\"button\" data-idx=\"" + i + "\">" + esc(o) + "</button>";
+        }).join("") +
+        "<p class=\"quiz-result\" id=\"quiz-result\" hidden></p></div>";
+    }
+
+    app.innerHTML = "<p class=\"error\">" + esc(ui.error) + "</p>";
     });
 })();

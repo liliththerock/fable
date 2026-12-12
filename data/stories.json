@@ -122,6 +122,24 @@
               }
             ],
             "takeaway": "面對乘法型風險時，真正重要的不只是「平均會不會賺」，還包括：沿著我實際會活過的那條路徑走下去，我能不能活到最後？"
+          },
+          "guess": {
+            "options": [
+              "倖存者偏差",
+              "非遍歷性",
+              "均值回歸"
+            ],
+            "answer": 1
+          },
+          "quiz": {
+            "question": "一個投資機會，平均每年賺百分之五，但每年都要押上全部身家，輸一次就只剩六成。長期下來最可能怎樣？",
+            "options": [
+              "每年穩定賺百分之五",
+              "大多數人慢慢變窮，少數人暴富拉高平均",
+              "正反各半就剛好打平"
+            ],
+            "answer": 1,
+            "explanation": "平均值被少數極端贏家拉高；沿著自己那條路徑走，乘法效應會讓典型結果低於平均。"
           }
         },
         "en": {
@@ -183,6 +201,24 @@
                 "url": "https://www.nature.com/articles/s41567-019-0732-0"
               }
             ]
+          },
+          "guess": {
+            "options": [
+              "Survivorship bias",
+              "Non-ergodicity",
+              "Regression to the mean"
+            ],
+            "answer": 1
+          },
+          "quiz": {
+            "question": "An investment gains five percent a year on average, but each year you must stake everything you have, and a loss leaves you with six-tenths. What most likely happens in the long run?",
+            "options": [
+              "You steadily gain five percent a year",
+              "Most people slowly grow poorer, while a few huge winners pull the average up",
+              "Equal wins and losses leave you exactly even"
+            ],
+            "answer": 1,
+            "explanation": "The average is pulled up by a few extreme winners. Along your own single path, multiplication makes the typical outcome worse than the average."
           }
         },
         "ja": {
@@ -244,6 +280,24 @@
                 "url": "https://www.nature.com/articles/s41567-019-0732-0"
               }
             ]
+          },
+          "guess": {
+            "options": [
+              "生存者バイアス",
+              "非エルゴード性",
+              "平均への回帰"
+            ],
+            "answer": 1
+          },
+          "quiz": {
+            "question": "平均では年五パーセント増える投資がある。ただし毎年全財産を賭けなければならず、負ければ六割しか残らない。長期的にはどうなる可能性が最も高いか？",
+            "options": [
+              "毎年安定して五パーセント増える",
+              "ほとんどの人は少しずつ貧しくなり、少数の大勝者が平均を引き上げる",
+              "勝ち負けが半々ならちょうど損益ゼロになる"
+            ],
+            "answer": 1,
+            "explanation": "平均は少数の極端な勝者に引き上げられている。自分の一つの経路では、掛け算の効果により典型的な結果は平均より悪くなる。"
           }
         }
       }

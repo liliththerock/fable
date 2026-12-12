@@ -15,6 +15,7 @@
 - 故事長度約六百到一千字，有具體人物和情節，隱喻結構要與概念的機制一一對應，而不是只借一個表面比喻。
 - 盡量到故事快結束時，才讓讀者意識到講的是什麼；最後一兩段可以出現點題句，但概念名稱留到揭曉區。
 - 揭曉區包含：概念名稱、所屬領域、解釋（兩到四段，含必要的數字或公式，用純文字表達）、隱喻對照（逐項）、隱喻的邊界（這個比喻在哪裡不成立或容易誤導）、一句話帶走、延伸閱讀（至少一個權威來源連結，優先原始論文或大學頁面）。
+- 每則附互動題（三語同步）：`guess` 是揭曉前三選一，選項包含正確概念和兩個相近、容易混淆的真實概念，正確答案位置不要固定；`quiz` 是揭曉後一道生活情境三選一，附一句解釋。
 - 數字必須算對；寫之前自己驗算一遍。
 
 ## 資料格式
@@ -30,9 +31,9 @@
   "story": ["中文段落"],
   "reveal": { "concept": "中文概念名稱" },
   "i18n": {
-    "zh": {"title": "…", "subtitle": "…", "story": ["…"], "reveal": {"concept": "…", "field": "…", "explanation": ["…"], "mapping": [{"from": "…", "to": "…"}], "limits": ["…"], "takeaway": "…", "sources": [{"label": "…", "url": "https://..."}]}},
-    "en": {"title": "…", "subtitle": "…", "story": ["…"], "reveal": {"concept": "…", "field": "…", "explanation": ["…"], "mapping": [{"from": "…", "to": "…"}], "limits": ["…"], "takeaway": "…", "sources": [{"label": "…", "url": "https://..."}]}},
-    "ja": {"title": "…", "subtitle": "…", "story": ["…"], "reveal": {"concept": "…", "field": "…", "explanation": ["…"], "mapping": [{"from": "…", "to": "…"}], "limits": ["…"], "takeaway": "…", "sources": [{"label": "…", "url": "https://..."}]}}
+    "zh": {"title": "…", "subtitle": "…", "story": ["…"], "guess": {"options": ["…", "…", "…"], "answer": 1}, "quiz": {"question": "…", "options": ["…", "…", "…"], "answer": 0, "explanation": "…"}, "reveal": {"concept": "…", "field": "…", "explanation": ["…"], "mapping": [{"from": "…", "to": "…"}], "limits": ["…"], "takeaway": "…", "sources": [{"label": "…", "url": "https://..."}]}},
+    "en": {"title": "…", "subtitle": "…", "story": ["…"], "guess": {"options": ["…", "…", "…"], "answer": 1}, "quiz": {"question": "…", "options": ["…", "…", "…"], "answer": 0, "explanation": "…"}, "reveal": {"concept": "…", "field": "…", "explanation": ["…"], "mapping": [{"from": "…", "to": "…"}], "limits": ["…"], "takeaway": "…", "sources": [{"label": "…", "url": "https://..."}]}},
+    "ja": {"title": "…", "subtitle": "…", "story": ["…"], "guess": {"options": ["…", "…", "…"], "answer": 1}, "quiz": {"question": "…", "options": ["…", "…", "…"], "answer": 0, "explanation": "…"}, "reveal": {"concept": "…", "field": "…", "explanation": ["…"], "mapping": [{"from": "…", "to": "…"}], "limits": ["…"], "takeaway": "…", "sources": [{"label": "…", "url": "https://..."}]}}
   }
 }
 ```

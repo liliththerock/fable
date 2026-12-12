@@ -316,3 +316,40 @@ html[lang="ja"] body {
 html[lang="en"] body {
   font-family: "Noto Serif TC", Georgia, "Times New Roman", serif;
 }
+
+.guess-box { margin: 0 0 20px; }
+.guess-prompt { margin: 0 0 12px; font-size: 16px; }
+.guess-option, .quiz-option {
+  display: block;
+  width: 100%;
+  text-align: left;
+  appearance: none;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 16px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  margin: 0 0 10px;
+  cursor: pointer;
+}
+.guess-option:hover:not(:disabled), .quiz-option:hover:not(:disabled) { border-color: var(--accent); }
+.guess-option.correct, .quiz-option.correct { border-color: var(--gold); background: var(--paper-2); font-weight: 700; }
+.guess-option.wrong, .quiz-option.wrong { opacity: 0.55; text-decoration: line-through; }
+.guess-result, .quiz-result { margin: 6px 0 0; color: var(--ink-soft); font-size: 15px; }
+.quiz-box { margin-top: 28px; }
+.share-row { margin-top: 24px; }
+.share-button {
+  appearance: none;
+  border: 1px solid var(--accent);
+  background: transparent;
+  color: var(--accent);
+  font-family: "Noto Sans TC", "Noto Sans JP", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 10px 22px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.share-button:hover { background: var(--accent); color: #fff8ec; }
