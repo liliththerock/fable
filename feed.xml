@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Fable — 每日一則寓言，一個概念</title>
+    <link>https://fable.lilith.day/</link>
+    <description>每天一則寓言故事，間接講清一個研究生水平的概念。故事結束後才揭曉答案。</description>
+    <language>zh-Hant</language>
+    <item>
+      <title>《聖幣》</title>
+      <link>https://fable.lilith.day/#/2026-12-13</link>
+      <guid>https://fable.lilith.day/#/2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
+      <description>一千個人的一年，和一個人的二十年。</description>
+    </item>
+  </channel>
+</rss>

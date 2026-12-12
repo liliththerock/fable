@@ -1,0 +1,35 @@
+# Fable — 每日一則寓言，一個概念
+
+[fable.lilith.day](https://fable.lilith.day/)
+
+每天一則寓言故事，間接講清一個研究生水平的概念。不要一開始就說答案，盡量到故事快結束時，才讓讀者意識到原來講的是這個概念。故事結束後，再解釋概念本身，以及故事裡的隱喻分別對應什麼。
+
+## 結構
+
+- `index.html` — 頁面骨架
+- `assets/styles.css` — 樣式（紙感、襯線、深色模式自動跟隨系統）
+- `assets/app.js` — 讀取資料、渲染故事、揭曉互動、存檔列表
+- `data/stories.json` — 全部故事資料，新的一則加在陣列最前面
+- `feed.xml` — RSS，每日更新時同步加入新條目
+- `BOT_SPEC.md` — 每日產出規格
+- `wrangler.jsonc` — Cloudflare Workers 靜態資產部署設定（自訂域名 fable.lilith.day）
+- `CNAME` — GitHub Pages 自訂域名（備用部署路線）
+
+## 本機預覽
+
+```bash
+python3 -m http.server 8000
+# 打開 http://localhost:8000
+```
+
+## 部署
+
+首選 Cloudflare Workers（靜態資產）：
+
+```bash
+npx wrangler deploy
+```
+
+`wrangler.jsonc` 已設定自訂域名 `fable.lilith.day`，部署時 Cloudflare 會自動建立 DNS 記錄並簽發證書（前提是 lilith.day 的 DNS 由同一 Cloudflare 帳號管理）。
+
+備用路線是 GitHub Pages：倉庫 Settings → Pages → 從 `main` 分支根目錄發布，自訂域名填 `fable.lilith.day`，並在 DNS 加一條 CNAME 指向 `liliththerock.github.io`。
