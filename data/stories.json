@@ -1,6 +1,292 @@
 {
   "stories": [
     {
+      "issue": 3,
+      "date": "2026-12-15",
+      "title": "守門的小妖",
+      "subtitle": "一扇只為快球打開的門",
+      "story": [
+        "有兩個房間，中間隔著一扇小門。兩個房間裡都裝滿了不停亂飛的小球，有的飛得快，有的飛得慢，混在一起，誰也分不清。",
+        "守門的是一隻小妖。他眼明手快，能看清每一顆球的速度。他的工作很簡單：快球從左邊來，就開門放它去右邊；慢球從右邊來，也開門放它去左邊；其餘的一律擋住。",
+        "日子一天天過去，右邊房間的球越來越快，左邊的越來越慢。右邊變熱了，左邊變冷了——沒有燒一根柴，沒有推一把力，只是小妖在門邊開開關關。",
+        "村裡的長老驚呆了：「這不可能！熱只會自己從熱的地方流向冷的地方，混亂只會越來越多，永遠不會自己變整齊。你這是造出了永動機！」",
+        "小妖得意地搖搖頭：「我什麼都沒造，我只是看得清楚而已。」",
+        "可是沒人注意到，小妖的腦子裡有一本賬。他每看清一顆球，就在賬上記一筆：這顆快，那顆慢。賬本越記越厚，厚到再也寫不下去了。",
+        "為了繼續守門，他必須把舊賬擦掉。擦賬的那一刻，他的腦子微微發熱，一股熱量散進了周圍的空氣裡——不多不少，剛好抵銷了他這些天來分揀出的那一點整齊。",
+        "長老看著那股散出去的熱，慢慢點頭：「原來賬一直都在。只是你把混亂從房間裡搬走，搬進了自己的腦子裡，最後擦賬時，又把它還給了世界。」",
+        "小妖繼續守著門。房間可以變整齊，但代價永遠有人要付——而付賬的地方，往往是你沒在看的地方。"
+      ],
+      "reveal": {
+        "concept": "麥克斯韋妖",
+        "field": "物理學 · 熱力學與資訊理論",
+        "explanation": [
+          "這個思想實驗叫麥克斯韋妖，由物理學家詹姆斯·麥克斯韋在1867年提出。一個能看清每個分子速度的小妖守在兩個氣體容器之間的小門旁，只放快分子去一邊、慢分子去另一邊，似乎能不費能量就製造溫差，違反熱力學第二定律——孤立系統的熵（混亂程度）永不減少。",
+          "這個悖論困擾了物理學家一個多世紀。關鍵的突破來自資訊理論：小妖要分揀分子，必須先測量並記錄每個分子的狀態，這些記錄存在他的記憶裡。記憶有限，遲早要擦除舊記錄才能繼續。",
+          "1961年，羅爾夫·蘭道爾證明，擦除一比特資訊必然向環境釋放至少 kT ln 2 的熱量，其中 k 是玻爾茲曼常數，T 是溫度。這個下限叫蘭道爾極限。小妖擦賬時散出的熱，產生的熵至少和他分揀分子減少的熵一樣多，總熵不減反增，第二定律毫髮無損。",
+          "麥克斯韋妖因此成為連接熱力學與資訊理論的橋樑：資訊不是抽象的東西，它有物理代價。2012年，科學家在實驗室裡用單電子器件驗證了蘭道爾極限，測得的擦除熱量與理論下限吻合。"
+        ],
+        "mapping": [
+          {
+            "from": "小妖只放快球去右邊、慢球去左邊",
+            "to": "麥克斯韋妖按分子速度分揀，似乎能無償製造溫差"
+          },
+          {
+            "from": "長老說混亂只會越來越多",
+            "to": "熱力學第二定律：孤立系統的熵永不減少"
+          },
+          {
+            "from": "小妖腦子裡越記越厚的賬本",
+            "to": "測量和記錄分子狀態所需的資訊與記憶"
+          },
+          {
+            "from": "擦賬時腦子發熱，熱量散進空氣",
+            "to": "蘭道爾極限：擦除一比特資訊至少釋放 kT ln 2 的熱"
+          },
+          {
+            "from": "代價付在你沒在看的地方",
+            "to": "局部熵減少，必須由環境熵的更大增加來補償"
+          }
+        ],
+        "limits": [
+          "麥克斯韋妖是思想實驗，現實中不存在能逐個追蹤分子的守門者；而且蘭道爾極限只給出擦除資訊的最低代價，實際設備的耗能遠高於此。它證明的是第二定律與資訊處理相容，而不是給出任何可行的永動機方案。"
+        ],
+        "takeaway": "整齊從來不是免費的。資訊有物理代價，賬本擦掉的那一刻，混亂就回到了世界。",
+        "sources": [
+          {
+            "label": "Maxwell (1871), Theory of Heat; Landauer (1961), Irreversibility and heat generation in the computing process, IBM Journal",
+            "url": "https://doi.org/10.1147/rd.53.0183"
+          }
+        ]
+      },
+      "i18n": {
+        "zh": {
+          "title": "守門的小妖",
+          "subtitle": "一扇只為快球打開的門",
+          "story": [
+            "有兩個房間，中間隔著一扇小門。兩個房間裡都裝滿了不停亂飛的小球，有的飛得快，有的飛得慢，混在一起，誰也分不清。",
+            "守門的是一隻小妖。他眼明手快，能看清每一顆球的速度。他的工作很簡單：快球從左邊來，就開門放它去右邊；慢球從右邊來，也開門放它去左邊；其餘的一律擋住。",
+            "日子一天天過去，右邊房間的球越來越快，左邊的越來越慢。右邊變熱了，左邊變冷了——沒有燒一根柴，沒有推一把力，只是小妖在門邊開開關關。",
+            "村裡的長老驚呆了：「這不可能！熱只會自己從熱的地方流向冷的地方，混亂只會越來越多，永遠不會自己變整齊。你這是造出了永動機！」",
+            "小妖得意地搖搖頭：「我什麼都沒造，我只是看得清楚而已。」",
+            "可是沒人注意到，小妖的腦子裡有一本賬。他每看清一顆球，就在賬上記一筆：這顆快，那顆慢。賬本越記越厚，厚到再也寫不下去了。",
+            "為了繼續守門，他必須把舊賬擦掉。擦賬的那一刻，他的腦子微微發熱，一股熱量散進了周圍的空氣裡——不多不少，剛好抵銷了他這些天來分揀出的那一點整齊。",
+            "長老看著那股散出去的熱，慢慢點頭：「原來賬一直都在。只是你把混亂從房間裡搬走，搬進了自己的腦子裡，最後擦賬時，又把它還給了世界。」",
+            "小妖繼續守著門。房間可以變整齊，但代價永遠有人要付——而付賬的地方，往往是你沒在看的地方。"
+          ],
+          "guess": {
+            "options": [
+              "永動機",
+              "熱力學第二定律",
+              "麥克斯韋妖"
+            ],
+            "answer": 2
+          },
+          "quiz": {
+            "question": "冰箱把裡面的熱搬到外面，內部變得更整齊、更冷。這違反「混亂只會增加」的規律嗎？",
+            "options": [
+              "違反，冰箱是永動機",
+              "不違反：冰箱耗電做功，排到廚房的熱和混亂比內部減少的更多",
+              "不違反，因為冰箱是密封的"
+            ],
+            "answer": 1,
+            "explanation": "局部可以變整齊，但代價是周圍環境增加更多的混亂，總賬永遠不虧。"
+          },
+          "reveal": {
+            "concept": "麥克斯韋妖",
+            "field": "物理學 · 熱力學與資訊理論",
+            "explanation": [
+              "這個思想實驗叫麥克斯韋妖，由物理學家詹姆斯·麥克斯韋在1867年提出。一個能看清每個分子速度的小妖守在兩個氣體容器之間的小門旁，只放快分子去一邊、慢分子去另一邊，似乎能不費能量就製造溫差，違反熱力學第二定律——孤立系統的熵（混亂程度）永不減少。",
+              "這個悖論困擾了物理學家一個多世紀。關鍵的突破來自資訊理論：小妖要分揀分子，必須先測量並記錄每個分子的狀態，這些記錄存在他的記憶裡。記憶有限，遲早要擦除舊記錄才能繼續。",
+              "1961年，羅爾夫·蘭道爾證明，擦除一比特資訊必然向環境釋放至少 kT ln 2 的熱量，其中 k 是玻爾茲曼常數，T 是溫度。這個下限叫蘭道爾極限。小妖擦賬時散出的熱，產生的熵至少和他分揀分子減少的熵一樣多，總熵不減反增，第二定律毫髮無損。",
+              "麥克斯韋妖因此成為連接熱力學與資訊理論的橋樑：資訊不是抽象的東西，它有物理代價。2012年，科學家在實驗室裡用單電子器件驗證了蘭道爾極限，測得的擦除熱量與理論下限吻合。"
+            ],
+            "mapping": [
+              {
+                "from": "小妖只放快球去右邊、慢球去左邊",
+                "to": "麥克斯韋妖按分子速度分揀，似乎能無償製造溫差"
+              },
+              {
+                "from": "長老說混亂只會越來越多",
+                "to": "熱力學第二定律：孤立系統的熵永不減少"
+              },
+              {
+                "from": "小妖腦子裡越記越厚的賬本",
+                "to": "測量和記錄分子狀態所需的資訊與記憶"
+              },
+              {
+                "from": "擦賬時腦子發熱，熱量散進空氣",
+                "to": "蘭道爾極限：擦除一比特資訊至少釋放 kT ln 2 的熱"
+              },
+              {
+                "from": "代價付在你沒在看的地方",
+                "to": "局部熵減少，必須由環境熵的更大增加來補償"
+              }
+            ],
+            "limits": [
+              "麥克斯韋妖是思想實驗，現實中不存在能逐個追蹤分子的守門者；而且蘭道爾極限只給出擦除資訊的最低代價，實際設備的耗能遠高於此。它證明的是第二定律與資訊處理相容，而不是給出任何可行的永動機方案。"
+            ],
+            "takeaway": "整齊從來不是免費的。資訊有物理代價，賬本擦掉的那一刻，混亂就回到了世界。",
+            "sources": [
+              {
+                "label": "Maxwell (1871), Theory of Heat; Landauer (1961), Irreversibility and heat generation in the computing process, IBM Journal",
+                "url": "https://doi.org/10.1147/rd.53.0183"
+              }
+            ]
+          }
+        },
+        "en": {
+          "title": "The Gatekeeper Imp",
+          "subtitle": "A door that opens only for fast balls",
+          "story": [
+            "There were two rooms with a small door between them. Both rooms were full of balls flying about without rest, some fast, some slow, all mixed together beyond telling apart.",
+            "The gatekeeper was a little imp, sharp-eyed and quick-handed, who could see the speed of every ball. His job was simple: when a fast ball came from the left, open the door and let it through to the right; when a slow ball came from the right, open the door and let it through to the left; block everything else.",
+            "Day by day, the balls in the right-hand room grew faster and those in the left grew slower. The right side warmed and the left side cooled — without burning a single stick of firewood or pushing with any force, just the imp opening and closing his door.",
+            "The village elder was astonished. “Impossible! Heat only ever flows by itself from hot places to cold ones, and disorder only ever grows, never tidies itself. You have built a perpetual motion machine!”",
+            "The imp shook his head smugly. “I built nothing. I simply see clearly.”",
+            "But nobody noticed the ledger inside the imp's head. Every ball he identified, he wrote down: this one fast, that one slow. The ledger grew thicker and thicker, until there was no room left to write.",
+            "To keep guarding the door, he had to erase the old entries. As he erased, his head warmed slightly, and a quantity of heat drifted into the surrounding air — no more, no less, exactly cancelling the small amount of order he had sorted out over those days.",
+            "Watching that escaping heat, the elder slowly nodded. “So the account was there all along. You only moved the disorder out of the rooms and into your own head, and when you erased the ledger, you gave it back to the world.”",
+            "The imp kept guarding his door. A room can be made tidy, but someone always pays the price — and the place where the bill is settled is usually the place you were not looking."
+          ],
+          "guess": {
+            "options": [
+              "Perpetual motion machine",
+              "The second law of thermodynamics",
+              "Maxwell's demon"
+            ],
+            "answer": 2
+          },
+          "quiz": {
+            "question": "A refrigerator moves heat from inside to outside, making its interior colder and more orderly. Does that break the rule that disorder only ever increases?",
+            "options": [
+              "Yes — a refrigerator is a perpetual motion machine",
+              "No: it consumes electricity to do work, and dumps more heat and disorder into the kitchen than it removes inside",
+              "No, because a refrigerator is sealed"
+            ],
+            "answer": 1,
+            "explanation": "A local region can become more orderly, but only by increasing the disorder of its surroundings by even more; the total never decreases."
+          },
+          "reveal": {
+            "concept": "Maxwell's demon",
+            "field": "Physics · Thermodynamics and information theory",
+            "explanation": [
+              "This thought experiment is Maxwell's demon, proposed by the physicist James Clerk Maxwell in 1867. A demon who can see the speed of every molecule guards a small door between two containers of gas, letting only fast molecules through one way and slow ones the other. It seems to create a temperature difference for free, violating the second law of thermodynamics: the entropy, or disorder, of an isolated system never decreases.",
+              "The paradox troubled physicists for over a century. The breakthrough came from information theory: to sort molecules, the demon must first measure and record the state of each one, and those records live in its memory. Memory is finite, so sooner or later old records must be erased to make room.",
+              "In 1961 Rolf Landauer proved that erasing one bit of information must release at least kT ln 2 of heat into the environment, where k is Boltzmann's constant and T is the temperature. This floor is the Landauer limit. The heat the demon gives off when erasing its ledger produces at least as much entropy as the sorting removed, so total entropy does not fall, and the second law survives untouched.",
+              "Maxwell's demon thus became a bridge between thermodynamics and information theory: information is not abstract, it carries a physical cost. In 2012 scientists verified the Landauer limit in the laboratory with a single-electron device, measuring erasure heat in agreement with the theoretical floor."
+            ],
+            "mapping": [
+              {
+                "from": "The imp lets only fast balls right and slow balls left",
+                "to": "Maxwell's demon sorting molecules by speed, seemingly creating a temperature difference for free"
+              },
+              {
+                "from": "The elder says disorder only ever grows",
+                "to": "The second law of thermodynamics: entropy of an isolated system never decreases"
+              },
+              {
+                "from": "The ledger growing thicker inside the imp's head",
+                "to": "The information and memory needed to measure and record molecular states"
+              },
+              {
+                "from": "His head warming as he erases, heat drifting into the air",
+                "to": "The Landauer limit: erasing one bit releases at least kT ln 2 of heat"
+              },
+              {
+                "from": "The price paid where you were not looking",
+                "to": "A local decrease in entropy must be compensated by a larger increase in the environment"
+              }
+            ],
+            "limits": [
+              "Maxwell's demon is a thought experiment; no real gatekeeper can track individual molecules, and the Landauer limit gives only the minimum cost of erasing information, far below what real devices consume. It shows the second law is compatible with information processing, not a route to any working perpetual motion machine."
+            ],
+            "takeaway": "Order is never free. Information has a physical price, and the moment the ledger is erased, the disorder returns to the world.",
+            "sources": [
+              {
+                "label": "Maxwell (1871), Theory of Heat; Landauer (1961), Irreversibility and heat generation in the computing process, IBM Journal",
+                "url": "https://doi.org/10.1147/rd.53.0183"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "title": "門番の小鬼",
+          "subtitle": "速い球にだけ開く扉",
+          "story": [
+            "二つの部屋があり、その間に小さな扉があった。どちらの部屋も、休みなく飛び回る球でいっぱいだった。速いものも遅いものも混ざり合って、見分けがつかなかった。",
+            "門番は小さな鬼だった。目が鋭く手が速く、すべての球の速さが見えた。仕事は単純だった。左から速い球が来たら扉を開けて右へ通し、右から遅い球が来たら扉を開けて左へ通し、それ以外はすべて止める。",
+            "日が経つにつれ、右の部屋の球はますます速く、左の部屋の球はますます遅くなった。右は温まり、左は冷えた。薪を一本も燃やさず、力も加えず、ただ鬼が扉を開け閉めしていただけだった。",
+            "村の長老は驚いた。「ありえない！熱は熱い所から冷たい所へ勝手に流れるだけだし、乱雑さは増える一方で、勝手に整ったりしない。お前は永久機関を作ったのだ！」",
+            "鬼は得意げに首を振った。「何も作ってない。ただ、よく見えるだけだ」。",
+            "しかし誰も気づかなかった。鬼の頭の中には帳簿があった。球を一つ見分けるたびに書き込む。これは速い、あれは遅い。帳簿はどんどん厚くなり、やがて書く場所がなくなった。",
+            "門番を続けるため、古い記録を消さなければならなかった。消す瞬間、彼の頭はわずかに温まり、熱が周りの空気へ散っていった。多すぎず少なすぎず、この数日で仕分けしたわずかな秩序をちょうど相殺する量だった。",
+            "その逃げていく熱を見て、長老はゆっくりうなずいた。「なるほど、勘定はずっとあったのだ。お前は乱雑さを部屋から自分の頭へ移しただけで、帳簿を消したとき、それを世界へ返したのだ」。",
+            "鬼は門番を続けた。部屋は整えることができるが、代償はいつも誰かが払う。そして支払いの場所は、たいてい見ていない所にある。"
+          ],
+          "guess": {
+            "options": [
+              "永久機関",
+              "熱力学第二法則",
+              "マクスウェルの悪魔"
+            ],
+            "answer": 2
+          },
+          "quiz": {
+            "question": "冷蔵庫は内部の熱を外へ運び、中をより冷たく、より整った状態にする。これは「乱雑さは増える一方」という規則に反するだろうか？",
+            "options": [
+              "反する。冷蔵庫は永久機関だ",
+              "反しない。電気を使って仕事をし、台所へ捨てる熱と乱雑さは内部で減る分より多い",
+              "反しない。冷蔵庫は密閉されているから"
+            ],
+            "answer": 1,
+            "explanation": "局所的には整えることができるが、その代償として周囲の乱雑さがそれ以上に増える。合計は決して減らない。"
+          },
+          "reveal": {
+            "concept": "マクスウェルの悪魔",
+            "field": "物理学 · 熱力学と情報理論",
+            "explanation": [
+              "この思考実験はマクスウェルの悪魔と呼ばれ、物理学者ジェームズ・クラーク・マクスウェルが1867年に提唱した。すべての分子の速さが見える悪魔が、二つの気体容器の間の小さな扉を守り、速い分子だけを一方へ、遅い分子だけを他方へ通す。ただで温度差を作れるように見え、孤立系のエントロピー、すなわち乱雑さは決して減らないという熱力学第二法則に反するように思える。",
+              "このパラドックスは一世紀以上、物理学者を悩ませた。突破口は情報理論から来た。分子を仕分けるには、悪魔はまず各分子の状態を測定して記録しなければならず、その記録は記憶の中に住む。記憶は有限なので、遅かれ早かれ古い記録を消して場所を作らなければならない。",
+              "1961年、ロルフ・ランダウアーは、1ビットの情報を消去すると環境へ少なくとも kT ln 2 の熱を放出しなければならないことを証明した。k はボルツマン定数、T は温度である。この下限をランダウアー限界という。悪魔が帳簿を消すときに放つ熱は、仕分けで減らした分以上のエントロピーを生むので、全体のエントロピーは減らず、第二法則は無傷で残る。",
+              "こうしてマクスウェルの悪魔は熱力学と情報理論を結ぶ橋となった。情報は抽象的なものではなく、物理的な代償を持つ。2012年、科学者は単電子デバイスでランダウアー限界を実験室で検証し、消去熱が理論の下限と一致することを測定した。"
+            ],
+            "mapping": [
+              {
+                "from": "鬼は速い球だけを右へ、遅い球だけを左へ通す",
+                "to": "マクスウェルの悪魔が分子を速さで仕分け、ただで温度差を作るように見える"
+              },
+              {
+                "from": "長老が「乱雑さは増える一方」と言う",
+                "to": "熱力学第二法則：孤立系のエントロピーは決して減らない"
+              },
+              {
+                "from": "鬼の頭の中で厚くなる帳簿",
+                "to": "分子の状態を測定し記録するために必要な情報と記憶"
+              },
+              {
+                "from": "消去のときに頭が温まり、熱が空気へ散る",
+                "to": "ランダウアー限界：1ビットの消去は少なくとも kT ln 2 の熱を放つ"
+              },
+              {
+                "from": "代償は見ていない所で払われる",
+                "to": "局所的なエントロピーの減少は、環境のより大きな増加で補償されなければならない"
+              }
+            ],
+            "limits": [
+              "マクスウェルの悪魔は思考実験であり、個々の分子を追える門番は現実には存在しない。またランダウアー限界は情報消去の最低コストを示すだけで、実際のデバイスの消費ははるかに大きい。これは第二法則が情報処理と両立することを示すもので、動作する永久機関への道ではない。"
+            ],
+            "takeaway": "秩序は決して無料ではない。情報には物理的な代償があり、帳簿を消した瞬間、乱雑さは世界へ戻る。",
+            "sources": [
+              {
+                "label": "Maxwell (1871), Theory of Heat; Landauer (1961), Irreversibility and heat generation in the computing process, IBM Journal",
+                "url": "https://doi.org/10.1147/rd.53.0183"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
       "issue": 2,
       "date": "2026-12-14",
       "title": "三個妹妹",
