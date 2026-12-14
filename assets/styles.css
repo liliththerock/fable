@@ -27,11 +27,11 @@
 
 html { scroll-behavior: smooth; }
 
+html { background: var(--paper); }
+
 body {
   margin: 0;
-  background:
-    radial-gradient(1200px 600px at 50% -10%, var(--paper-2), transparent 60%),
-    var(--paper);
+  background: var(--paper);
   color: var(--ink);
   font-family: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
   line-height: 1.9;
