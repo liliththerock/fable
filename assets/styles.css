@@ -353,3 +353,27 @@ html[lang="en"] body {
   cursor: pointer;
 }
 .share-button:hover { background: var(--accent); color: #fff8ec; }
+
+.difficulty-tag {
+  display: inline-block;
+  font-family: "Noto Sans TC", "Noto Sans JP", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.5;
+  padding: 1px 9px;
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  color: var(--gold);
+  white-space: nowrap;
+  vertical-align: 2px;
+}
+.difficulty-tag.difficulty-advanced { border-color: var(--accent); color: var(--accent); }
+.concept-field .difficulty-tag { margin-left: 10px; text-transform: none; }
+.archive .difficulty-tag { margin-left: 10px; }
+.archive .field-tag {
+  font-family: "Noto Sans TC", "Noto Sans JP", sans-serif;
+  font-size: 13px;
+  color: var(--ink-soft);
+  margin-left: 10px;
+}

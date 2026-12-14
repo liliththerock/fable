@@ -3,6 +3,7 @@
     {
       "issue": 3,
       "date": "2026-12-15",
+      "difficulty": "advanced",
       "title": "守門的小妖",
       "subtitle": "一扇只為快球打開的門",
       "story": [
@@ -289,6 +290,7 @@
     {
       "issue": 2,
       "date": "2026-12-14",
+      "difficulty": "intro",
       "title": "三個妹妹",
       "subtitle": "一隻螞蟻的賬本",
       "story": [
@@ -574,6 +576,7 @@
     },
     {
       "date": "2026-12-13",
+      "difficulty": "advanced",
       "issue": 1,
       "reveal": {
         "concept": "非遍歷性",

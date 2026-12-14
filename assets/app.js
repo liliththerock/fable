@@ -10,6 +10,7 @@
       loading: "正在翻開今天的故事……",
       error: "故事暫時翻不開，請稍後再來。",
       issue: function (n) { return "第 " + n + " 則"; },
+      difficulty: { intro: "入門", advanced: "進階" },
       revealPrompt: "故事講完了。你猜到它在講什麼了嗎？",
       revealButton: "揭曉答案",
       mapping: "隱喻對照",
@@ -36,6 +37,7 @@
       loading: "Opening today's story…",
       error: "The story won't open just now. Please come back later.",
       issue: function (n) { return "No. " + n; },
+      difficulty: { intro: "Introductory", advanced: "Advanced" },
       revealPrompt: "The story is over. Did you guess what it was really about?",
       revealButton: "Reveal the answer",
       mapping: "How the metaphor maps",
@@ -62,6 +64,7 @@
       loading: "今日の物語を開いています……",
       error: "物語をいま開けません。少し待ってからもう一度どうぞ。",
       issue: function (n) { return "第" + n + "話"; },
+      difficulty: { intro: "入門", advanced: "上級" },
       revealPrompt: "物語は終わりました。何についての話か、分かりましたか？",
       revealButton: "答えを見る",
       mapping: "比喩の対応",
@@ -158,6 +161,15 @@
     return story;
   }
 
+  // Difficulty lives at the top level of each story ("intro" | "advanced"),
+  // language-neutral so it can be indexed/filtered later; the label is localized.
+  // Only difficulty is shown before the reveal — the field would hint at the concept.
+  function difficultyChip(raw) {
+    if (!raw || !ui.difficulty[raw.difficulty]) return "";
+    return "<span class=\"difficulty-tag difficulty-" + esc(raw.difficulty) + "\">" +
+      esc(ui.difficulty[raw.difficulty]) + "</span>";
+  }
+
   var storiesCache = null;
 
   function render(stories, keepScroll) {
@@ -186,7 +198,9 @@
     var archive = sorted.map(function (s) {
       var loc = localize(s);
       return "<li><a href=\"#/" + esc(s.date) + "\">" +
-        "<span>" + esc(ui.quote(loc.title)) + "<span class=\"concept-tag\">" + esc(loc.reveal.concept) + "</span></span>" +
+        "<span>" + esc(ui.quote(loc.title)) + "<span class=\"concept-tag\">" + esc(loc.reveal.concept) + "</span>" +
+        (loc.reveal.field ? "<span class=\"field-tag\">" + esc(loc.reveal.field) + "</span>" : "") +
+        difficultyChip(s) + "</span>" +
         "<span class=\"date\">" + esc(s.date) + "</span></a></li>";
     }).join("");
 
@@ -210,7 +224,7 @@
     app.innerHTML =
       "<article>" +
         "<div class=\"issue-meta\"><span>" + esc(ui.issue(raw.issue)) + "</span>" +
-        "<span class=\"dot\">◆</span><span>" + esc(raw.date) + "</span></div>" +
+        "<span class=\"dot\">◆</span><span>" + esc(raw.date) + "</span>" + difficultyChip(raw) + "</div>" +
         "<h1 class=\"story-title\">" + esc(ui.quote(story.title)) + "</h1>" +
         (story.subtitle ? "<p class=\"story-subtitle\">" + esc(story.subtitle) + "</p>" : "") +
         "<div class=\"story-body\">" + paragraphs(story.story) + "</div>" +
@@ -220,7 +234,7 @@
           "<button class=\"reveal-button\" id=\"reveal-btn\" type=\"button\">" + esc(ui.revealButton) + "</button>" +
           "<div id=\"reveal-content\" hidden>" +
             "<h2 class=\"concept-name\">" + esc(story.reveal.concept) + "</h2>" +
-            "<p class=\"concept-field\">" + esc(story.reveal.field) + "</p>" +
+            "<p class=\"concept-field\">" + esc(story.reveal.field) + difficultyChip(raw) + "</p>" +
             "<div class=\"reveal-body\">" + paragraphs(story.reveal.explanation) +
               "<h3>" + esc(ui.mapping) + "</h3><ul class=\"mapping\">" + mapping + "</ul>" +
               (story.reveal.limits ? "<h3>" + esc(ui.limits) + "</h3>" + paragraphs(story.reveal.limits) : "") +
