@@ -26,6 +26,13 @@
       quizRight: "答對了。",
       quizWrong: "再想想，解釋在下面。",
       share: "生成分享卡",
+      shareLink: "分享連結",
+      linkCopied: "連結已複製",
+      revealLocked: "先猜一猜，才能揭曉",
+      hiddenConcept: "？？？",
+      homeLabel: "Fable 首頁",
+      siLabel: "SI 每日簡報",
+      langLabel: "語言",
       shareHint: "你猜到它在講什麼嗎？",
       stats: function (total, right) { return "你猜過 " + total + " 則，猜中 " + right + " 則。"; },
       meta: "每天一則寓言故事，間接講清一個研究生水平的概念。故事結束後才揭曉答案，並對照每一個隱喻。"
@@ -53,6 +60,13 @@
       quizRight: "Correct.",
       quizWrong: "Not quite. The explanation is below.",
       share: "Make a share card",
+      shareLink: "Share link",
+      linkCopied: "Link copied",
+      revealLocked: "Guess first to reveal",
+      hiddenConcept: "???",
+      homeLabel: "Fable home",
+      siLabel: "SI Daily Brief",
+      langLabel: "Language",
       shareHint: "Can you guess what it is about?",
       stats: function (total, right) { return "You have guessed " + total + " fables and got " + right + " right."; },
       meta: "One fable a day that quietly explains a postgraduate-level concept. The answer is revealed only at the end, with every metaphor mapped."
@@ -80,6 +94,13 @@
       quizRight: "正解です。",
       quizWrong: "もう一度。解説は下にあります。",
       share: "シェアカードを作る",
+      shareLink: "リンクを共有",
+      linkCopied: "リンクをコピーしました",
+      revealLocked: "予想すると答えが見られます",
+      hiddenConcept: "？？？",
+      homeLabel: "Fable ホーム",
+      siLabel: "SI デイリーブリーフ",
+      langLabel: "言語",
       shareHint: "何についての話か分かりますか？",
       stats: function (total, right) { return "これまで" + total + "話を予想し、" + right + "話正解しました。"; },
       meta: "毎日ひとつの寓話で、大学院レベルの概念を静かに解き明かします。答えは最後に明かされ、比喩の対応も示されます。"
@@ -117,6 +138,12 @@
     if (loading) loading.textContent = ui.loading;
     var meta = document.querySelector('meta[name="description"]');
     if (meta) meta.setAttribute("content", ui.meta);
+    var brand = document.querySelector(".brand");
+    if (brand) brand.setAttribute("aria-label", ui.homeLabel);
+    var langNav = document.querySelector(".lang-switch");
+    if (langNav) langNav.setAttribute("aria-label", ui.langLabel);
+    var siLink = document.querySelector(".si-link");
+    if (siLink) siLink.textContent = ui.siLabel;
     var buttons = document.querySelectorAll(".lang-switch button");
     buttons.forEach(function (b) {
       var active = b.getAttribute("data-lang") === lang;
@@ -172,6 +199,37 @@
 
   var storiesCache = null;
 
+  // Per-story interaction state, kept across language switches and re-renders.
+  var sessionState = {};
+  function stateFor(date) {
+    if (!sessionState[date]) sessionState[date] = { guessIdx: null, quizIdx: null, revealed: false };
+    return sessionState[date];
+  }
+  function loadJSON(key, fallback) {
+    try {
+      var v = JSON.parse(window.localStorage.getItem(key) || "null");
+      return v == null ? fallback : v;
+    } catch (e) { return fallback; }
+  }
+  function saveJSON(key, value) {
+    try { window.localStorage.setItem(key, JSON.stringify(value)); } catch (e) { /* ignore */ }
+  }
+  // A story's concept may be shown in the archive only after the reader has
+  // guessed or revealed it; otherwise the archive would spoil the answer.
+  function isKnown(date) {
+    var st = sessionState[date];
+    if (st && (st.guessIdx != null || st.revealed)) return true;
+    if (date in loadJSON("fable-guesses", {})) return true;
+    return loadJSON("fable-revealed", []).indexOf(date) >= 0;
+  }
+  function guessStats() {
+    var seen = loadJSON("fable-guesses", {});
+    return {
+      total: Object.keys(seen).length,
+      hits: Object.values(seen).reduce(function (a, v) { return a + v; }, 0)
+    };
+  }
+
   function render(stories, keepScroll) {
     var sorted = stories.slice().sort(function (a, b) {
       return a.date < b.date ? 1 : -1;
@@ -181,6 +239,11 @@
     if (idx < 0) idx = 0;
     var raw = sorted[idx];
     var story = localize(raw);
+    var state = stateFor(raw.date);
+    var choices = loadJSON("fable-guess-choices", {});
+    if (state.guessIdx == null && raw.date in choices) state.guessIdx = choices[raw.date];
+    var legacyGuessed = state.guessIdx == null && raw.date in loadJSON("fable-guesses", {});
+    var guessed = state.guessIdx != null || legacyGuessed;
     var newer = idx > 0 ? sorted[idx - 1] : null;
     var older = idx < sorted.length - 1 ? sorted[idx + 1] : null;
 
@@ -195,30 +258,58 @@
       return "<a href=\"" + esc(s.url) + "\" target=\"_blank\" rel=\"noopener\">" + esc(s.label) + "</a>";
     }).join(" · ");
 
-    var archive = sorted.map(function (s) {
+    var archive = sorted.filter(function (s) { return s.date !== raw.date; }).map(function (s) {
       var loc = localize(s);
+      var known = isKnown(s.date);
+      var meta = known
+        ? "<span class=\"concept-tag\">" + esc(loc.reveal.concept) + "</span>" +
+          (loc.reveal.field ? "<span class=\"field-tag\">" + esc(loc.reveal.field) + "</span>" : "")
+        : "<span class=\"concept-tag hidden-concept\">" + esc(ui.hiddenConcept) + "</span>";
       return "<li><a href=\"#/" + esc(s.date) + "\">" +
-        "<span>" + esc(ui.quote(loc.title)) + "<span class=\"concept-tag\">" + esc(loc.reveal.concept) + "</span>" +
-        (loc.reveal.field ? "<span class=\"field-tag\">" + esc(loc.reveal.field) + "</span>" : "") +
-        difficultyChip(s) + "</span>" +
+        "<span class=\"archive-main\"><span class=\"archive-title\">" + esc(ui.quote(loc.title)) + "</span>" +
+        "<span class=\"archive-meta\">" + meta + difficultyChip(s) + "</span></span>" +
         "<span class=\"date\">" + esc(s.date) + "</span></a></li>";
     }).join("");
 
     var guessHtml = "";
     if (story.guess && story.guess.options) {
+      var guessResult = "";
+      if (guessed) {
+        var right = state.guessIdx != null
+          ? state.guessIdx === story.guess.answer
+          : !!loadJSON("fable-guesses", {})[raw.date];
+        var stats = guessStats();
+        guessResult = (right ? ui.guessRight : ui.guessWrong) +
+          (stats.total ? " " + ui.stats(stats.total, stats.hits) : "");
+      }
       guessHtml = "<div class=\"guess-box\" id=\"guess-box\"><p class=\"guess-prompt\">" + esc(ui.guessPrompt) + "</p>" +
         story.guess.options.map(function (o, i) {
-          return "<button class=\"guess-option\" type=\"button\" data-idx=\"" + i + "\">" + esc(o) + "</button>";
+          var cls = "guess-option";
+          if (guessed && i === story.guess.answer) cls += " correct";
+          else if (state.guessIdx === i) cls += " wrong";
+          return "<button class=\"" + cls + "\" type=\"button\" data-idx=\"" + i + "\"" +
+            (guessed ? " disabled" : "") + ">" + esc(o) + "</button>";
         }).join("") +
-        "<p class=\"guess-result\" id=\"guess-result\" hidden></p></div>";
+        "<p class=\"guess-result\" id=\"guess-result\"" + (guessed ? "" : " hidden") + ">" +
+        esc(guessResult) + "</p></div>";
     }
     var quizHtml = "";
     if (story.quiz && story.quiz.options) {
+      var quizAnswered = state.quizIdx != null;
       quizHtml = "<div class=\"quiz-box\"><h3>" + esc(ui.quizTitle) + "</h3><p>" + esc(story.quiz.question) + "</p>" +
         story.quiz.options.map(function (o, i) {
-          return "<button class=\"quiz-option\" type=\"button\" data-idx=\"" + i + "\">" + esc(o) + "</button>";
+          var cls = "quiz-option";
+          if (quizAnswered && i === story.quiz.answer) cls += " correct";
+          else if (state.quizIdx === i) cls += " wrong";
+          return "<button class=\"" + cls + "\" type=\"button\" data-idx=\"" + i + "\"" +
+            (quizAnswered ? " disabled" : "") + ">" + esc(o) + "</button>";
         }).join("") +
-        "<p class=\"quiz-result\" id=\"quiz-result\" hidden></p></div>";
+        "<p class=\"quiz-result\" id=\"quiz-result\"" + (quizAnswered ? "" : " hidden") + ">" +
+        (quizAnswered
+          ? esc((state.quizIdx === story.quiz.answer ? ui.quizRight : ui.quizWrong) +
+              " " + (story.quiz.explanation || ""))
+          : "") +
+        "</p></div>";
     }
 
     app.innerHTML =
@@ -230,9 +321,12 @@
         "<div class=\"story-body\">" + paragraphs(story.story) + "</div>" +
         "<p class=\"story-end\">◆ ◆ ◆</p>" +
         "<section class=\"reveal-box\" id=\"reveal-box\">" +
-          "<p class=\"reveal-prompt\">" + esc(ui.revealPrompt) + "</p>" + guessHtml +
-          "<button class=\"reveal-button\" id=\"reveal-btn\" type=\"button\">" + esc(ui.revealButton) + "</button>" +
-          "<div id=\"reveal-content\" hidden>" +
+          (state.revealed ? "" : "<p class=\"reveal-prompt\">" + esc(ui.revealPrompt) + "</p>") + guessHtml +
+          (state.revealed ? "" :
+            "<button class=\"reveal-button\" id=\"reveal-btn\" type=\"button\"" +
+            (story.guess && !guessed ? " disabled" : "") + ">" +
+            esc(story.guess && !guessed ? ui.revealLocked : ui.revealButton) + "</button>") +
+          "<div id=\"reveal-content\"" + (state.revealed ? "" : " hidden") + ">" +
             "<h2 class=\"concept-name\">" + esc(story.reveal.concept) + "</h2>" +
             "<p class=\"concept-field\">" + esc(story.reveal.field) + difficultyChip(raw) + "</p>" +
             "<div class=\"reveal-body\">" + paragraphs(story.reveal.explanation) +
@@ -242,7 +336,8 @@
             (story.reveal.takeaway ? "<div class=\"takeaway\">" + esc(story.reveal.takeaway) + "</div>" : "") +
             quizHtml +
             (sources ? "<p class=\"sources\">" + esc(ui.sources) + sources + "</p>" : "") +
-            "<p class=\"share-row\"><button class=\"share-button\" id=\"share-btn\" type=\"button\">" + esc(ui.share) + "</button></p>" +
+            "<p class=\"share-row\"><button class=\"share-button\" id=\"share-btn\" type=\"button\">" + esc(ui.share) + "</button>" +
+            "<button class=\"share-button\" id=\"share-link-btn\" type=\"button\">" + esc(ui.shareLink) + "</button></p>" +
           "</div>" +
         "</section>" +
         "<nav class=\"pager\">" +
@@ -255,10 +350,14 @@
 
     var btn = document.getElementById("reveal-btn");
     var content = document.getElementById("reveal-content");
-    btn.addEventListener("click", function () {
+    if (btn) btn.addEventListener("click", function () {
+      state.revealed = true;
+      var revealed = loadJSON("fable-revealed", []);
+      if (revealed.indexOf(raw.date) < 0) { revealed.push(raw.date); saveJSON("fable-revealed", revealed); }
       content.hidden = false;
       btn.remove();
-      document.querySelector(".reveal-prompt").remove();
+      var prompt = document.querySelector(".reveal-prompt");
+      if (prompt) prompt.remove();
       content.scrollIntoView({ behavior: "smooth", block: "start" });
     });
 
@@ -271,25 +370,29 @@
           if (Number(x.getAttribute("data-idx")) === story.guess.answer) x.classList.add("correct");
           else if (x === b) x.classList.add("wrong");
         });
-        var total = 0, hits = 0;
-        try {
-          var seen = JSON.parse(window.localStorage.getItem("fable-guesses") || "{}");
-          if (!(raw.date in seen)) {
-            seen[raw.date] = right ? 1 : 0;
-            window.localStorage.setItem("fable-guesses", JSON.stringify(seen));
-          }
-          total = Object.keys(seen).length;
-          hits = Object.values(seen).reduce(function (a, v) { return a + v; }, 0);
-        } catch (e) { /* ignore */ }
+        state.guessIdx = idx;
+        var seen = loadJSON("fable-guesses", {});
+        if (!(raw.date in seen)) {
+          seen[raw.date] = right ? 1 : 0;
+          saveJSON("fable-guesses", seen);
+          var savedChoices = loadJSON("fable-guess-choices", {});
+          savedChoices[raw.date] = idx;
+          saveJSON("fable-guess-choices", savedChoices);
+        }
+        var stats = guessStats();
         var res = document.getElementById("guess-result");
         res.hidden = false;
-        res.textContent = (right ? ui.guessRight : ui.guessWrong) + (total ? " " + ui.stats(total, hits) : "");
+        res.textContent = (right ? ui.guessRight : ui.guessWrong) +
+          (stats.total ? " " + ui.stats(stats.total, stats.hits) : "");
+        var revealBtn = document.getElementById("reveal-btn");
+        if (revealBtn) { revealBtn.disabled = false; revealBtn.textContent = ui.revealButton; }
       });
     });
 
     document.querySelectorAll(".quiz-option").forEach(function (b) {
       b.addEventListener("click", function () {
         var idx = Number(b.getAttribute("data-idx"));
+        state.quizIdx = idx;
         var right = idx === story.quiz.answer;
         document.querySelectorAll(".quiz-option").forEach(function (x) {
           x.disabled = true;
@@ -304,6 +407,21 @@
 
     var shareBtn = document.getElementById("share-btn");
     if (shareBtn) shareBtn.addEventListener("click", function () { makeShareCard(raw, story); });
+    var shareLinkBtn = document.getElementById("share-link-btn");
+    if (shareLinkBtn) shareLinkBtn.addEventListener("click", function () {
+      var url = window.location.origin + window.location.pathname +
+        "?lang=" + lang + "#/" + raw.date;
+      var title = ui.quote(story.title) + ui.titleSuffix;
+      function copied() {
+        shareLinkBtn.textContent = ui.linkCopied;
+        setTimeout(function () { shareLinkBtn.textContent = ui.shareLink; }, 2000);
+      }
+      if (navigator.share) {
+        navigator.share({ title: title, text: ui.shareHint, url: url }).catch(function () {});
+      } else if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(copied).catch(function () {});
+      }
+    });
 
     if (!keepScroll) window.scrollTo(0, 0);
   }
@@ -379,23 +497,6 @@
       window.addEventListener("hashchange", function () { render(stories); });
     })
     .catch(function () {
-      var guessHtml = "";
-    if (story.guess && story.guess.options) {
-      guessHtml = "<div class=\"guess-box\" id=\"guess-box\"><p class=\"guess-prompt\">" + esc(ui.guessPrompt) + "</p>" +
-        story.guess.options.map(function (o, i) {
-          return "<button class=\"guess-option\" type=\"button\" data-idx=\"" + i + "\">" + esc(o) + "</button>";
-        }).join("") +
-        "<p class=\"guess-result\" id=\"guess-result\" hidden></p></div>";
-    }
-    var quizHtml = "";
-    if (story.quiz && story.quiz.options) {
-      quizHtml = "<div class=\"quiz-box\"><h3>" + esc(ui.quizTitle) + "</h3><p>" + esc(story.quiz.question) + "</p>" +
-        story.quiz.options.map(function (o, i) {
-          return "<button class=\"quiz-option\" type=\"button\" data-idx=\"" + i + "\">" + esc(o) + "</button>";
-        }).join("") +
-        "<p class=\"quiz-result\" id=\"quiz-result\" hidden></p></div>";
-    }
-
-    app.innerHTML = "<p class=\"error\">" + esc(ui.error) + "</p>";
+      app.innerHTML = "<p class=\"error\">" + esc(ui.error) + "</p>";
     });
 })();
