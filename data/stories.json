@@ -1,6 +1,292 @@
 {
   "stories": [
     {
+      "issue": 2,
+      "date": "2026-12-14",
+      "title": "三個妹妹",
+      "subtitle": "一隻螞蟻的賬本",
+      "story": [
+        "蟻丘深處住著一隻工蟻，名叫阿細。她一輩子沒有生過孩子，每天的工作是餵養女王產下的幼蟲，搬運食物，修補巢穴的牆。",
+        "鄰近蟻丘的長老來訪，笑她說：「你忙了一生，卻沒有留下一個自己的後代。你的血脈到你這裡就斷了，這一生豈不是白費？」",
+        "阿細沒有回答。她只是繼續把食物一口一口餵給幼蟲們。那些幼蟲長大後，有的成了工蟻，有的成了雄蟻，還有幾隻長出了翅膀，準備飛出去建立新的蟻丘。",
+        "那年冬天，一隻食蟻獸挖開了巢穴。阿細衝在最前面，咬住食蟻獸的舌頭不放，為身後三隻還不會飛的年輕蟻后爭取了逃進深處的時間。她自己沒有回來。",
+        "長老聽說後搖頭：「為了別人的孩子送命，太不划算了。」",
+        "蟻丘裡的老賬房卻翻開一本看不見的賬，說：「你算錯了賬。阿細和那些年輕蟻后，是同一個母親生的親姐妹。她們身體裡流著的遺傳指令，有一半和阿細的完全相同。」",
+        "「阿細自己生一個孩子，那個孩子身上只有她一半的指令。她用一條命，換三個親姐妹活下去，等於保住了三個一半。賬面上，她留下的自己，比親自生育還要多。」",
+        "長老沉默了。他一直以為，生命只會為自己的後代拼命。原來生命真正在乎的，從來不是「我的孩子」，而是「和我相同的那份指令，能不能繼續傳下去」。",
+        "春天來臨時，三隻年輕蟻后飛出了巢穴。阿細沒有後代，但她的那一半，已經飛向了三個新的王國。"
+      ],
+      "reveal": {
+        "concept": "親緣選擇",
+        "field": "演化生物學 · 社會生物學",
+        "explanation": [
+          "這個概念叫親緣選擇，由演化生物學家威廉·漢密爾頓在1964年提出。它解釋了自然界一個看似矛盾的現象：為什麼許多動物會為了同類犧牲自己的繁殖機會，甚至犧牲生命。",
+          "關鍵在於，自然選擇作用的單位不只是個體，而是基因。一個個體和它的親屬共享一部分相同的基因：同父同母的親兄弟姐妹之間，平均共享二分之一；父母與子女之間也是二分之一；表親之間是八分之一。",
+          "漢密爾頓法則把這件事寫成一條不等式：當 rB 大於 C 時，利他行為會被自然選擇保留下來。其中 r 是親緣係數，B 是受助者得到的好處，C 是幫助者付出的代價。阿細犧牲自己生一個孩子的機會，代價 C 等於一；她救下三個親姐妹，每個的親緣係數是二分之一，好處 B 合計是三，所以 rB 等於一點五，大於一。這筆賬在基因的層面上是賺的。",
+          "這解釋了為什麼螞蟻、蜜蜂等膜翅目昆蟲演化出了高度社會化的分工：工蟻放棄生育、全力照顧姐妹，因為在牠們特殊的遺傳系統裡，親姐妹之間的親緣係數高達四分之三，比自己生孩子還划算。"
+        ],
+        "mapping": [
+          {
+            "from": "阿細一輩子不生育，只照顧幼蟲",
+            "to": "利他行為：犧牲自己的繁殖機會，幫助親屬"
+          },
+          {
+            "from": "長老說她的血脈斷了",
+            "to": "只看個體層面的適應度，會誤判利他行為是虧本的"
+          },
+          {
+            "from": "老賬房看不見的賬",
+            "to": "廣義適應度：自己繁殖加上幫助親屬傳遞相同基因的總和"
+          },
+          {
+            "from": "用一條命換三個親姐妹",
+            "to": "漢密爾頓法則 rB 大於 C：二分之一乘三，大於一"
+          },
+          {
+            "from": "她的一半飛向三個新王國",
+            "to": "基因透過親屬的繁殖繼續傳遞，即使個體本身沒有後代"
+          }
+        ],
+        "limits": [
+          "親緣選擇不是說動物會算賬，也不是說所有利他行為都源於親緣。互惠利他、群體層面的選擇等機制也能維持合作；而且漢密爾頓法則的簡單形式假設代價和好處可以線性相加，現實中的生態條件往往更複雜。"
+        ],
+        "takeaway": "生命拼命保護的不是「我的孩子」，而是和自己相同的那份指令——親屬的身體，也是它的載具。",
+        "sources": [
+          {
+            "label": "Hamilton (1964), The genetical evolution of social behaviour, Journal of Theoretical Biology",
+            "url": "https://doi.org/10.1016/0022-5193(64)90038-4"
+          }
+        ]
+      },
+      "i18n": {
+        "zh": {
+          "title": "三個妹妹",
+          "subtitle": "一隻螞蟻的賬本",
+          "story": [
+            "蟻丘深處住著一隻工蟻，名叫阿細。她一輩子沒有生過孩子，每天的工作是餵養女王產下的幼蟲，搬運食物，修補巢穴的牆。",
+            "鄰近蟻丘的長老來訪，笑她說：「你忙了一生，卻沒有留下一個自己的後代。你的血脈到你這裡就斷了，這一生豈不是白費？」",
+            "阿細沒有回答。她只是繼續把食物一口一口餵給幼蟲們。那些幼蟲長大後，有的成了工蟻，有的成了雄蟻，還有幾隻長出了翅膀，準備飛出去建立新的蟻丘。",
+            "那年冬天，一隻食蟻獸挖開了巢穴。阿細衝在最前面，咬住食蟻獸的舌頭不放，為身後三隻還不會飛的年輕蟻后爭取了逃進深處的時間。她自己沒有回來。",
+            "長老聽說後搖頭：「為了別人的孩子送命，太不划算了。」",
+            "蟻丘裡的老賬房卻翻開一本看不見的賬，說：「你算錯了賬。阿細和那些年輕蟻后，是同一個母親生的親姐妹。她們身體裡流著的遺傳指令，有一半和阿細的完全相同。」",
+            "「阿細自己生一個孩子，那個孩子身上只有她一半的指令。她用一條命，換三個親姐妹活下去，等於保住了三個一半。賬面上，她留下的自己，比親自生育還要多。」",
+            "長老沉默了。他一直以為，生命只會為自己的後代拼命。原來生命真正在乎的，從來不是「我的孩子」，而是「和我相同的那份指令，能不能繼續傳下去」。",
+            "春天來臨時，三隻年輕蟻后飛出了巢穴。阿細沒有後代，但她的那一半，已經飛向了三個新的王國。"
+          ],
+          "guess": {
+            "options": [
+              "親緣選擇",
+              "群體選擇",
+              "性選擇"
+            ],
+            "answer": 0
+          },
+          "quiz": {
+            "question": "一隻動物犧牲自己生一個孩子的機會，救下三個同父同母的親兄弟姐妹。從基因傳遞的角度，這筆賬划算嗎？",
+            "options": [
+              "不划算，不是自己的孩子就不算數",
+              "划算：三個親屬各帶著一半相同的基因，合計超過一個親生孩子",
+              "剛好打平"
+            ],
+            "answer": 1,
+            "explanation": "親兄弟姐妹的親緣係數是二分之一，三個合計是一點五，大於一個親生孩子的一。"
+          },
+          "reveal": {
+            "concept": "親緣選擇",
+            "field": "演化生物學 · 社會生物學",
+            "explanation": [
+              "這個概念叫親緣選擇，由演化生物學家威廉·漢密爾頓在1964年提出。它解釋了自然界一個看似矛盾的現象：為什麼許多動物會為了同類犧牲自己的繁殖機會，甚至犧牲生命。",
+              "關鍵在於，自然選擇作用的單位不只是個體，而是基因。一個個體和它的親屬共享一部分相同的基因：同父同母的親兄弟姐妹之間，平均共享二分之一；父母與子女之間也是二分之一；表親之間是八分之一。",
+              "漢密爾頓法則把這件事寫成一條不等式：當 rB 大於 C 時，利他行為會被自然選擇保留下來。其中 r 是親緣係數，B 是受助者得到的好處，C 是幫助者付出的代價。阿細犧牲自己生一個孩子的機會，代價 C 等於一；她救下三個親姐妹，每個的親緣係數是二分之一，好處 B 合計是三，所以 rB 等於一點五，大於一。這筆賬在基因的層面上是賺的。",
+              "這解釋了為什麼螞蟻、蜜蜂等膜翅目昆蟲演化出了高度社會化的分工：工蟻放棄生育、全力照顧姐妹，因為在牠們特殊的遺傳系統裡，親姐妹之間的親緣係數高達四分之三，比自己生孩子還划算。"
+            ],
+            "mapping": [
+              {
+                "from": "阿細一輩子不生育，只照顧幼蟲",
+                "to": "利他行為：犧牲自己的繁殖機會，幫助親屬"
+              },
+              {
+                "from": "長老說她的血脈斷了",
+                "to": "只看個體層面的適應度，會誤判利他行為是虧本的"
+              },
+              {
+                "from": "老賬房看不見的賬",
+                "to": "廣義適應度：自己繁殖加上幫助親屬傳遞相同基因的總和"
+              },
+              {
+                "from": "用一條命換三個親姐妹",
+                "to": "漢密爾頓法則 rB 大於 C：二分之一乘三，大於一"
+              },
+              {
+                "from": "她的一半飛向三個新王國",
+                "to": "基因透過親屬的繁殖繼續傳遞，即使個體本身沒有後代"
+              }
+            ],
+            "limits": [
+              "親緣選擇不是說動物會算賬，也不是說所有利他行為都源於親緣。互惠利他、群體層面的選擇等機制也能維持合作；而且漢密爾頓法則的簡單形式假設代價和好處可以線性相加，現實中的生態條件往往更複雜。"
+            ],
+            "takeaway": "生命拼命保護的不是「我的孩子」，而是和自己相同的那份指令——親屬的身體，也是它的載具。",
+            "sources": [
+              {
+                "label": "Hamilton (1964), The genetical evolution of social behaviour, Journal of Theoretical Biology",
+                "url": "https://doi.org/10.1016/0022-5193(64)90038-4"
+              }
+            ]
+          }
+        },
+        "en": {
+          "title": "Three Sisters",
+          "subtitle": "An ant's ledger",
+          "story": [
+            "Deep inside an anthill lived a worker ant named Thin. She never had children of her own. Her work, every day of her life, was to feed the larvae the queen produced, carry food, and mend the walls of the nest.",
+            "An elder from a neighbouring hill came to visit and laughed at her. “You have worked your whole life and left not one descendant of your own. Your bloodline ends with you. Was your life not wasted?”",
+            "Thin did not answer. She simply went on feeding the larvae, mouthful by mouthful. As they grew, some became workers, some became males, and a few grew wings, ready to fly out and found new hills of their own.",
+            "That winter, an anteater dug open the nest. Thin charged to the front and bit down on the anteater's tongue, holding on to buy time for three young queens behind her, not yet able to fly, to escape into the depths. She herself did not come back.",
+            "When the elder heard of it, he shook his head. “Dying for someone else's children. A poor bargain.”",
+            "But the old accountant of the hill opened an invisible ledger and said, “You have done the sums wrong. Thin and those young queens were sisters, born of the same mother. Half of the genetic instructions flowing through their bodies were identical to Thin's.”",
+            "“If Thin had produced one child of her own, that child would have carried only half of her instructions. She traded one life for the survival of three sisters — three halves preserved. On the ledger, she left behind more of herself than if she had reproduced.”",
+            "The elder fell silent. He had always assumed that life fights only for its own offspring. In truth, what life cares about was never “my children”, but whether the instructions identical to its own keep being passed on.",
+            "When spring came, the three young queens flew out of the nest. Thin had no descendants, but her half had already flown toward three new kingdoms."
+          ],
+          "guess": {
+            "options": [
+              "Kin selection",
+              "Group selection",
+              "Sexual selection"
+            ],
+            "answer": 0
+          },
+          "quiz": {
+            "question": "An animal gives up the chance to have one child of its own and instead saves three full siblings. From the standpoint of gene transmission, is that a good bargain?",
+            "options": [
+              "No — only your own children count",
+              "Yes: three siblings each carry half the same genes, totalling more than one child of your own",
+              "Exactly break-even"
+            ],
+            "answer": 1,
+            "explanation": "Full siblings have a relatedness of one half each; three of them sum to one and a half, more than the one from a single child."
+          },
+          "reveal": {
+            "concept": "Kin selection",
+            "field": "Evolutionary biology · Sociobiology",
+            "explanation": [
+              "This concept is kin selection, proposed by the evolutionary biologist William Hamilton in 1964. It explains an apparent paradox of nature: why many animals sacrifice their own chances to reproduce, and even their lives, for others of their kind.",
+              "The key is that natural selection does not act only on individuals, but on genes. An individual shares a fraction of identical genes with its relatives: full siblings share on average one half, parents and offspring share one half, and cousins share one eighth.",
+              "Hamilton's rule writes this as an inequality: altruistic behaviour is preserved by natural selection when rB is greater than C, where r is the coefficient of relatedness, B is the benefit to the recipient, and C is the cost to the helper. Thin gave up the chance to have one child, so C equals one. She saved three sisters, each with relatedness one half and a combined benefit B of three, so rB equals one and a half, which is greater than one. At the level of genes, the bargain pays.",
+              "This is why ants, bees and other Hymenoptera evolved such highly social divisions of labour: workers give up reproduction and devote themselves to their sisters, because under their unusual genetic system full sisters share three quarters of their genes — helping sisters pays better than having daughters."
+            ],
+            "mapping": [
+              {
+                "from": "Thin never reproduces and only tends the larvae",
+                "to": "Altruistic behaviour: sacrificing your own reproduction to help relatives"
+              },
+              {
+                "from": "The elder says her bloodline has ended",
+                "to": "Judging fitness only at the level of the individual makes altruism look like a loss"
+              },
+              {
+                "from": "The old accountant's invisible ledger",
+                "to": "Inclusive fitness: your own reproduction plus the identical genes you help relatives pass on"
+              },
+              {
+                "from": "One life traded for three sisters",
+                "to": "Hamilton's rule, rB greater than C: one half times three exceeds one"
+              },
+              {
+                "from": "Her half flying toward three new kingdoms",
+                "to": "Genes continuing to be transmitted through relatives, even when the individual leaves no offspring"
+              }
+            ],
+            "limits": [
+              "Kin selection does not mean animals do arithmetic, nor that all altruism comes from relatedness. Reciprocal altruism and selection at the group level can also sustain cooperation, and the simple form of Hamilton's rule assumes costs and benefits add up linearly, while real ecological conditions are usually more complicated."
+            ],
+            "takeaway": "What life fights to protect is not “my children”, but the instructions identical to its own — and the bodies of relatives are vehicles for them too.",
+            "sources": [
+              {
+                "label": "Hamilton (1964), The genetical evolution of social behaviour, Journal of Theoretical Biology",
+                "url": "https://doi.org/10.1016/0022-5193(64)90038-4"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "title": "三人の姉妹",
+          "subtitle": "一匹のアリの帳簿",
+          "story": [
+            "アリ塚の奥深くに、アスという名の働きアリが住んでいた。彼女は生涯、自分の子を産むことはなかった。毎日の仕事は、女王が産んだ幼虫に餌を与え、食料を運び、巣の壁を修繕することだった。",
+            "近くの塚の長老が訪ねてきて、彼女を笑った。「一生働いて、自分の子孫を一人も残さなかった。お前の血筋はお前で終わる。人生を無駄にしたのではないか？」",
+            "アスは答えなかった。ただ幼虫たちに一口ずつ餌を与え続けた。幼虫たちは成長し、ある者は働きアリに、ある者は雄に、そして数匹は羽を持ち、新しい塚を築くために飛び立つ準備をしていた。",
+            "その冬、アリクイが巣を掘り開けた。アスは最前線に飛び出し、アリクイの舌に噛みついて離さなかった。まだ飛べない三匹の若い女王が奥へ逃げる時間を稼ぐためだった。彼女自身は戻ってこなかった。",
+            "それを聞いた長老は首を振った。「他人の子のために死ぬとは、割に合わない話だ」。",
+            "しかし塚の老会計係は、見えない帳簿を開いて言った。「計算が間違っている。アスとあの若い女王たちは、同じ母親から生まれた姉妹だ。彼女たちの体を流れる遺伝の指令の半分は、アスのものとまったく同じだ」。",
+            "「アスが自分の子を一匹産んでも、その子が受け継ぐのは彼女の指令の半分だけだ。彼女は一つの命と引き換えに三人の姉妹を生かした。三つの半分を守ったことになる。帳簿の上では、自分で産むよりも多く、自分を残したのだ」。",
+            "長老は黙り込んだ。彼はずっと、命は自分の子孫のためだけに戦うと思っていた。実際には、命が本当に気にかけているのは「私の子」ではなく、自分と同一の指令が伝え続けられるかどうかだった。",
+            "春が来ると、三匹の若い女王は巣から飛び立った。アスに子孫はいなかったが、彼女の半分はすでに三つの新しい王国へ飛んでいった。"
+          ],
+          "guess": {
+            "options": [
+              "血縁選択",
+              "群選択",
+              "性選択"
+            ],
+            "answer": 0
+          },
+          "quiz": {
+            "question": "ある動物が、自分の子を一匹持つ機会を犠牲にして、同父母のきょうだい三匹を救った。遺伝子の伝達という観点では、割に合う取引だろうか？",
+            "options": [
+              "割に合わない。自分の子でなければ意味がない",
+              "割に合う。三匹のきょうだいはそれぞれ半分の同じ遺伝子を持ち、合計は自分の子一匹を上回る",
+              "ちょうど損益ゼロ"
+            ],
+            "answer": 1,
+            "explanation": "同父母のきょうだいの血縁係数は二分の一ずつで、三匹の合計は一点五となり、自分の子一匹の一を上回る。"
+          },
+          "reveal": {
+            "concept": "血縁選択",
+            "field": "進化生物学 · 社会生物学",
+            "explanation": [
+              "この概念は血縁選択と呼ばれ、進化生物学者ウィリアム・ハミルトンが1964年に提唱した。自然界の見かけ上の矛盾、すなわち、なぜ多くの動物が同類のために自分の繁殖の機会や命さえ犠牲にするのかを説明する。",
+              "鍵は、自然選択が働く単位が個体だけではなく遺伝子であることだ。個体は血縁者と同一の遺伝子の一部を共有している。同父母のきょうだいは平均して二分の一、親と子も二分の一、いとこ同士は八分の一を共有する。",
+              "ハミルトンの法則はこれを不等式で表す。rB が C より大きいとき、利他行動は自然選択によって保持される。ここで r は血縁係数、B は受け手が得る利益、C は助け手が払う代償である。アスは自分の子を一匹持つ機会を犠牲にしたので、C は一に等しい。彼女は三人の姉妹を救い、それぞれの血縁係数は二分の一、利益 B の合計は三なので、rB は一点五となり、一より大きい。遺伝子の水準では、この取引は得なのだ。",
+              "アリやミツバチなどの膜翅目が高度に社会的な分業を進化させたのもこのためだ。働きアリは繁殖を放棄して姉妹のために尽くす。彼女たちの特殊な遺伝システムでは、同父母の姉妹同士の血縁係数は四分の三にもなり、自分の娘を産むより姉妹を助ける方が割に合うからである。"
+            ],
+            "mapping": [
+              {
+                "from": "アスは繁殖せず、幼虫の世話だけをする",
+                "to": "利他行動：自分の繁殖を犠牲にして血縁者を助ける"
+              },
+              {
+                "from": "長老が「血筋が絶えた」と言う",
+                "to": "適応度を個体の水準だけで見ると、利他行動は損失に見える"
+              },
+              {
+                "from": "老会計係の見えない帳簿",
+                "to": "包括適応度：自分の繁殖に、血縁者が伝える同一遺伝子への貢献を加えたもの"
+              },
+              {
+                "from": "一つの命と三人の姉妹の交換",
+                "to": "ハミルトンの法則 rB 大なり C：二分の一かける三は一を上回る"
+              },
+              {
+                "from": "彼女の半分が三つの新しい王国へ飛ぶ",
+                "to": "個体に子孫がなくても、遺伝子は血縁者を通じて伝え続けられる"
+              }
+            ],
+            "limits": [
+              "血縁選択は、動物が計算をしているという意味ではないし、すべての利他行動が血縁に由来するという意味でもない。互恵的利他行動や群の水準の選択も協力を維持しうるし、ハミルトンの法則の単純な形は代償と利益が線形に加算できることを仮定しているが、実際の生態条件はもっと複雑である。"
+            ],
+            "takeaway": "命が命がけで守るのは「私の子」ではなく、自分と同一の指令である。血縁者の体も、その乗り物なのだ。",
+            "sources": [
+              {
+                "label": "Hamilton (1964), The genetical evolution of social behaviour, Journal of Theoretical Biology",
+                "url": "https://doi.org/10.1016/0022-5193(64)90038-4"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
       "date": "2026-12-13",
       "issue": 1,
       "reveal": {
