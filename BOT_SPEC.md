@@ -16,6 +16,7 @@
 - 盡量到故事快結束時，才讓讀者意識到講的是什麼；最後一兩段可以出現點題句，但概念名稱留到揭曉區。
 - 揭曉區包含：概念名稱、所屬領域、解釋（兩到四段，含必要的數字或公式，用純文字表達）、隱喻對照（逐項）、隱喻的邊界（這個比喻在哪裡不成立或容易誤導）、一句話帶走、延伸閱讀（至少一個權威來源連結，優先原始論文或大學頁面）。
 - 每則標示學科與難度：學科寫在揭曉區的 `field`（三語同步）；難度寫在故事頂層的 `difficulty`，只能是 `intro`（入門：概念本身不需先修知識、解釋以直觀與簡單算術為主）或 `advanced`（進階：需要熵、期望值等先修概念，或解釋涉及公式與多層推理）。難度是語言中立的索引欄位，不要翻譯進 i18n。網站只在頁首顯示難度（不顯示學科，以免在揭曉前提示概念），揭曉區與往日列表同時顯示學科與難度，方便讀者按程度挑讀。
+- 每則附開頭反常識問題 `hook`（三語同步，CEO 2026-12-16 定）：故事正文之前顯示，一句話拋出與常識相悖的現象或問題勾住讀者，不洩露概念名稱、不給答案。
 - 每則附互動題（三語同步）：`guess` 是揭曉前三選一，選項包含正確概念和兩個相近、容易混淆的真實概念，正確答案位置不要固定；`quiz` 是揭曉後一道生活情境三選一，附一句解釋。
 - 數字必須算對；寫之前自己驗算一遍。
 
@@ -33,9 +34,9 @@
   "story": ["中文段落"],
   "reveal": { "concept": "中文概念名稱" },
   "i18n": {
-    "zh": {"title": "…", "subtitle": "…", "story": ["…"], "guess": {"options": ["…", "…", "…"], "answer": 1}, "quiz": {"question": "…", "options": ["…", "…", "…"], "answer": 0, "explanation": "…"}, "reveal": {"concept": "…", "field": "…", "explanation": ["…"], "mapping": [{"from": "…", "to": "…"}], "limits": ["…"], "takeaway": "…", "sources": [{"label": "…", "url": "https://..."}]}},
-    "en": {"title": "…", "subtitle": "…", "story": ["…"], "guess": {"options": ["…", "…", "…"], "answer": 1}, "quiz": {"question": "…", "options": ["…", "…", "…"], "answer": 0, "explanation": "…"}, "reveal": {"concept": "…", "field": "…", "explanation": ["…"], "mapping": [{"from": "…", "to": "…"}], "limits": ["…"], "takeaway": "…", "sources": [{"label": "…", "url": "https://..."}]}},
-    "ja": {"title": "…", "subtitle": "…", "story": ["…"], "guess": {"options": ["…", "…", "…"], "answer": 1}, "quiz": {"question": "…", "options": ["…", "…", "…"], "answer": 0, "explanation": "…"}, "reveal": {"concept": "…", "field": "…", "explanation": ["…"], "mapping": [{"from": "…", "to": "…"}], "limits": ["…"], "takeaway": "…", "sources": [{"label": "…", "url": "https://..."}]}}
+    "zh": {"title": "…", "subtitle": "…", "hook": "…", "story": ["…"], "guess": {"options": ["…", "…", "…"], "answer": 1}, "quiz": {"question": "…", "options": ["…", "…", "…"], "answer": 0, "explanation": "…"}, "reveal": {"concept": "…", "field": "…", "explanation": ["…"], "mapping": [{"from": "…", "to": "…"}], "limits": ["…"], "takeaway": "…", "sources": [{"label": "…", "url": "https://..."}]}},
+    "en": {"title": "…", "subtitle": "…", "hook": "…", "story": ["…"], "guess": {"options": ["…", "…", "…"], "answer": 1}, "quiz": {"question": "…", "options": ["…", "…", "…"], "answer": 0, "explanation": "…"}, "reveal": {"concept": "…", "field": "…", "explanation": ["…"], "mapping": [{"from": "…", "to": "…"}], "limits": ["…"], "takeaway": "…", "sources": [{"label": "…", "url": "https://..."}]}},
+    "ja": {"title": "…", "subtitle": "…", "hook": "…", "story": ["…"], "guess": {"options": ["…", "…", "…"], "answer": 1}, "quiz": {"question": "…", "options": ["…", "…", "…"], "answer": 0, "explanation": "…"}, "reveal": {"concept": "…", "field": "…", "explanation": ["…"], "mapping": [{"from": "…", "to": "…"}], "limits": ["…"], "takeaway": "…", "sources": [{"label": "…", "url": "https://..."}]}}
   }
 }
 ```

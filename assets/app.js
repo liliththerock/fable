@@ -351,6 +351,7 @@
         "<span class=\"dot\">◆</span><span>" + esc(raw.date) + "</span>" + difficultyChip(raw) + "</div>" +
         "<h1 class=\"story-title\">" + esc(ui.quote(story.title)) + "</h1>" +
         (story.subtitle ? "<p class=\"story-subtitle\">" + esc(story.subtitle) + "</p>" : "") +
+        (story.hook ? "<p class=\"story-hook\">" + esc(story.hook) + "</p>" : "") +
         "<div class=\"story-body\">" + paragraphs(story.story) + "</div>" +
         "<p class=\"story-end\">◆ ◆ ◆</p>" +
         "<section class=\"reveal-box\" id=\"reveal-box\">" +

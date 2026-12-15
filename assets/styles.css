@@ -124,6 +124,15 @@ h1.story-title {
   font-size: 16px;
 }
 
+.story-hook {
+  font-size: clamp(20px, 4.5vw, 26px);
+  font-weight: 600;
+  line-height: 1.55;
+  margin: -12px 0 36px;
+  padding-left: 16px;
+  border-left: 3px solid var(--accent);
+}
+
 .story-body p {
   font-size: 19px;
   margin: 0 0 1.35em;

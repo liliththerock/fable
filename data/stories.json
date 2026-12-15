@@ -139,7 +139,8 @@
                 "url": "https://doi.org/10.1136/bmj.292.6524.879"
               }
             ]
-          }
+          },
+          "hook": "兩支挖井隊，淺井深井都贏的那支，總賬反而輸了——數字重算三遍都沒錯，怎麼可能？"
         },
         "en": {
           "title": "The Winner in the Hard Wells",
@@ -217,7 +218,8 @@
                 "url": "https://doi.org/10.1136/bmj.292.6524.879"
               }
             ]
-          }
+          },
+          "hook": "Two well-digging crews: the one that wins in shallow wells and in deep wells loses the total account — and the numbers check out three times over. How?"
         },
         "ja": {
           "title": "難しい井戸の勝者",
@@ -295,7 +297,8 @@
                 "url": "https://doi.org/10.1136/bmj.292.6524.879"
               }
             ]
-          }
+          },
+          "hook": "井戸掘りの二つの隊。浅い井戸でも深い井戸でも勝った隊が、総勘定では負けている——数字を三度検算しても間違いはない。なぜ？"
         }
       }
     },
@@ -432,7 +435,8 @@
                 "url": "https://doi.org/10.1147/rd.53.0183"
               }
             ]
-          }
+          },
+          "hook": "如果有一隻小妖守在門口，只讓快的分子過去、慢的留下，冰箱不用插電也能自己變冷嗎？"
         },
         "en": {
           "title": "The Gatekeeper Imp",
@@ -507,7 +511,8 @@
                 "url": "https://doi.org/10.1147/rd.53.0183"
               }
             ]
-          }
+          },
+          "hook": "If a tiny demon at a door lets only fast molecules through and keeps the slow ones back, could a fridge cool itself without being plugged in?"
         },
         "ja": {
           "title": "門番の小鬼",
@@ -582,7 +587,8 @@
                 "url": "https://doi.org/10.1147/rd.53.0183"
               }
             ]
-          }
+          },
+          "hook": "扉に小さな妖精がいて、速い分子だけを通し、遅い分子を留め置いたら、冷蔵庫はコンセントなしで冷えるだろうか？"
         }
       }
     },
@@ -719,7 +725,8 @@
                 "url": "https://doi.org/10.1016/0022-5193(64)90038-4"
               }
             ]
-          }
+          },
+          "hook": "為救三個妹妹跳進河裡，和為救自己跳進河裡，算不算同一筆賬？"
         },
         "en": {
           "title": "Three Sisters",
@@ -794,7 +801,8 @@
                 "url": "https://doi.org/10.1016/0022-5193(64)90038-4"
               }
             ]
-          }
+          },
+          "hook": "Is jumping into a river to save three sisters the same bargain as jumping in to save yourself?"
         },
         "ja": {
           "title": "三人の姉妹",
@@ -869,7 +877,8 @@
                 "url": "https://doi.org/10.1016/0022-5193(64)90038-4"
               }
             ]
-          }
+          },
+          "hook": "三人の妹を救うために川に飛び込むことと、自分を救うために飛び込むことは、同じ勘定になるだろうか？"
         }
       }
     },
@@ -1014,7 +1023,8 @@
             ],
             "answer": 1,
             "explanation": "平均值被少數極端贏家拉高；沿著自己那條路徑走，乘法效應會讓典型結果低於平均。"
-          }
+          },
+          "hook": "一個人每天賺的錢，和一百個人平均每天賺的錢，為什麼可以完全不是一回事？"
         },
         "en": {
           "title": "The Sacred Coin",
@@ -1093,7 +1103,8 @@
             ],
             "answer": 1,
             "explanation": "The average is pulled up by a few extreme winners. Along your own single path, multiplication makes the typical outcome worse than the average."
-          }
+          },
+          "hook": "Why can what one person earns day after day be a completely different story from what a hundred people earn on average?"
         },
         "ja": {
           "title": "聖なるコイン",
@@ -1172,7 +1183,8 @@
             ],
             "answer": 1,
             "explanation": "平均は少数の極端な勝者に引き上げられている。自分の一つの経路では、掛け算の効果により典型的な結果は平均より悪くなる。"
-          }
+          },
+          "hook": "一人が毎日稼ぐお金と、百人が平均して毎日稼ぐお金は、なぜまったく別の話になりうるのだろう？"
         }
       }
     }
