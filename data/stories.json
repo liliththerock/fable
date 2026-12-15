@@ -1,6 +1,305 @@
 {
   "stories": [
     {
+      "issue": 4,
+      "date": "2026-12-16",
+      "difficulty": "intro",
+      "title": "難井裡的贏家",
+      "subtitle": "一百口井的總賬",
+      "story": [
+        "那一年大旱，鎮上決定新挖兩百口井，請來兩支隊伍：阿青帶的青石隊，和阿白帶的白沙隊。兩隊各挖一百口，挖出水就算成功。鎮長說，年底誰的成功率最高，明年的工程就全交給誰。",
+        "井有兩種。一種在河邊的淺土裡，鋤頭下去不久就能見濕；另一種在山腳的岩層裡，要鑿很深，十口裡總有幾口是乾的。分派工作時沒有人多想，河邊的村子先找上白沙隊，山腳的村子則大多請了青石隊。",
+        "年底結賬，賬房把兩隊的數字寫在大木牌上：白沙隊一百口成功八十二口，成功率百分之八十二；青石隊一百口成功七十八口，百分之七十八。鎮長點點頭，拿起印章，準備把明年的工程判給白沙隊。",
+        "這時，年輕的賬房學徒忽然說：「等等。請讓我把淺井和深井分開算。」他把賬本翻到另一頁：淺土裡，青石隊挖二十口、成功十八口，是百分之九十；白沙隊挖八十口、成功六十八口，是百分之八十五。岩層裡，青石隊挖八十口、成功六十口，是百分之七十五；白沙隊挖二十口、成功十四口，是百分之七十。",
+        "人群安靜下來。淺井裡青石隊贏，深井裡也是青石隊贏，可是一百口的總賬，贏的卻是白沙隊。鎮長讓人把數字重算三遍，一個也沒有錯。",
+        "學徒指著賬本說：「白沙隊的一百口裡，有八十口是容易的淺井；青石隊的一百口裡，有八十口是難挖的深井。淺井本來就容易出水，誰接的淺井多，總成功率就被往上抬。總賬比的不只是手藝，還有誰分到了比較容易的活。」",
+        "鎮長放下印章，問道：「那明年到底該請誰？」學徒說：「如果明年還是同樣的地，同一種井裡，青石隊都做得更好。只是下次分派之前，先想清楚我們要比的是什麼。」",
+        "那塊大木牌後來一直掛在鎮公所門口。數字沒有撒謊，它只是回答了另一個問題。而看懂賬的人，在比較之前，會先問一句：這兩筆總數背後，裝的是不是同樣的東西？"
+      ],
+      "reveal": {
+        "concept": "辛普森悖論",
+        "field": "統計學 · 因果推論",
+        "explanation": [
+          "這個現象叫辛普森悖論，以統計學家愛德華·辛普森一九五一年的論文命名：一個趨勢在每個分組裡都成立，把分組合併之後，方向卻可以反過來。故事裡青石隊在淺井（百分之九十對八十五）和深井（百分之七十五對七十）都領先，總成功率卻以百分之七十八對八十二落後。",
+          "原因在於總率是加權平均，權重就是各組所佔的比例。青石隊的總率是 0.2×90%＋0.8×75%＝78%，大部分權重壓在難挖的深井上；白沙隊是 0.8×85%＋0.2×70%＝82%，大部分權重在容易的淺井上。地質這種同時影響「分到哪一隊」和「成功機會」的變量，叫混雜變量；不處理它，比較就會把任務難度誤認為能力差距。",
+          "這不是紙上遊戲。一九八六年《英國醫學雜誌》比較兩種腎結石治療：總成功率一種是百分之七十八（273/350），另一種是百分之八十三（289/350）；但分開看，小結石是百分之九十三（81/87）對八十七（234/270），大結石是百分之七十三（192/263）對六十九（55/80）——總賬輸的那種治療，在兩組裡反而都贏，因為它接了更多難治的大結石。",
+          "所以面對任何總平均，先問三件事：分組比例是否相同？有沒有混雜變量？我要回答的是整體結果，還是同等條件下的效果？選錯問題，算得再準也沒有用。"
+        ],
+        "mapping": [
+          {
+            "from": "淺土井和岩層深井",
+            "to": "混雜變量：同時影響分組比例與成功機會的地質條件"
+          },
+          {
+            "from": "白沙隊八十口是淺井，青石隊八十口是深井",
+            "to": "兩組的權重不同，總率是被任務組合加權過的平均"
+          },
+          {
+            "from": "青石隊兩種井都贏，總賬卻輸",
+            "to": "辛普森悖論：分組趨勢合併後方向反轉"
+          },
+          {
+            "from": "重算三遍都沒有錯",
+            "to": "悖論不是算術錯誤，而是比較的問題問錯了"
+          },
+          {
+            "from": "鎮長先放下印章",
+            "to": "做決定前先分層或調整混雜變量，再比較效果"
+          }
+        ],
+        "limits": [
+          "分組不總是正確答案。如果分組依據是結果之後才產生的變量（例如只看成功挖出水的人再比較），分層反而會製造偏差；如果分組變量是治療影響結果的中途環節，調整它也會把真實效果抹掉。該不該分組，取決於變量之間的因果順序，不能只看數字好看與否。此外，故事裡的樣本是整齊的一百口，現實數據還要考慮隨機波動與不確定性。"
+        ],
+        "takeaway": "總平均會把「做得好不好」和「分到的活難不難」混在一起；比較之前，先把兩件事分開。",
+        "sources": [
+          {
+            "label": "Simpson (1951), The Interpretation of Interaction in Contingency Tables, Journal of the Royal Statistical Society",
+            "url": "https://doi.org/10.1111/j.2517-6161.1951.tb00003.x"
+          },
+          {
+            "label": "Charig et al. (1986), Comparison of treatment of renal calculi by open surgery, percutaneous nephrolithotomy, and extracorporeal shockwave lithotripsy, BMJ",
+            "url": "https://doi.org/10.1136/bmj.292.6524.879"
+          }
+        ]
+      },
+      "i18n": {
+        "zh": {
+          "title": "難井裡的贏家",
+          "subtitle": "一百口井的總賬",
+          "story": [
+            "那一年大旱，鎮上決定新挖兩百口井，請來兩支隊伍：阿青帶的青石隊，和阿白帶的白沙隊。兩隊各挖一百口，挖出水就算成功。鎮長說，年底誰的成功率最高，明年的工程就全交給誰。",
+            "井有兩種。一種在河邊的淺土裡，鋤頭下去不久就能見濕；另一種在山腳的岩層裡，要鑿很深，十口裡總有幾口是乾的。分派工作時沒有人多想，河邊的村子先找上白沙隊，山腳的村子則大多請了青石隊。",
+            "年底結賬，賬房把兩隊的數字寫在大木牌上：白沙隊一百口成功八十二口，成功率百分之八十二；青石隊一百口成功七十八口，百分之七十八。鎮長點點頭，拿起印章，準備把明年的工程判給白沙隊。",
+            "這時，年輕的賬房學徒忽然說：「等等。請讓我把淺井和深井分開算。」他把賬本翻到另一頁：淺土裡，青石隊挖二十口、成功十八口，是百分之九十；白沙隊挖八十口、成功六十八口，是百分之八十五。岩層裡，青石隊挖八十口、成功六十口，是百分之七十五；白沙隊挖二十口、成功十四口，是百分之七十。",
+            "人群安靜下來。淺井裡青石隊贏，深井裡也是青石隊贏，可是一百口的總賬，贏的卻是白沙隊。鎮長讓人把數字重算三遍，一個也沒有錯。",
+            "學徒指著賬本說：「白沙隊的一百口裡，有八十口是容易的淺井；青石隊的一百口裡，有八十口是難挖的深井。淺井本來就容易出水，誰接的淺井多，總成功率就被往上抬。總賬比的不只是手藝，還有誰分到了比較容易的活。」",
+            "鎮長放下印章，問道：「那明年到底該請誰？」學徒說：「如果明年還是同樣的地，同一種井裡，青石隊都做得更好。只是下次分派之前，先想清楚我們要比的是什麼。」",
+            "那塊大木牌後來一直掛在鎮公所門口。數字沒有撒謊，它只是回答了另一個問題。而看懂賬的人，在比較之前，會先問一句：這兩筆總數背後，裝的是不是同樣的東西？"
+          ],
+          "guess": {
+            "options": [
+              "倖存者偏差",
+              "辛普森悖論",
+              "回歸平均值"
+            ],
+            "answer": 1
+          },
+          "quiz": {
+            "question": "甲醫院的總死亡率比乙醫院高，可是輕症和重症分開看，甲醫院兩類都比較低。最合理的解釋是什麼？",
+            "options": [
+              "數字一定有人造假",
+              "甲醫院每一類病人都照顧得比較差",
+              "甲醫院接收的重症比例高得多，總死亡率被病例組合拉高了"
+            ],
+            "answer": 2,
+            "explanation": "總率同時反映治療品質和病例難度；分組比較才能把兩者分開。"
+          },
+          "reveal": {
+            "concept": "辛普森悖論",
+            "field": "統計學 · 因果推論",
+            "explanation": [
+              "這個現象叫辛普森悖論，以統計學家愛德華·辛普森一九五一年的論文命名：一個趨勢在每個分組裡都成立，把分組合併之後，方向卻可以反過來。故事裡青石隊在淺井（百分之九十對八十五）和深井（百分之七十五對七十）都領先，總成功率卻以百分之七十八對八十二落後。",
+              "原因在於總率是加權平均，權重就是各組所佔的比例。青石隊的總率是 0.2×90%＋0.8×75%＝78%，大部分權重壓在難挖的深井上；白沙隊是 0.8×85%＋0.2×70%＝82%，大部分權重在容易的淺井上。地質這種同時影響「分到哪一隊」和「成功機會」的變量，叫混雜變量；不處理它，比較就會把任務難度誤認為能力差距。",
+              "這不是紙上遊戲。一九八六年《英國醫學雜誌》比較兩種腎結石治療：總成功率一種是百分之七十八（273/350），另一種是百分之八十三（289/350）；但分開看，小結石是百分之九十三（81/87）對八十七（234/270），大結石是百分之七十三（192/263）對六十九（55/80）——總賬輸的那種治療，在兩組裡反而都贏，因為它接了更多難治的大結石。",
+              "所以面對任何總平均，先問三件事：分組比例是否相同？有沒有混雜變量？我要回答的是整體結果，還是同等條件下的效果？選錯問題，算得再準也沒有用。"
+            ],
+            "mapping": [
+              {
+                "from": "淺土井和岩層深井",
+                "to": "混雜變量：同時影響分組比例與成功機會的地質條件"
+              },
+              {
+                "from": "白沙隊八十口是淺井，青石隊八十口是深井",
+                "to": "兩組的權重不同，總率是被任務組合加權過的平均"
+              },
+              {
+                "from": "青石隊兩種井都贏，總賬卻輸",
+                "to": "辛普森悖論：分組趨勢合併後方向反轉"
+              },
+              {
+                "from": "重算三遍都沒有錯",
+                "to": "悖論不是算術錯誤，而是比較的問題問錯了"
+              },
+              {
+                "from": "鎮長先放下印章",
+                "to": "做決定前先分層或調整混雜變量，再比較效果"
+              }
+            ],
+            "limits": [
+              "分組不總是正確答案。如果分組依據是結果之後才產生的變量（例如只看成功挖出水的人再比較），分層反而會製造偏差；如果分組變量是治療影響結果的中途環節，調整它也會把真實效果抹掉。該不該分組，取決於變量之間的因果順序，不能只看數字好看與否。此外，故事裡的樣本是整齊的一百口，現實數據還要考慮隨機波動與不確定性。"
+            ],
+            "takeaway": "總平均會把「做得好不好」和「分到的活難不難」混在一起；比較之前，先把兩件事分開。",
+            "sources": [
+              {
+                "label": "Simpson (1951), The Interpretation of Interaction in Contingency Tables, Journal of the Royal Statistical Society",
+                "url": "https://doi.org/10.1111/j.2517-6161.1951.tb00003.x"
+              },
+              {
+                "label": "Charig et al. (1986), Comparison of treatment of renal calculi by open surgery, percutaneous nephrolithotomy, and extracorporeal shockwave lithotripsy, BMJ",
+                "url": "https://doi.org/10.1136/bmj.292.6524.879"
+              }
+            ]
+          }
+        },
+        "en": {
+          "title": "The Winner in the Hard Wells",
+          "subtitle": "The total account of a hundred wells",
+          "story": [
+            "In the year of the great drought, the town decided to dig two hundred new wells and hired two crews: A-Qing's Bluestone crew and A-Bai's Whitesand crew. Each crew would dig a hundred wells, and a well counted as a success if it struck water. The mayor announced that whichever crew had the higher success rate at year's end would get all of next year's work.",
+            "There were two kinds of wells. Some sat in the shallow soil by the river, where a spade soon turned up damp earth. Others sat in the rock at the foot of the hills, where the digging went deep and several wells in ten came up dry. Nobody thought much about the assignments: the riverside villages happened to call the Whitesand crew first, while most of the hillside villages hired Bluestone.",
+            "At the year's end, the accountant wrote the figures on a big wooden board: Whitesand, eighty-two successes out of a hundred wells, a rate of 82 percent; Bluestone, seventy-eight out of a hundred, 78 percent. The mayor nodded and picked up his seal, ready to award next year's work to Whitesand.",
+            "Then the young accounting apprentice spoke up. “Wait. Let me separate the shallow wells from the deep ones.” He turned the ledger to another page. In shallow soil, Bluestone had dug twenty wells and succeeded with eighteen: 90 percent. Whitesand had dug eighty and succeeded with sixty-eight: 85 percent. In rock, Bluestone had dug eighty and succeeded with sixty: 75 percent. Whitesand had dug twenty and succeeded with fourteen: 70 percent.",
+            "The crowd fell silent. Bluestone had won among the shallow wells and won among the deep wells, yet in the total account of a hundred, Whitesand was ahead. The mayor had the numbers checked three times. Not one of them was wrong.",
+            "The apprentice pointed at the ledger. “Of Whitesand's hundred wells, eighty were easy shallow ones. Of Bluestone's hundred, eighty were hard wells in rock. Shallow wells strike water more easily to begin with, so whoever takes more of them gets their total rate lifted. The total compares not only skill, but also who was handed the easier work.”",
+            "The mayor set down his seal. “Then whom should we hire next year?” “If next year's ground is the same,” said the apprentice, “Bluestone did better at each kind of well. But before we assign the work next time, let us be clear about what we are comparing.”",
+            "The big wooden board hung by the town hall door ever after. The numbers had not lied; they had simply answered a different question. And anyone who knows how to read an account asks, before comparing: do these two totals contain the same things?"
+          ],
+          "guess": {
+            "options": [
+              "Survivorship bias",
+              "Simpson's paradox",
+              "Regression to the mean"
+            ],
+            "answer": 1
+          },
+          "quiz": {
+            "question": "Hospital A's overall mortality rate is higher than Hospital B's, yet A does better for both mild and severe cases separately. What is the most reasonable explanation?",
+            "options": [
+              "Someone must have faked the numbers",
+              "Hospital A treats every kind of patient worse",
+              "Hospital A takes a far higher share of severe cases, so its overall rate is pulled up by its case mix"
+            ],
+            "answer": 2,
+            "explanation": "An overall rate reflects both quality of care and difficulty of cases; comparing within groups separates the two."
+          },
+          "reveal": {
+            "concept": "Simpson's paradox",
+            "field": "Statistics · Causal inference",
+            "explanation": [
+              "This phenomenon is called Simpson's paradox, after statistician Edward Simpson's 1951 paper: a trend can hold within every subgroup and yet reverse when the subgroups are combined. In the story, Bluestone leads in shallow wells (90 percent to 85) and in deep wells (75 percent to 70), but trails in the overall rate, 78 percent to 82.",
+              "The reason is that an overall rate is a weighted average, and the weights are the proportions in each group. Bluestone's total is 0.2×90% + 0.8×75% = 78%, with most of the weight on hard wells in rock; Whitesand's is 0.8×85% + 0.2×70% = 82%, with most of the weight on easy shallow wells. Geology, which affects both which crew gets the job and the chance of success, is a confounding variable; ignore it, and the comparison mistakes the difficulty of the task for a difference in ability.",
+              "This is no paper game. In 1986 the BMJ compared two treatments for kidney stones: overall success rates were 78 percent (273/350) for one and 83 percent (289/350) for the other. But split by stone size, small stones gave 93 percent (81/87) versus 87 percent (234/270), and large stones 73 percent (192/263) versus 69 percent (55/80). The treatment that lost the total won in both groups, because it had taken on more of the harder large stones.",
+              "So before trusting any overall average, ask three things: are the group proportions the same? Is there a confounding variable? And am I asking about the overall outcome, or about the effect under equal conditions? Answer the wrong question, and no amount of accurate arithmetic will save you."
+            ],
+            "mapping": [
+              {
+                "from": "Shallow soil wells and deep wells in rock",
+                "to": "The confounding variable: geology, which affects both assignment and the chance of success"
+              },
+              {
+                "from": "Eighty of Whitesand's wells were shallow; eighty of Bluestone's were deep",
+                "to": "Different weights: each total is an average weighted by the mix of tasks"
+              },
+              {
+                "from": "Bluestone wins both kinds of well but loses the total",
+                "to": "Simpson's paradox: the subgroup trend reverses when groups are combined"
+              },
+              {
+                "from": "The numbers were checked three times without error",
+                "to": "The paradox is not an arithmetic mistake but a wrongly posed comparison"
+              },
+              {
+                "from": "The mayor sets down his seal",
+                "to": "Stratify or adjust for confounders before deciding"
+              }
+            ],
+            "limits": [
+              "Splitting into groups is not always the right answer. If the grouping variable arises after the outcome — comparing only wells that struck water, say — stratifying can create bias instead; and if it lies on the path by which a treatment affects the result, adjusting for it can erase a real effect. Whether to group depends on the causal order of the variables, not on which numbers look better. Real data also carry random variation and uncertainty, unlike the story's tidy hundreds."
+            ],
+            "takeaway": "An overall average mixes “how well you did” with “how hard your share was.” Separate the two before comparing.",
+            "sources": [
+              {
+                "label": "Simpson (1951), The Interpretation of Interaction in Contingency Tables, Journal of the Royal Statistical Society",
+                "url": "https://doi.org/10.1111/j.2517-6161.1951.tb00003.x"
+              },
+              {
+                "label": "Charig et al. (1986), Comparison of treatment of renal calculi by open surgery, percutaneous nephrolithotomy, and extracorporeal shockwave lithotripsy, BMJ",
+                "url": "https://doi.org/10.1136/bmj.292.6524.879"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "title": "難しい井戸の勝者",
+          "subtitle": "百本の井戸の総勘定",
+          "story": [
+            "大干ばつの年、町は新しい井戸を二百本掘ることにし、二つの隊を雇った。阿青（アーチン）の率いる青石隊と、阿白（アーバイ）の率いる白沙隊である。各隊が百本ずつ掘り、水が出れば成功とする。町長は言った。年末に成功率の高いほうに、来年の仕事をすべて任せる、と。",
+            "井戸には二種類あった。一つは川辺の浅い土に掘るもので、鍬を入れればすぐに湿った土が出てくる。もう一つは山裾の岩盤に掘るもので、深く掘らねばならず、十本に数本は涸れてしまう。仕事の割り振りに誰も深く考えなかった。川辺の村々は先に白沙隊を呼び、山裾の村々はたいてい青石隊を雇った。",
+            "年末、会計係が大きな木の板に数字を書いた。白沙隊は百本中八十二本成功、成功率八十二パーセント。青石隊は百本中七十八本、七十八パーセント。町長はうなずき、来年の仕事を白沙隊に与えようと印鑑を手に取った。",
+            "そのとき、若い会計の見習いが声を上げた。「待ってください。浅い井戸と深い井戸を分けて計算させてください」。彼は帳簿の別の頁を開いた。浅い土では、青石隊は二十本掘って十八本成功、九十パーセント。白沙隊は八十本掘って六十八本成功、八十五パーセント。岩盤では、青石隊は八十本掘って六十本成功、七十五パーセント。白沙隊は二十本掘って十四本成功、七十パーセントだった。",
+            "人々は静まり返った。浅い井戸でも青石隊が勝ち、深い井戸でも青石隊が勝っているのに、百本の総勘定では白沙隊が勝っている。町長は数字を三度検算させたが、一つも間違っていなかった。",
+            "見習いは帳簿を指して言った。「白沙隊の百本のうち八十本は、掘りやすい浅い井戸です。青石隊の百本のうち八十本は、掘りにくい深い井戸です。浅い井戸はもともと水が出やすい。浅い井戸を多く引き受けた隊は、全体の成功率が押し上げられます。総勘定が比べているのは腕前だけではなく、誰が楽な仕事を割り当てられたかでもあるのです」。",
+            "町長は印鑑を置いて尋ねた。「では来年は誰を雇えばよいのか」。見習いは答えた。「来年も同じ土地なら、どちらの井戸でも青石隊のほうがよくやっています。ただ次に仕事を割り振る前に、何を比べたいのかをはっきりさせましょう」。",
+            "あの大きな木の板は、その後ずっと町役場の入口に掛けられた。数字は嘘をついていなかった。ただ、別の問いに答えていただけである。勘定の読める者は、比べる前にまず問う。この二つの合計の中身は、果たして同じものなのか、と。"
+          ],
+          "guess": {
+            "options": [
+              "生存者バイアス",
+              "シンプソンのパラドックス",
+              "平均への回帰"
+            ],
+            "answer": 1
+          },
+          "quiz": {
+            "question": "甲病院の全体の死亡率は乙病院より高いのに、軽症と重症に分けて見ると、どちらも甲病院のほうが低い。最も妥当な説明はどれか。",
+            "options": [
+              "数字が改ざんされているに違いない",
+              "甲病院はどの患者に対しても対応が悪い",
+              "甲病院は重症患者の割合がずっと高く、全体の死亡率が症例構成に押し上げられている"
+            ],
+            "answer": 2,
+            "explanation": "全体の率は治療の質と症例の難しさの両方を反映する。グループごとに比べれば、その二つを分けられる。"
+          },
+          "reveal": {
+            "concept": "シンプソンのパラドックス",
+            "field": "統計学 · 因果推論",
+            "explanation": [
+              "この現象はシンプソンのパラドックスと呼ばれ、統計学者エドワード・シンプソンの一九五一年の論文にちなむ。すべてのサブグループで成り立つ傾向が、グループを合算すると逆転することがある。物語では青石隊は浅い井戸（九十対八十五パーセント）でも深い井戸（七十五対七十パーセント）でも勝っているのに、全体の成功率では七十八対八十二パーセントで負けている。",
+              "理由は、全体の率が加重平均であり、その重みが各グループの割合だからである。青石隊の全体は 0.2×90%＋0.8×75%＝78% で、重みの大半は掘りにくい岩盤の井戸にかかっている。白沙隊は 0.8×85%＋0.2×70%＝82% で、重みの大半は掘りやすい浅い井戸にかかっている。どの隊に仕事が回るかと成功の見込みの両方に影響する地質のような変数を交絡変数と呼ぶ。これを無視すると、仕事の難しさを能力の差と取り違えてしまう。",
+              "これは紙の上の遊びではない。一九八六年に『BMJ』が腎結石の二つの治療法を比較した。全体の成功率は一方が七十八パーセント（273/350）、他方が八十三パーセント（289/350）だった。しかし結石の大きさで分けると、小さい結石では九十三パーセント（81/87）対八十七パーセント（234/270）、大きい結石では七十三パーセント（192/263）対六十九パーセント（55/80）となり、総勘定で負けた治療法が両グループで勝っていた。難しい大きな結石を多く引き受けていたからである。",
+              "だから全体の平均を信じる前に三つ問うべきである。グループの割合は同じか。交絡変数はないか。知りたいのは全体の結果か、それとも同条件での効果か。問いを間違えれば、計算がどれほど正確でも役に立たない。"
+            ],
+            "mapping": [
+              {
+                "from": "浅い土の井戸と岩盤の深い井戸",
+                "to": "交絡変数：割り当てと成功の見込みの両方に影響する地質"
+              },
+              {
+                "from": "白沙隊の八十本は浅い井戸、青石隊の八十本は深い井戸",
+                "to": "重みの違い：各全体率は仕事の構成で重み付けされた平均"
+              },
+              {
+                "from": "青石隊は両種の井戸で勝ち、総勘定で負ける",
+                "to": "シンプソンのパラドックス：合算するとサブグループの傾向が逆転する"
+              },
+              {
+                "from": "三度検算しても間違いがない",
+                "to": "パラドックスは計算ミスではなく、比較の問いの立て方の問題"
+              },
+              {
+                "from": "町長が印鑑を置く",
+                "to": "決定の前に層別するか交絡変数を調整してから比べる"
+              }
+            ],
+            "limits": [
+              "グループに分けることが常に正解とは限らない。グループ分けの変数が結果の後で生じる場合（たとえば水の出た井戸だけを比べる場合）、層別はかえって偏りを生む。治療が結果に影響する途中の環である場合、それを調整すると本当の効果が消えてしまう。分けるべきかどうかは変数間の因果の順序で決まり、数字の見栄えでは決まらない。また現実のデータには、物語のきれいな百本とは違い、偶然のばらつきと不確実性がある。"
+            ],
+            "takeaway": "全体の平均は「どれだけうまくやったか」と「引き受けた仕事がどれだけ難しかったか」を混ぜてしまう。比べる前に、その二つを分けよう。",
+            "sources": [
+              {
+                "label": "Simpson (1951), The Interpretation of Interaction in Contingency Tables, Journal of the Royal Statistical Society",
+                "url": "https://doi.org/10.1111/j.2517-6161.1951.tb00003.x"
+              },
+              {
+                "label": "Charig et al. (1986), Comparison of treatment of renal calculi by open surgery, percutaneous nephrolithotomy, and extracorporeal shockwave lithotripsy, BMJ",
+                "url": "https://doi.org/10.1136/bmj.292.6524.879"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
       "issue": 3,
       "date": "2026-12-15",
       "difficulty": "advanced",
