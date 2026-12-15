@@ -51,6 +51,248 @@ a:hover { text-decoration: underline; }
   gap: 16px;
   flex-wrap: wrap;
 }
+.tagline { order: 2; }
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--ink);
+}
+.brand:hover { text-decoration: none; }
+
+.brand-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.brand-text {
+  font-family: "Noto Sans TC", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.42em;
+  font-size: 15px;
+}
+
+.tagline {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 14px;
+  letter-spacing: 0.12em;
+}
+
+.app {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px 24px 64px;
+}
+
+.loading, .error { color: var(--ink-soft); text-align: center; padding: 64px 0; }
+
+.issue-meta {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  font-family: "Noto Sans TC", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  color: var(--ink-soft);
+  text-transform: uppercase;
+}
+
+.issue-meta .dot { color: var(--gold); }
+
+h1.story-title {
+  font-size: clamp(34px, 7vw, 52px);
+  font-weight: 900;
+  line-height: 1.25;
+  margin: 14px 0 8px;
+}
+
+.story-subtitle {
+  color: var(--ink-soft);
+  margin: 0 0 36px;
+  font-size: 16px;
+}
+
+.story-body p {
+  font-size: 19px;
+  margin: 0 0 1.35em;
+  text-align: justify;
+}
+
+.story-body p:first-of-type::first-letter {
+  font-size: 2.6em;
+  font-weight: 900;
+  float: left;
+  line-height: 1;
+  padding: 6px 12px 0 0;
+  color: var(--accent);
+}
+
+.story-end {
+  text-align: center;
+  color: var(--gold);
+  letter-spacing: 0.6em;
+  margin: 40px 0 8px;
+  font-size: 14px;
+}
+
+.reveal-box {
+  margin-top: 28px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--card);
+  padding: 28px;
+}
+
+.reveal-prompt {
+  margin: 0 0 16px;
+  color: var(--ink-soft);
+  font-size: 16px;
+}
+
+.reveal-button {
+  appearance: none;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #fff8ec;
+  font-family: "Noto Sans TC", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 12px 26px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+.reveal-button:hover:not(:disabled) { transform: translateY(-1px); }
+.reveal-button:disabled { opacity: 0.45; cursor: not-allowed; }
+.reveal-button:active { transform: translateY(0); }
+
+.concept-name {
+  font-size: clamp(26px, 5vw, 36px);
+  font-weight: 900;
+  margin: 0 0 4px;
+}
+
+.concept-field {
+  font-family: "Noto Sans TC", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  color: var(--gold);
+  text-transform: uppercase;
+  margin: 0 0 20px;
+}
+
+.reveal-body p { font-size: 17px; margin: 0 0 1.2em; text-align: justify; }
+
+.reveal-body h3 {
+  font-size: 18px;
+  margin: 28px 0 12px;
+  font-weight: 900;
+}
+
+.mapping { list-style: none; margin: 0; padding: 0; }
+.mapping li {
+  padding: 10px 0;
+  border-top: 1px dashed var(--line);
+  font-size: 16px;
+}
+.mapping li:first-child { border-top: none; }
+.mapping .from { font-weight: 900; }
+.mapping .arrow { color: var(--gold); margin: 0 8px; }
+
+.takeaway {
+  margin-top: 28px;
+  padding: 18px 20px;
+  border-left: 3px solid var(--accent);
+  background: var(--paper-2);
+  border-radius: 0 12px 12px 0;
+  font-size: 17px;
+}
+
+.sources {
+  margin-top: 20px;
+  font-family: "Noto Sans TC", sans-serif;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+.sources a { color: var(--ink-soft); text-decoration: underline; }
+
+.pager {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 48px;
+  font-family: "Noto Sans TC", sans-serif;
+  font-size: 15px;
+}
+.pager a { color: var(--ink); }
+.pager .spacer { flex: 1; }
+
+.archive { margin-top: 72px; }
+.archive h2 {
+  font-size: 15px;
+  font-family: "Noto Sans TC", sans-serif;
+  letter-spacing: 0.3em;
+  color: var(--ink-soft);
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+.archive ul { list-style: none; margin: 0; padding: 0; }
+.archive li { border-top: 1px solid var(--line); }
+.archive a {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 14px 2px;
+  color: var(--ink);
+  font-size: 17px;
+}
+.archive-main { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.archive-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+.archive-meta .concept-tag, .archive-meta .field-tag, .archive-meta .difficulty-tag { margin-left: 0; }
+.archive .hidden-concept { letter-spacing: 0.2em; }
+.archive a:hover { text-decoration: none; color: var(--accent); }
+.archive .date {
+  font-family: "Noto Sans TC", sans-serif;
+  font-size: 13px;
+  color: var(--ink-soft);
+  white-space: nowrap;
+  padding-top: 5px;
+}
+.archive .concept-tag {
+  font-family: "Noto Sans TC", sans-serif;
+  font-size: 13px;
+  color: var(--gold);
+  margin-left: 10px;
+  white-space: nowrap;
+}
+
+.site-footer {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 32px 24px 56px;
+  border-top: 1px solid var(--line);
+  color: var(--ink-soft);
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.site-footer p { margin: 0; }
+.footer-links a { color: var(--ink-soft); }
+
 .lang-switch {
   position: relative;
   margin-left: auto;
@@ -103,7 +345,7 @@ a:hover { text-decoration: underline; }
   cursor: pointer;
   white-space: nowrap;
 }
-.lang-menu button:hover { background: var(--bg); color: var(--ink); }
+.lang-menu button:hover { background: var(--bg, var(--paper)); color: var(--ink); }
 .lang-menu button.active { color: var(--accent); font-weight: 700; }
 html[lang="ja"] body {
   font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
