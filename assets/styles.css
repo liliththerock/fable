@@ -51,7 +51,9 @@ a:hover { text-decoration: underline; }
   gap: 16px;
   flex-wrap: wrap;
 }
-.tagline { order: 2; }
+.brand { order: 1; }
+.lang-switch { order: 2; }
+.tagline { order: 3; flex-basis: 100%; }
 
 .brand {
   display: inline-flex;
@@ -296,7 +298,7 @@ h1.story-title {
 .lang-switch {
   position: relative;
   margin-left: auto;
-  order: 3;
+  order: 2;
 }
 .lang-current {
   appearance: none;
