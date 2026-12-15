@@ -157,15 +157,17 @@
     lang = next;
     ui = UI[lang];
     try { window.localStorage.setItem("fable-lang", lang); } catch (e) { /* ignore */ }
-    var url = new URL(window.location.href);
-    url.searchParams.set("lang", lang);
-    window.history.replaceState(null, "", url.toString());
+    try {
+      var url = new URL(window.location.href);
+      url.searchParams.set("lang", lang);
+      window.history.replaceState(null, "", url.pathname + url.search + url.hash);
+    } catch (e) { /* in-app webviews may reject history writes; language still applies */ }
     applyChrome();
     if (storiesCache) render(storiesCache, true);
   }
 
   document.querySelectorAll(".lang-switch button").forEach(function (b) {
-    b.addEventListener("click", function () { setLang(b.getAttribute("data-lang")); });
+    b.addEventListener("click", function (ev) { ev.preventDefault(); setLang(b.getAttribute("data-lang")); });
   });
   applyChrome();
 

@@ -51,6 +51,8 @@ a:hover { text-decoration: underline; }
   gap: 16px;
   flex-wrap: wrap;
 }
+.lang-switch { margin-left: auto; order: 3; }
+.tagline { order: 2; }
 
 .brand {
   display: inline-flex;
