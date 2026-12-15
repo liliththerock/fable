@@ -144,7 +144,13 @@
     if (langNav) langNav.setAttribute("aria-label", ui.langLabel);
     var siLink = document.querySelector(".si-link");
     if (siLink) siLink.textContent = ui.siLabel;
-    var buttons = document.querySelectorAll(".lang-switch button");
+    var langCodes = { zh: "繁", en: "EN", ja: "日" };
+    var currentBtn = document.querySelector(".lang-current");
+    if (currentBtn) {
+      currentBtn.textContent = langCodes[lang] || "EN";
+      currentBtn.setAttribute("aria-label", ui.langLabel);
+    }
+    var buttons = document.querySelectorAll(".lang-menu button");
     buttons.forEach(function (b) {
       var active = b.getAttribute("data-lang") === lang;
       b.classList.toggle("active", active);
@@ -166,8 +172,33 @@
     if (storiesCache) render(storiesCache, true);
   }
 
-  document.querySelectorAll(".lang-switch button").forEach(function (b) {
-    b.addEventListener("click", function (ev) { ev.preventDefault(); setLang(b.getAttribute("data-lang")); });
+  var langMenu = document.querySelector(".lang-menu");
+  var langCurrent = document.querySelector(".lang-current");
+  function closeLangMenu() {
+    if (langMenu) langMenu.hidden = true;
+    if (langCurrent) langCurrent.setAttribute("aria-expanded", "false");
+  }
+  if (langCurrent && langMenu) {
+    langCurrent.addEventListener("click", function (ev) {
+      ev.preventDefault();
+      ev.stopPropagation();
+      var open = langMenu.hidden;
+      langMenu.hidden = !open;
+      langCurrent.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    document.addEventListener("click", function (ev) {
+      if (!langMenu.hidden && !ev.target.closest(".lang-switch")) closeLangMenu();
+    });
+    document.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape") closeLangMenu();
+    });
+  }
+  document.querySelectorAll(".lang-menu button").forEach(function (b) {
+    b.addEventListener("click", function (ev) {
+      ev.preventDefault();
+      closeLangMenu();
+      setLang(b.getAttribute("data-lang"));
+    });
   });
   applyChrome();
 
