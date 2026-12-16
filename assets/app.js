@@ -17,6 +17,21 @@
       limits: "隱喻的邊界",
       sources: "延伸閱讀：",
       archive: "往日寓言",
+      indexTitle: "期數索引與概念目錄",
+      indexLink: "索引",
+      indexIntro: "全部期數按日期、概念或學科查閱；新的一期發布後自動加入本目錄。",
+      indexSearch: "搜尋標題、概念、學科、日期或期數",
+      indexByDate: "按日期",
+      indexByConcept: "按概念",
+      indexByField: "按學科",
+      indexAllFields: "全部學科",
+      indexAllDifficulty: "全部難度",
+      indexShowAll: "顯示全部概念與學科（劇透）",
+      indexHideAll: "回到防劇透",
+      indexSpoilerNote: "防劇透模式：你尚未猜過或揭曉的概念與學科會遮罩；按上方按鈕可顯示完整目錄。",
+      indexUnknownField: "尚未揭曉",
+      indexNoResults: "沒有符合的期數。",
+      indexCount: function (shown, total) { return "顯示 " + shown + " / 共 " + total + " 則"; },
       titleSuffix: " — Fable",
       quote: function (t) { return "《" + t + "》"; },
       guessPrompt: "先猜一猜：這個故事講的是哪個概念？",
@@ -51,6 +66,21 @@
       limits: "Where the metaphor breaks",
       sources: "Further reading: ",
       archive: "Past fables",
+      indexTitle: "Issue & concept index",
+      indexLink: "Index",
+      indexIntro: "Browse every issue by date, concept, or field. Each new fable joins this index automatically when published.",
+      indexSearch: "Search title, concept, field, date, or issue",
+      indexByDate: "By date",
+      indexByConcept: "By concept",
+      indexByField: "By field",
+      indexAllFields: "All fields",
+      indexAllDifficulty: "All levels",
+      indexShowAll: "Show all concepts & fields (spoilers)",
+      indexHideAll: "Back to spoiler-safe",
+      indexSpoilerNote: "Spoiler-safe mode: concepts and fields you have not guessed or revealed yet stay masked. Use the button above for the full index.",
+      indexUnknownField: "Not yet revealed",
+      indexNoResults: "No issues match.",
+      indexCount: function (shown, total) { return "Showing " + shown + " of " + total; },
       titleSuffix: " — Fable",
       quote: function (t) { return "“" + t + "”"; },
       guessPrompt: "Take a guess first: which concept is this story about?",
@@ -85,6 +115,21 @@
       limits: "比喩の限界",
       sources: "参考文献：",
       archive: "これまでの寓話",
+      indexTitle: "号数・概念目次",
+      indexLink: "目次",
+      indexIntro: "全号を日付・概念・分野で引けます。新しい寓話は公開と同時に自動でこの目次に加わります。",
+      indexSearch: "題名・概念・分野・日付・号数で検索",
+      indexByDate: "日付順",
+      indexByConcept: "概念順",
+      indexByField: "分野順",
+      indexAllFields: "すべての分野",
+      indexAllDifficulty: "すべての難易度",
+      indexShowAll: "すべての概念と分野を表示（ネタバレ）",
+      indexHideAll: "ネタバレ防止に戻る",
+      indexSpoilerNote: "ネタバレ防止モード：まだ予想も答え合わせもしていない概念と分野は伏せられます。上のボタンで完全な目次を表示できます。",
+      indexUnknownField: "未公開",
+      indexNoResults: "該当する号がありません。",
+      indexCount: function (shown, total) { return total + "話中 " + shown + "話を表示"; },
       titleSuffix: " — Fable",
       quote: function (t) { return "『" + t + "』"; },
       guessPrompt: "まず当ててみてください。この物語はどの概念の話でしょう？",
@@ -144,6 +189,8 @@
     if (langNav) langNav.setAttribute("aria-label", ui.langLabel);
     var siLink = document.querySelector(".si-link");
     if (siLink) siLink.textContent = ui.siLabel;
+    var indexLink = document.querySelector(".index-link");
+    if (indexLink) indexLink.textContent = ui.indexLink;
     var langCodes = { zh: "繁", en: "EN", ja: "日" };
     var currentBtn = document.querySelector(".lang-current");
     if (currentBtn) {
@@ -263,11 +310,171 @@
     };
   }
 
+  // ---- Issue & concept index (#/archive) ----
+  // The index is derived from data/stories.json at render time, so a new
+  // daily issue enters it automatically; there is no separate index file to
+  // append to. Grouping key for fields is the first segment of reveal.field
+  // ("學科 · 子領域"), so BOT_SPEC requires consistent discipline names.
+  // Spoiler rule matches the story-page archive: concept/field stay masked
+  // until guessed/revealed, unless the reader explicitly shows all.
+  var archiveState = { q: "", field: "", difficulty: "", sort: "date", showAll: false };
+
+  function primaryField(loc) {
+    var f = (loc && loc.reveal && loc.reveal.field) || "";
+    return f.split("·")[0].trim();
+  }
+  function indexVisible(raw) {
+    return archiveState.showAll || isKnown(raw.date);
+  }
+  function indexEntry(raw) {
+    var loc = localize(raw);
+    var visible = indexVisible(raw);
+    var meta = visible
+      ? "<span class=\"concept-tag\">" + esc(loc.reveal.concept) + "</span>" +
+        (loc.reveal.field ? "<span class=\"field-tag\">" + esc(loc.reveal.field) + "</span>" : "")
+      : "<span class=\"concept-tag hidden-concept\">" + esc(ui.hiddenConcept) + "</span>";
+    return "<li><a href=\"#/" + esc(raw.date) + "\">" +
+      "<span class=\"archive-main\"><span class=\"archive-title\">" +
+      "<span class=\"index-issue\">" + esc(ui.issue(raw.issue)) + "</span>" +
+      esc(ui.quote(loc.title)) + "</span>" +
+      "<span class=\"archive-meta\">" + meta + difficultyChip(raw) + "</span></span>" +
+      "<span class=\"date\">" + esc(raw.date) + "</span></a></li>";
+  }
+  function indexMatches(raw) {
+    var st = archiveState;
+    if (st.difficulty && raw.difficulty !== st.difficulty) return false;
+    if (st.field) {
+      if (!indexVisible(raw)) return false;
+      if (primaryField(localize(raw)) !== st.field) return false;
+    }
+    var q = st.q.trim().toLowerCase();
+    if (!q) return true;
+    var parts = [raw.date, String(raw.issue), ui.issue(raw.issue)];
+    SUPPORTED.forEach(function (code) {
+      var loc = raw.i18n ? raw.i18n[code] : null;
+      if (!loc) return;
+      parts.push(loc.title || "");
+      // Concept/field are searchable only when visible, so search cannot
+      // be used to probe a masked answer.
+      if (indexVisible(raw) && loc.reveal) {
+        parts.push(loc.reveal.concept || "", loc.reveal.field || "");
+      }
+    });
+    return parts.join(" ").toLowerCase().indexOf(q) >= 0;
+  }
+  function renderArchive(sorted, keepScroll) {
+    var st = archiveState;
+    document.title = ui.indexTitle + ui.titleSuffix;
+    var fields = [];
+    sorted.forEach(function (raw) {
+      if (!indexVisible(raw)) return;
+      var f = primaryField(localize(raw));
+      if (f && fields.indexOf(f) < 0) fields.push(f);
+    });
+    fields.sort(function (a, b) { return a.localeCompare(b, lang); });
+    if (st.field && fields.indexOf(st.field) < 0) st.field = "";
+
+    var rows = sorted.filter(indexMatches);
+    var groups = [];
+    function groupOf(raw) {
+      if (st.sort === "field") {
+        return indexVisible(raw) ? (primaryField(localize(raw)) || ui.indexUnknownField)
+                                 : ui.indexUnknownField;
+      }
+      if (st.sort === "date") return raw.date.slice(0, 7);
+      return "";
+    }
+    if (st.sort === "concept") {
+      rows = rows.slice().sort(function (a, b) {
+        var av = indexVisible(a), bv = indexVisible(b);
+        if (av !== bv) return av ? -1 : 1;
+        if (!av) return a.date < b.date ? 1 : -1;
+        return localize(a).reveal.concept.localeCompare(localize(b).reveal.concept, lang);
+      });
+    } else if (st.sort === "field") {
+      rows = rows.slice().sort(function (a, b) {
+        var g = groupOf(a).localeCompare(groupOf(b), lang);
+        return g !== 0 ? g : (a.date < b.date ? 1 : -1);
+      });
+    }
+    rows.forEach(function (raw) {
+      var g = groupOf(raw);
+      var last = groups[groups.length - 1];
+      if (!last || last.name !== g) { last = { name: g, items: [] }; groups.push(last); }
+      last.items.push(raw);
+    });
+    var listHtml = groups.map(function (g) {
+      return (g.name ? "<h3 class=\"index-group\">" + esc(g.name) + "</h3>" : "") +
+        "<ul>" + g.items.map(indexEntry).join("") + "</ul>";
+    }).join("");
+
+    function chip(attr, value, label, active) {
+      return "<button type=\"button\" class=\"index-chip" + (active ? " active" : "") +
+        "\" data-" + attr + "=\"" + esc(value) + "\" aria-pressed=\"" + (active ? "true" : "false") +
+        "\">" + esc(label) + "</button>";
+    }
+    app.innerHTML =
+      "<section class=\"archive index-page\">" +
+        "<h1 class=\"index-title\">" + esc(ui.indexTitle) + "</h1>" +
+        "<p class=\"index-intro\">" + esc(ui.indexIntro) + "</p>" +
+        "<p class=\"index-count\">" + esc(ui.indexCount(rows.length, sorted.length)) + "</p>" +
+        "<div class=\"index-controls\">" +
+          "<input class=\"index-search\" id=\"index-search\" type=\"search\" value=\"" + esc(st.q) +
+            "\" placeholder=\"" + esc(ui.indexSearch) + "\" aria-label=\"" + esc(ui.indexSearch) + "\">" +
+          "<div class=\"index-chip-row\" role=\"group\" aria-label=\"sort\">" +
+            chip("sort", "date", ui.indexByDate, st.sort === "date") +
+            chip("sort", "concept", ui.indexByConcept, st.sort === "concept") +
+            chip("sort", "field", ui.indexByField, st.sort === "field") +
+          "</div>" +
+          "<div class=\"index-chip-row\" role=\"group\" aria-label=\"field\">" +
+            chip("field", "", ui.indexAllFields, !st.field) +
+            fields.map(function (f) { return chip("field", f, f, st.field === f); }).join("") +
+          "</div>" +
+          "<div class=\"index-chip-row\" role=\"group\" aria-label=\"difficulty\">" +
+            chip("difficulty", "", ui.indexAllDifficulty, !st.difficulty) +
+            chip("difficulty", "intro", ui.difficulty.intro, st.difficulty === "intro") +
+            chip("difficulty", "advanced", ui.difficulty.advanced, st.difficulty === "advanced") +
+          "</div>" +
+          "<p class=\"index-spoiler\"><button type=\"button\" class=\"share-button\" id=\"index-toggle\">" +
+            esc(st.showAll ? ui.indexHideAll : ui.indexShowAll) + "</button>" +
+            (st.showAll ? "" : "<span class=\"index-note\">" + esc(ui.indexSpoilerNote) + "</span>") +
+          "</p>" +
+        "</div>" +
+        (rows.length ? listHtml : "<p class=\"index-empty\">" + esc(ui.indexNoResults) + "</p>") +
+      "</section>";
+
+    var search = document.getElementById("index-search");
+    search.addEventListener("input", function () {
+      st.q = search.value;
+      var pos = search.selectionStart;
+      renderArchive(sorted, true);
+      var again = document.getElementById("index-search");
+      again.focus();
+      try { again.setSelectionRange(pos, pos); } catch (e) { /* search inputs may reject */ }
+    });
+    app.querySelectorAll("[data-sort]").forEach(function (b) {
+      b.addEventListener("click", function () { st.sort = b.getAttribute("data-sort"); renderArchive(sorted, true); });
+    });
+    app.querySelectorAll("[data-field]").forEach(function (b) {
+      b.addEventListener("click", function () { st.field = b.getAttribute("data-field"); renderArchive(sorted, true); });
+    });
+    app.querySelectorAll("[data-difficulty]").forEach(function (b) {
+      b.addEventListener("click", function () { st.difficulty = b.getAttribute("data-difficulty"); renderArchive(sorted, true); });
+    });
+    document.getElementById("index-toggle").addEventListener("click", function () {
+      st.showAll = !st.showAll;
+      if (!st.showAll) st.field = "";
+      renderArchive(sorted, true);
+    });
+    if (!keepScroll) window.scrollTo(0, 0);
+  }
+
   function render(stories, keepScroll) {
     var sorted = stories.slice().sort(function (a, b) {
       return a.date < b.date ? 1 : -1;
     });
     var hash = window.location.hash.replace(/^#\/?/, "");
+    if (hash === "archive") { renderArchive(sorted, keepScroll); return; }
     var idx = sorted.findIndex(function (s) { return s.date === hash; });
     if (idx < 0) idx = 0;
     var raw = sorted[idx];
@@ -380,7 +587,9 @@
           (newer ? "<a href=\"#/" + esc(newer.date) + "\">" + esc(ui.quote(localize(newer).title)) + " →</a>" : "<span></span>") +
         "</nav>" +
       "</article>" +
-      "<section class=\"archive\"><h2>" + esc(ui.archive) + "</h2><ul>" + archive + "</ul></section>";
+      "<section class=\"archive\"><h2>" + esc(ui.archive) +
+      " <a class=\"archive-index-link\" href=\"#/archive\">" + esc(ui.indexTitle) + " →</a></h2><ul>" +
+      archive + "</ul></section>";
 
     var btn = document.getElementById("reveal-btn");
     var content = document.getElementById("reveal-content");

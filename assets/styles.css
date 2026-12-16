@@ -434,3 +434,47 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   html { scroll-behavior: auto; }
   .reveal-button { transition: none; }
 }
+
+/* Issue & concept index (#/archive) */
+.archive-index-link {
+  letter-spacing: 0.08em;
+  font-size: 13px;
+  margin-left: 12px;
+  white-space: nowrap;
+}
+.index-page { margin-top: 8px; }
+.index-title { font-size: clamp(28px, 5vw, 40px); font-weight: 900; margin: 0 0 8px; }
+.index-intro { color: var(--ink-soft); margin: 0 0 4px; font-size: 16px; }
+.index-count {
+  font-family: "Noto Sans TC", "Noto Sans JP", sans-serif;
+  font-size: 13px; letter-spacing: 0.1em; color: var(--gold); margin: 0 0 20px;
+}
+.index-controls { margin: 0 0 28px; }
+.index-search {
+  width: 100%; appearance: none;
+  border: 1px solid var(--line); border-radius: 12px;
+  background: var(--card); color: var(--ink);
+  font-family: inherit; font-size: 16px; padding: 12px 16px; margin: 0 0 14px;
+}
+.index-search:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.index-chip-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 10px; }
+.index-chip {
+  appearance: none; border: 1px solid var(--line); border-radius: 999px;
+  background: transparent; color: var(--ink-soft);
+  font-family: "Noto Sans TC", "Noto Sans JP", sans-serif;
+  font-size: 13px; font-weight: 500; padding: 5px 14px; cursor: pointer;
+}
+.index-chip:hover { border-color: var(--accent); color: var(--accent); }
+.index-chip.active { background: var(--accent); border-color: var(--accent); color: #fff8ec; font-weight: 700; }
+.index-spoiler { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 16px 0 0; }
+.index-note { color: var(--ink-soft); font-size: 14px; flex: 1 1 260px; }
+.index-group {
+  font-family: "Noto Sans TC", "Noto Sans JP", sans-serif;
+  font-size: 14px; letter-spacing: 0.22em; color: var(--gold);
+  margin: 32px 0 4px; font-weight: 700;
+}
+.index-issue {
+  font-family: "Noto Sans TC", "Noto Sans JP", sans-serif;
+  font-size: 13px; color: var(--ink-soft); margin-right: 10px; white-space: nowrap;
+}
+.index-empty { color: var(--ink-soft); padding: 32px 0; }
