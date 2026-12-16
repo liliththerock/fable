@@ -1,6 +1,308 @@
 {
   "stories": [
     {
+      "issue": 5,
+      "date": "2026-12-17",
+      "difficulty": "intro",
+      "title": "新橋通車那天",
+      "subtitle": "四千輛車的早晨",
+      "story": [
+        "河谷城每天清晨有四千輛送貨車，要從西門趕到東市。路只有兩條。北路先爬一段窄山道到北村，再走寬闊的平原大道；南路正好相反，先走平原大道到南村，再爬窄山道。平原大道再多車也不塞，固定要走四十五分鐘；窄山道卻越多人走越慢，用它的人每多一百輛，全程就多花一分鐘。",
+        "多年來，車流自己找到了一個平衡：兩千輛走北路，兩千輛走南路。每段窄山道有兩千輛車，要花二十分鐘，加上平原的四十五分鐘，人人都是六十五分鐘到東市。偶爾有人想改走另一條，算一算，自己一加入，那邊的窄山道就更擠，只會比六十五分鐘更慢，於是又乖乖回到原來的路。",
+        "這一年，市長在北村和南村之間修了一座石橋，過橋幾乎不用時間。剪綵那天他說：「以後你們可以先走北邊的窄山道，過橋，再走南邊的窄山道，兩段平原都不必走了。」送貨的阿禾第二天清早第一個試走新路線：北邊窄山道二十分鐘，過橋一眨眼，南邊窄山道二十分鐘，四十分鐘就到了東市，比平時早了二十五分鐘。",
+        "消息一夜傳遍全城。第三天，幾百輛車改走新路線；第四天，幾千輛。平原大道一天比一天空，兩段窄山道卻一天比一天擠。可是每個人算的賬都沒有錯：只要還有人走平原，改走新路線就比較快，誰先改，誰先占便宜；誰不改，誰就眼睜睜看著別人超前。",
+        "一週之後，四千輛車全部走同一條路：西門、北邊窄山道、石橋、南邊窄山道、東市。兩段窄山道各擠了四千輛車，每段要花四十分鐘，合起來八十分鐘——比沒有橋的時候，還晚了十五分鐘。市長站在橋頭，半天說不出話。",
+        "有人不信邪，第二天改回舊路試試。走北路的人，窄山道四十分鐘加平原四十五分鐘，八十五分鐘；走南路的人，先平原四十五分鐘，再窄山道四十分鐘，也是八十五分鐘。兩條舊路都比新路線的八十分鐘更慢。試過的人第三天全都回到了橋上。沒有人走錯路，每個人選的都是對自己最快的那條，可是所有人一起，選出了一個更慢的早晨。",
+        "市長召集車夫商量：「大家約好不用橋，不就回到六十五分鐘了嗎？」阿禾搖搖頭：「只要別人守約，我一個人偷偷過橋，四十分鐘就到；別人也都這樣想。這個約，誰守誰吃虧。」橋沒有壞，路沒有錯，人也沒有變笨，問題出在每個人算賬時，只算了自己那一份時間，沒有算自己給別人添的那一份擁擠。",
+        "市長下令封橋一週試試。第一天清晨，車流散回北路和南路，各兩千輛，人人六十五分鐘到東市，比用橋時早了十五分鐘。全城人站在橋頭，看著那座嶄新、結實、空無一車的石橋。原來一條讓每個人都想走的路，可以讓每個人都更晚到。"
+      ],
+      "reveal": {
+        "concept": "布雷斯悖論",
+        "field": "工程學 · 交通網絡與博弈論",
+        "explanation": [
+          "這個現象叫布雷斯悖論，由德國數學家迪特里希·布雷斯在一九六八年研究交通規劃時提出：在一個每個人都自選最快路線的網絡裡，新增一條路，反而可能讓所有人的行程都變長。故事裡的數字正是經典的四節點例子。",
+          "先驗算。沒有橋時，兩條路各分兩千輛車：窄山道 2000÷100＝20 分鐘，加平原 45 分鐘，每人 65 分鐘。有橋之後，所有人改走兩段窄山道：每段擠了四千輛車，各要 4000÷100＝40 分鐘，合計 80 分鐘。此時任何一個人單獨改回舊路，都要 40＋45＝85 分鐘，比留在新路線上更慢，所以沒有人有動機先離開——這個誰都不想單獨改變的狀態，叫納什均衡，在交通工程裡也叫使用者均衡。",
+          "關鍵在於，每位司機只比較自己的時間，卻沒有把自己加進一條路時、讓路上所有人一起變慢的那份代價算進去。這種由別人承擔的代價叫外部性。於是「每個人都做對自己最好的選擇」匯總起來，未必是「對所有人最好的結果」；均衡和整體最優之間，隔著每個人的外部性。",
+          "所以規劃者評估新路時，不能只看多了一條路、容量變大了，還要算車流重新分配之後的新均衡。同理，收費、限流或協調分流之所以有用，是因為它們把外部性的代價標回個人賬上。反過來，在某些網絡裡，關掉一條路真的能讓所有人更快——不是路不好，而是均衡被推回了更好的位置。"
+        ],
+        "mapping": [
+          {
+            "from": "窄山道越多人走越慢，平原固定四十五分鐘",
+            "to": "延遲函數：有些路段的時間隨流量上升，有些近乎固定"
+          },
+          {
+            "from": "北村與南村之間的新石橋",
+            "to": "新增的網絡連接，把兩段擁擠路段串成一條看似更快的路線"
+          },
+          {
+            "from": "阿禾第一天四十分鐘到東市",
+            "to": "在舊均衡下，單獨改走新路線的個人收益"
+          },
+          {
+            "from": "四千輛車全擠上新路線，人人八十分鐘",
+            "to": "新的納什均衡（使用者均衡），比舊均衡更差"
+          },
+          {
+            "from": "單獨改回舊路要八十五分鐘，約好不用橋也守不住",
+            "to": "均衡的穩定性：沒有人能靠單獨改變讓自己更好"
+          }
+        ],
+        "limits": [
+          "布雷斯悖論不是說修路必然有害。它只在特定網絡結構與延遲函數下發生：多數新路確實讓行程變短。故事還假設車流總量固定、所有人資訊完全且只在乎時間；現實中還會有誘發需求（路變好走，更多人開車）、出發時間調整、導航協調等因素，結果要逐案計算。把它讀成「少修路」的口號，就讀反了——它真正要求的是修路前先算均衡。"
+        ],
+        "takeaway": "每個人都選對自己最快的路，加起來可以是所有人最慢的早晨；設計系統時，要算的是均衡，不是意圖。",
+        "sources": [
+          {
+            "label": "Braess (1968), Über ein Paradoxon aus der Verkehrsplanung, Unternehmensforschung 12, 258–268",
+            "url": "https://doi.org/10.1007/BF01918335"
+          },
+          {
+            "label": "Braess, Nagurney & Wakolbinger (2005), On a Paradox of Traffic Planning, Transportation Science 39(4), 446–450",
+            "url": "https://doi.org/10.1287/trsc.1050.0127"
+          }
+        ]
+      },
+      "i18n": {
+        "zh": {
+          "title": "新橋通車那天",
+          "subtitle": "四千輛車的早晨",
+          "story": [
+            "河谷城每天清晨有四千輛送貨車，要從西門趕到東市。路只有兩條。北路先爬一段窄山道到北村，再走寬闊的平原大道；南路正好相反，先走平原大道到南村，再爬窄山道。平原大道再多車也不塞，固定要走四十五分鐘；窄山道卻越多人走越慢，用它的人每多一百輛，全程就多花一分鐘。",
+            "多年來，車流自己找到了一個平衡：兩千輛走北路，兩千輛走南路。每段窄山道有兩千輛車，要花二十分鐘，加上平原的四十五分鐘，人人都是六十五分鐘到東市。偶爾有人想改走另一條，算一算，自己一加入，那邊的窄山道就更擠，只會比六十五分鐘更慢，於是又乖乖回到原來的路。",
+            "這一年，市長在北村和南村之間修了一座石橋，過橋幾乎不用時間。剪綵那天他說：「以後你們可以先走北邊的窄山道，過橋，再走南邊的窄山道，兩段平原都不必走了。」送貨的阿禾第二天清早第一個試走新路線：北邊窄山道二十分鐘，過橋一眨眼，南邊窄山道二十分鐘，四十分鐘就到了東市，比平時早了二十五分鐘。",
+            "消息一夜傳遍全城。第三天，幾百輛車改走新路線；第四天，幾千輛。平原大道一天比一天空，兩段窄山道卻一天比一天擠。可是每個人算的賬都沒有錯：只要還有人走平原，改走新路線就比較快，誰先改，誰先占便宜；誰不改，誰就眼睜睜看著別人超前。",
+            "一週之後，四千輛車全部走同一條路：西門、北邊窄山道、石橋、南邊窄山道、東市。兩段窄山道各擠了四千輛車，每段要花四十分鐘，合起來八十分鐘——比沒有橋的時候，還晚了十五分鐘。市長站在橋頭，半天說不出話。",
+            "有人不信邪，第二天改回舊路試試。走北路的人，窄山道四十分鐘加平原四十五分鐘，八十五分鐘；走南路的人，先平原四十五分鐘，再窄山道四十分鐘，也是八十五分鐘。兩條舊路都比新路線的八十分鐘更慢。試過的人第三天全都回到了橋上。沒有人走錯路，每個人選的都是對自己最快的那條，可是所有人一起，選出了一個更慢的早晨。",
+            "市長召集車夫商量：「大家約好不用橋，不就回到六十五分鐘了嗎？」阿禾搖搖頭：「只要別人守約，我一個人偷偷過橋，四十分鐘就到；別人也都這樣想。這個約，誰守誰吃虧。」橋沒有壞，路沒有錯，人也沒有變笨，問題出在每個人算賬時，只算了自己那一份時間，沒有算自己給別人添的那一份擁擠。",
+            "市長下令封橋一週試試。第一天清晨，車流散回北路和南路，各兩千輛，人人六十五分鐘到東市，比用橋時早了十五分鐘。全城人站在橋頭，看著那座嶄新、結實、空無一車的石橋。原來一條讓每個人都想走的路，可以讓每個人都更晚到。"
+          ],
+          "guess": {
+            "options": [
+              "囚徒困境",
+              "誘發需求",
+              "布雷斯悖論"
+            ],
+            "answer": 2
+          },
+          "quiz": {
+            "question": "一座城市在兩條擁擠道路之間新開一條捷徑，車流總量不變，結果所有人的行程都變長。最可能的機制是什麼？",
+            "options": [
+              "司機集體變得不理性，偏愛走遠路",
+              "每個人都選對自己最快的路線，新的均衡把擁擠同時推上兩段路",
+              "捷徑一開通，道路的總容量必然下降"
+            ],
+            "answer": 1,
+            "explanation": "個人最優不等於整體最優；捷徑改變了均衡，擁擠被重新分配到所有人身上。"
+          },
+          "reveal": {
+            "concept": "布雷斯悖論",
+            "field": "工程學 · 交通網絡與博弈論",
+            "explanation": [
+              "這個現象叫布雷斯悖論，由德國數學家迪特里希·布雷斯在一九六八年研究交通規劃時提出：在一個每個人都自選最快路線的網絡裡，新增一條路，反而可能讓所有人的行程都變長。故事裡的數字正是經典的四節點例子。",
+              "先驗算。沒有橋時，兩條路各分兩千輛車：窄山道 2000÷100＝20 分鐘，加平原 45 分鐘，每人 65 分鐘。有橋之後，所有人改走兩段窄山道：每段擠了四千輛車，各要 4000÷100＝40 分鐘，合計 80 分鐘。此時任何一個人單獨改回舊路，都要 40＋45＝85 分鐘，比留在新路線上更慢，所以沒有人有動機先離開——這個誰都不想單獨改變的狀態，叫納什均衡，在交通工程裡也叫使用者均衡。",
+              "關鍵在於，每位司機只比較自己的時間，卻沒有把自己加進一條路時、讓路上所有人一起變慢的那份代價算進去。這種由別人承擔的代價叫外部性。於是「每個人都做對自己最好的選擇」匯總起來，未必是「對所有人最好的結果」；均衡和整體最優之間，隔著每個人的外部性。",
+              "所以規劃者評估新路時，不能只看多了一條路、容量變大了，還要算車流重新分配之後的新均衡。同理，收費、限流或協調分流之所以有用，是因為它們把外部性的代價標回個人賬上。反過來，在某些網絡裡，關掉一條路真的能讓所有人更快——不是路不好，而是均衡被推回了更好的位置。"
+            ],
+            "mapping": [
+              {
+                "from": "窄山道越多人走越慢，平原固定四十五分鐘",
+                "to": "延遲函數：有些路段的時間隨流量上升，有些近乎固定"
+              },
+              {
+                "from": "北村與南村之間的新石橋",
+                "to": "新增的網絡連接，把兩段擁擠路段串成一條看似更快的路線"
+              },
+              {
+                "from": "阿禾第一天四十分鐘到東市",
+                "to": "在舊均衡下，單獨改走新路線的個人收益"
+              },
+              {
+                "from": "四千輛車全擠上新路線，人人八十分鐘",
+                "to": "新的納什均衡（使用者均衡），比舊均衡更差"
+              },
+              {
+                "from": "單獨改回舊路要八十五分鐘，約好不用橋也守不住",
+                "to": "均衡的穩定性：沒有人能靠單獨改變讓自己更好"
+              }
+            ],
+            "limits": [
+              "布雷斯悖論不是說修路必然有害。它只在特定網絡結構與延遲函數下發生：多數新路確實讓行程變短。故事還假設車流總量固定、所有人資訊完全且只在乎時間；現實中還會有誘發需求（路變好走，更多人開車）、出發時間調整、導航協調等因素，結果要逐案計算。把它讀成「少修路」的口號，就讀反了——它真正要求的是修路前先算均衡。"
+            ],
+            "takeaway": "每個人都選對自己最快的路，加起來可以是所有人最慢的早晨；設計系統時，要算的是均衡，不是意圖。",
+            "sources": [
+              {
+                "label": "Braess (1968), Über ein Paradoxon aus der Verkehrsplanung, Unternehmensforschung 12, 258–268",
+                "url": "https://doi.org/10.1007/BF01918335"
+              },
+              {
+                "label": "Braess, Nagurney & Wakolbinger (2005), On a Paradox of Traffic Planning, Transportation Science 39(4), 446–450",
+                "url": "https://doi.org/10.1287/trsc.1050.0127"
+              }
+            ]
+          },
+          "hook": "一座新橋通車，第二天全城人人都比以前晚到——沒有人走錯路，怎麼可能？"
+        },
+        "en": {
+          "title": "The Day the New Bridge Opened",
+          "subtitle": "A morning of four thousand carts",
+          "story": [
+            "Every morning, four thousand delivery carts had to travel from the West Gate of River Valley Town to the East Market. There were only two routes. The north route climbed a narrow mountain track to North Village, then followed a wide plain road; the south route did the reverse, crossing the plain to South Village first and climbing a narrow track after. The plain road never jammed and always took forty-five minutes. The narrow tracks, though, slowed as more carts used them: every extra hundred carts added a minute to the trip.",
+            "Over the years the traffic had settled into a balance: two thousand carts on the north route, two thousand on the south. Each narrow track carried two thousand carts and took twenty minutes; with the forty-five minutes on the plain, everyone reached the market in sixty-five. Now and then a driver considered switching, did the sums, and saw that joining the other track would only make it more crowded and the trip slower than sixty-five minutes. So everyone stayed put.",
+            "That year the mayor built a stone bridge between North Village and South Village; crossing it took almost no time. At the ribbon-cutting he announced: “From now on you can take the northern track, cross the bridge, then take the southern track — and skip both stretches of plain.” The crowd cheered. The next morning a delivery driver named A-He tried the new route first: twenty minutes on the northern track, a blink across the bridge, twenty minutes on the southern track. He reached the market in forty minutes, twenty-five minutes early.",
+            "The news spread through town overnight. On the third day, hundreds of carts switched to the new route; on the fourth, thousands. The plain roads emptied day by day while both narrow tracks grew more crowded. Yet nobody's arithmetic was wrong: as long as some carts still used the plain, switching was faster. Whoever switched first gained; whoever held back watched the others pull ahead.",
+            "Within a week, all four thousand carts were taking the same path: West Gate, northern track, bridge, southern track, East Market. Each narrow track now carried four thousand carts and took forty minutes, for a total of eighty — fifteen minutes slower than before the bridge existed. The market bell had finished ringing while the carts were still queued on the mountain, and the mayor stood at the bridgehead without a word to say.",
+            "Some drivers refused to believe it and tried the old routes the next day. The north route meant forty minutes of track plus forty-five of plain: eighty-five minutes. The south route meant forty-five of plain plus forty of track: also eighty-five. Both old routes were slower than the new route's eighty. By the third day, everyone who had experimented was back on the bridge. Nobody had taken a wrong turn; each driver had chosen the fastest route for themselves. Together, they had chosen a slower morning.",
+            "The mayor called the drivers together. “If everyone agreed not to use the bridge, wouldn't we be back to sixty-five minutes?” A-He shook his head. “As long as everyone else keeps the agreement, I can sneak across the bridge and arrive in forty. Everyone else is thinking the same. Whoever keeps that agreement loses.” The room fell silent. The bridge was not broken, the roads were not wrong, and nobody had grown foolish. The trouble was that each driver counted only their own minutes, never the congestion they added to everyone else's.",
+            "In the end, the mayor ordered the bridge closed for a week as an experiment. On the first morning the carts spread back over the north and south routes, two thousand each, and everyone reached the market in sixty-five minutes — fifteen minutes earlier than with the bridge. The whole town stood at the bridgehead, looking at the brand-new, sturdy, completely empty stone bridge. A road that everyone wants to take, it turns out, can make everyone arrive later."
+          ],
+          "guess": {
+            "options": [
+              "The prisoner's dilemma",
+              "Induced demand",
+              "Braess's paradox"
+            ],
+            "answer": 2
+          },
+          "quiz": {
+            "question": "A city opens a shortcut between two congested roads. Total traffic is unchanged, yet everyone's trip gets longer. What is the most likely mechanism?",
+            "options": [
+              "Drivers collectively become irrational and prefer longer routes",
+              "Everyone picks the route fastest for themselves, and the new equilibrium pushes congestion onto both segments at once",
+              "Opening a shortcut necessarily reduces a road network's total capacity"
+            ],
+            "answer": 1,
+            "explanation": "Individually optimal choices need not add up to a collective optimum; the shortcut shifts the equilibrium and redistributes congestion onto everyone."
+          },
+          "reveal": {
+            "concept": "Braess's paradox",
+            "field": "Engineering · Transport networks and game theory",
+            "explanation": [
+              "This is Braess's paradox, identified by the German mathematician Dietrich Braess in 1968 while studying traffic planning: in a network where everyone chooses their own fastest route, adding a road can make every traveller's journey longer. The numbers in the story are the classic four-node example.",
+              "Check the arithmetic. Without the bridge, the two routes split the traffic, two thousand carts each: the narrow track takes 2000÷100 = 20 minutes, plus 45 on the plain, so each trip is 65 minutes. With the bridge, everyone switches to the two narrow tracks: each now carries four thousand carts and takes 4000÷100 = 40 minutes, for a total of 80. At that point, any single driver who returns to an old route needs 40 + 45 = 85 minutes — slower than staying. A state nobody wants to leave unilaterally is a Nash equilibrium; in traffic engineering it is called a user equilibrium.",
+              "The crux is that each driver compares only their own travel time, ignoring the delay their presence imposes on everyone else on the road. That cost borne by others is an externality. So “everyone makes the best choice for themselves” need not add up to “the best outcome for everyone”: between equilibrium and the collective optimum sits each person's externality.",
+              "Planners therefore cannot judge a new road by capacity alone; they must compute where traffic settles after redistribution. Tolls, metering and coordinated routing help precisely because they put the externality back onto each driver's own bill. And in some networks, closing a road really does make everyone faster — not because the road was bad, but because the equilibrium moves back to a better place."
+            ],
+            "mapping": [
+              {
+                "from": "Narrow tracks slow with use; the plain always takes forty-five minutes",
+                "to": "Latency functions: some links' travel time rises with flow, others stay near-constant"
+              },
+              {
+                "from": "The new stone bridge between the villages",
+                "to": "An added network link chaining two congested segments into one tempting route"
+              },
+              {
+                "from": "A-He arriving in forty minutes on the first day",
+                "to": "The individual gain from switching while the old equilibrium still holds"
+              },
+              {
+                "from": "All four thousand carts on the new route, eighty minutes each",
+                "to": "The new Nash (user) equilibrium, worse than the old one"
+              },
+              {
+                "from": "Eighty-five minutes alone on an old route; an agreement not to use the bridge cannot hold",
+                "to": "Stability of equilibrium: no one can do better by changing alone"
+              }
+            ],
+            "limits": [
+              "Braess's paradox does not say road-building is generally harmful. It occurs only for particular network structures and latency functions; most new roads do shorten trips. The story also assumes fixed total traffic, perfect information, and drivers who care only about time. In reality, induced demand (better roads attract more driving), departure-time shifts and navigation apps all matter, so each case must be computed on its own. Reading it as a slogan for building less gets it backwards — it is a demand to compute the equilibrium before building."
+            ],
+            "takeaway": "When everyone picks the route fastest for themselves, the sum can be the slowest morning for all; design for the equilibrium, not the intention.",
+            "sources": [
+              {
+                "label": "Braess (1968), Über ein Paradoxon aus der Verkehrsplanung, Unternehmensforschung 12, 258–268",
+                "url": "https://doi.org/10.1007/BF01918335"
+              },
+              {
+                "label": "Braess, Nagurney & Wakolbinger (2005), On a Paradox of Traffic Planning, Transportation Science 39(4), 446–450",
+                "url": "https://doi.org/10.1287/trsc.1050.0127"
+              }
+            ]
+          },
+          "hook": "A new bridge opens, and the next day everyone in town arrives later than before — yet nobody took a wrong turn. How?"
+        },
+        "ja": {
+          "title": "新しい橋が開通した日",
+          "subtitle": "四千台の荷車の朝",
+          "story": [
+            "河谷の町では毎朝、四千台の荷車が西門から東の市場へ向かわなければならなかった。道は二つしかない。北の道はまず狭い山道を登って北村へ行き、それから広い平原の大道を進む。南の道はその逆で、先に平原を渡って南村へ行き、それから狭い山道を登る。平原の大道はどれだけ車が増えても渋滞せず、いつも四十五分。だが狭い山道は使う車が増えるほど遅くなり、百台増えるごとに所要時間が一分延びた。",
+            "長年のうちに、車の流れは一つの釣り合いに落ち着いていた。北の道に二千台、南の道に二千台である。各山道は二千台を抱えて二十分かかり、平原の四十五分と合わせて、全員が六十五分で市場に着いた。たまに道を変えようとする者もいたが、計算してみると、自分が加われば相手の山道はさらに混み、六十五分より遅くなる。結局、誰も動かなかった。",
+            "その年、町長は北村と南村の間に石橋を架けた。渡るのに時間はほとんどかからない。開通式で町長は言った。「これからは北の山道を通り、橋を渡り、南の山道を通ればよい。平原は両方とも通らなくて済む」。人々は歓声を上げた。翌朝、荷運びの阿禾（アーホー）が最初に新しい道を試した。北の山道二十分、橋は一瞬、南の山道二十分。四十分で市場に着き、いつもより二十五分早かった。",
+            "知らせは一晩で町中に広がった。三日目には何百台もの荷車が新しい道に移り、四日目には何千台にもなった。平原の大道は日ごとに空き、二つの山道は日ごとに混んでいった。だが、誰の計算も間違っていなかった。平原を通る車が残っている限り、新しい道に移るほうが速い。先に移った者が得をし、移らない者は他人に先を越されるのを見ているしかなかった。",
+            "一週間後、四千台すべてが同じ道を通っていた。西門、北の山道、石橋、南の山道、東の市場である。二つの山道はそれぞれ四千台を抱えて四十分かかり、合計八十分——橋がなかった頃より十五分も遅い。市場の鐘が鳴り終わっても荷車はまだ山道に並んでいて、町長は橋のたもとで言葉を失っていた。",
+            "信じられない者たちは翌日、旧道に戻って試した。北の道は山道四十分と平原四十五分で八十五分。南の道は平原四十五分と山道四十分で、やはり八十五分。どちらの旧道も、新しい道の八十分より遅かった。試した者は三日目には全員、橋の上に戻っていた。誰も道を間違えていない。全員が自分にとって最速の道を選んだ。その結果、全員でより遅い朝を選んでしまったのである。",
+            "町長は荷車の御者たちを集めた。「全員で橋を使わないと約束すれば、六十五分に戻るのではないか」。阿禾は首を振った。「他人が約束を守る限り、自分一人がこっそり橋を渡れば四十分で着きます。みんな同じことを考えています。その約束は、守った者が損をします」。会議室は静まり返った。橋は壊れていないし、道も間違っていないし、誰も愚かになったわけではない。問題は、各人が自分の時間だけを数え、自分が他人に加える混雑を数えていなかったことだった。",
+            "結局、町長は試しに一週間、橋を封鎖するよう命じた。初日の朝、荷車は北の道と南の道に二千台ずつ散らばり、全員が六十五分で市場に着いた。橋を使っていた頃より十五分早い。町中の人々が橋のたもとに立ち、新しくて頑丈で、車一台通らない石橋を眺めていた。全員が通りたがる道は、全員を遅く着かせることがあるのだ。"
+          ],
+          "guess": {
+            "options": [
+              "囚人のジレンマ",
+              "誘発需要",
+              "ブライスのパラドックス"
+            ],
+            "answer": 2
+          },
+          "quiz": {
+            "question": "ある都市が、混雑した二つの道路の間に近道を開通させた。交通量の総量は変わらないのに、全員の移動時間が長くなった。最も可能性の高い仕組みはどれか。",
+            "options": [
+              "運転者全員が集団で非合理的になり、遠回りを好むようになった",
+              "全員が自分にとって最速の道を選び、新しい均衡が混雑を両方の区間に同時に押し込んだ",
+              "近道を開通させると、道路網の総容量は必ず低下する"
+            ],
+            "answer": 1,
+            "explanation": "個人にとっての最適は、全体にとっての最適とは限らない。近道が均衡をずらし、混雑が全員に再配分される。"
+          },
+          "reveal": {
+            "concept": "ブライスのパラドックス",
+            "field": "工学 · 交通ネットワークとゲーム理論",
+            "explanation": [
+              "この現象はブライスのパラドックスと呼ばれ、ドイツの数学者ディートリヒ・ブライスが一九六八年に交通計画を研究する中で示した。全員が自分にとって最速の道を選ぶネットワークでは、道路を一本追加することで、全員の移動時間がかえって長くなることがある。物語の数字は、古典的な四つの節点の例そのものである。",
+              "計算を確かめよう。橋がないとき、二つの道は二千台ずつに分かれる。山道は 2000÷100＝20分、平原の45分と合わせて一人65分である。橋ができると全員が二つの山道に移る。各山道は四千台を抱えて 4000÷100＝40分、合計80分になる。このとき、一人だけ旧道に戻れば 40＋45＝85分で、留まるより遅い。誰も一人では変えようとしない状態をナッシュ均衡といい、交通工学では利用者均衡と呼ぶ。",
+              "要点は、各運転者が自分の時間だけを比べ、その道に入ることで他の全員を遅くする代償を数えていないことである。他人が負うその代償を外部性という。だから「全員が自分にとって最善の選択をする」ことは「全員にとって最善の結果」にはならない。均衡と全体の最適の間には、一人ひとりの外部性が横たわっている。",
+              "計画者が新しい道路を評価するとき、容量が増えたことだけでは足りず、交通が再配分された後の均衡を計算しなければならない。料金、流入制限、協調した誘導が効くのは、外部性の代償を各運転者自身の勘定に戻すからである。逆に、あるネットワークでは道路を閉じることで本当に全員が速くなる。道路が悪いのではなく、均衡がより良い位置に戻るのである。"
+            ],
+            "mapping": [
+              {
+                "from": "使うほど遅くなる山道と、いつも四十五分の平原",
+                "to": "遅延関数：流量とともに時間が増える区間と、ほぼ一定の区間"
+              },
+              {
+                "from": "二つの村の間の新しい石橋",
+                "to": "追加されたネットワークの接続。混雑した二区間を一つの魅力的な道につなぐ"
+              },
+              {
+                "from": "初日に四十分で着いた阿禾",
+                "to": "旧い均衡が保たれている間に一人だけ乗り換える利益"
+              },
+              {
+                "from": "四千台全員が新しい道に集まり、一人八十分",
+                "to": "旧い均衡より悪い新しいナッシュ均衡（利用者均衡）"
+              },
+              {
+                "from": "一人で旧道に戻れば八十五分。橋を使わない約束も守れない",
+                "to": "均衡の安定性：一人だけ変えても得にはならない"
+              }
+            ],
+            "limits": [
+              "ブライスのパラドックスは、道路建設が一般に有害だと言っているのではない。特定のネットワーク構造と遅延関数のもとでのみ起こり、ほとんどの新しい道路は実際に移動時間を短くする。物語は交通量の総量が固定され、全員が完全な情報を持ち、時間だけを気にするという仮定も置いている。現実には誘発需要（道が良くなれば運転する人が増える）、出発時刻の調整、ナビアプリの影響もあり、事例ごとに計算が必要である。これを「道路を造るな」という標語として読むのは逆で、本当の要求は、造る前に均衡を計算することである。"
+            ],
+            "takeaway": "全員が自分にとって最速の道を選ぶと、合計は全員にとって最も遅い朝になりうる。設計すべきは意図ではなく均衡である。",
+            "sources": [
+              {
+                "label": "Braess (1968), Über ein Paradoxon aus der Verkehrsplanung, Unternehmensforschung 12, 258–268",
+                "url": "https://doi.org/10.1007/BF01918335"
+              },
+              {
+                "label": "Braess, Nagurney & Wakolbinger (2005), On a Paradox of Traffic Planning, Transportation Science 39(4), 446–450",
+                "url": "https://doi.org/10.1287/trsc.1050.0127"
+              }
+            ]
+          },
+          "hook": "新しい橋が開通した翌日、町の全員が以前より遅く着くようになった——誰も道を間違えていないのに、なぜ？"
+        }
+      }
+    },
+    {
       "issue": 4,
       "date": "2026-12-16",
       "difficulty": "intro",
