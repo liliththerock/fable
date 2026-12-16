@@ -32,6 +32,23 @@
       indexUnknownField: "尚未揭曉",
       indexNoResults: "沒有符合的期數。",
       indexCount: function (shown, total) { return "顯示 " + shown + " / 共 " + total + " 則"; },
+      reviewTitle: "每週概念複習",
+      reviewLink: "每週複習",
+      reviewIntro: "每滿七期，自動把這一週的七個概念組成一頁小測。先憑記憶作答，再沿連結回到原寓言，看答案、解釋與隱喻對照。",
+      reviewSpoiler: "注意：這一頁會直接顯示概念名稱，適合讀完當週寓言之後複習。",
+      reviewWeek: function (n) { return "第 " + n + " 週複習"; },
+      reviewRange: function (a, b) { return "第 " + a + "–" + b + " 期"; },
+      reviewEmpty: function (done, nextIssue) { return "第一份複習將在第 " + nextIssue + " 期發布後自動生成。目前已累積 " + done + " / 7 期。"; },
+      reviewNext: function (done, nextIssue) { return "下一份複習將在第 " + nextIssue + " 期發布後自動生成（已累積 " + done + " / 7 期）。"; },
+      reviewProgress: function (done, total, right) { return "已答 " + done + " / " + total + " 題，答對 " + right + " 題。"; },
+      reviewComplete: function (right, total) { return "這一週複習完成：" + right + " / " + total + "。答錯的概念，沿連結回去重讀一次，效果最好。"; },
+      reviewRetry: "重新作答",
+      reviewBack: "回到原寓言看答案 →",
+      reviewAll: "← 全部複習",
+      reviewStart: "開始複習 →",
+      reviewQuestion: function (i, total) { return "第 " + i + " / " + total + " 題"; },
+      reviewReady: function (n) { return "這一週滿七期了：第 " + n + " 週概念複習小測已自動生成 →"; },
+      reviewNotYet: "這一份複習還未生成：要等這一週滿七期後才會自動出現。",
       titleSuffix: " — Fable",
       quote: function (t) { return "《" + t + "》"; },
       guessPrompt: "先猜一猜：這個故事講的是哪個概念？",
@@ -81,6 +98,23 @@
       indexUnknownField: "Not yet revealed",
       indexNoResults: "No issues match.",
       indexCount: function (shown, total) { return "Showing " + shown + " of " + total; },
+      reviewTitle: "Weekly concept review",
+      reviewLink: "Weekly review",
+      reviewIntro: "Every seven issues, that week's seven concepts automatically become a one-page quiz. Answer from memory first, then follow the link back to the fable for the answer, explanation, and metaphor map.",
+      reviewSpoiler: "Note: this page names the concepts outright. It is meant for review after reading that week's fables.",
+      reviewWeek: function (n) { return "Week " + n + " review"; },
+      reviewRange: function (a, b) { return "Issues " + a + "–" + b; },
+      reviewEmpty: function (done, nextIssue) { return "The first review will be generated automatically once issue " + nextIssue + " is published. So far: " + done + " of 7 issues."; },
+      reviewNext: function (done, nextIssue) { return "The next review will be generated automatically once issue " + nextIssue + " is published (" + done + " of 7 issues so far)."; },
+      reviewProgress: function (done, total, right) { return "Answered " + done + " of " + total + ", " + right + " correct."; },
+      reviewComplete: function (right, total) { return "Week complete: " + right + " / " + total + ". For any you missed, follow the link and reread that fable — that is where it sticks."; },
+      reviewRetry: "Try again",
+      reviewBack: "Back to the fable & answer →",
+      reviewAll: "← All reviews",
+      reviewStart: "Start the review →",
+      reviewQuestion: function (i, total) { return "Question " + i + " of " + total; },
+      reviewReady: function (n) { return "That completes seven issues: the week " + n + " concept review quiz is ready →"; },
+      reviewNotYet: "This review does not exist yet: it appears automatically once its week reaches seven issues.",
       titleSuffix: " — Fable",
       quote: function (t) { return "“" + t + "”"; },
       guessPrompt: "Take a guess first: which concept is this story about?",
@@ -130,6 +164,23 @@
       indexUnknownField: "未公開",
       indexNoResults: "該当する号がありません。",
       indexCount: function (shown, total) { return total + "話中 " + shown + "話を表示"; },
+      reviewTitle: "週間概念レビュー",
+      reviewLink: "週間レビュー",
+      reviewIntro: "7話ごとに、その週の7つの概念が自動で1ページの小テストになります。まず記憶で答え、それからリンク先の寓話で答え・解説・比喩の対応を確認してください。",
+      reviewSpoiler: "注意：このページでは概念名がそのまま表示されます。その週の寓話を読み終えた後の復習用です。",
+      reviewWeek: function (n) { return "第" + n + "週レビュー"; },
+      reviewRange: function (a, b) { return "第" + a + "–" + b + "話"; },
+      reviewEmpty: function (done, nextIssue) { return "最初のレビューは第" + nextIssue + "話の公開後に自動生成されます。現在 " + done + " / 7 話です。"; },
+      reviewNext: function (done, nextIssue) { return "次のレビューは第" + nextIssue + "話の公開後に自動生成されます（現在 " + done + " / 7 話）。"; },
+      reviewProgress: function (done, total, right) { return total + "問中" + done + "問回答、正解" + right + "問。"; },
+      reviewComplete: function (right, total) { return "この週のレビュー完了：" + right + " / " + total + "。間違えた概念はリンク先の寓話を読み直すのが一番効きます。"; },
+      reviewRetry: "もう一度解く",
+      reviewBack: "寓話と答えに戻る →",
+      reviewAll: "← すべてのレビュー",
+      reviewStart: "レビューを始める →",
+      reviewQuestion: function (i, total) { return total + "問中" + i + "問目"; },
+      reviewReady: function (n) { return "7話そろいました：第" + n + "週の概念レビューが自動生成されています →"; },
+      reviewNotYet: "このレビューはまだ生成されていません。その週が7話そろった時点で自動で現れます。",
       titleSuffix: " — Fable",
       quote: function (t) { return "『" + t + "』"; },
       guessPrompt: "まず当ててみてください。この物語はどの概念の話でしょう？",
@@ -191,6 +242,8 @@
     if (siLink) siLink.textContent = ui.siLabel;
     var indexLink = document.querySelector(".index-link");
     if (indexLink) indexLink.textContent = ui.indexLink;
+    var reviewLink = document.querySelector(".review-link");
+    if (reviewLink) reviewLink.textContent = ui.reviewLink;
     var langCodes = { zh: "繁", en: "EN", ja: "日" };
     var currentBtn = document.querySelector(".lang-current");
     if (currentBtn) {
@@ -417,6 +470,7 @@
       "<section class=\"archive index-page\">" +
         "<h1 class=\"index-title\">" + esc(ui.indexTitle) + "</h1>" +
         "<p class=\"index-intro\">" + esc(ui.indexIntro) + "</p>" +
+        "<p class=\"index-intro\"><a href=\"#/review\">" + esc(ui.reviewTitle) + " →</a></p>" +
         "<p class=\"index-count\">" + esc(ui.indexCount(rows.length, sorted.length)) + "</p>" +
         "<div class=\"index-controls\">" +
           "<input class=\"index-search\" id=\"index-search\" type=\"search\" value=\"" + esc(st.q) +
@@ -469,12 +523,220 @@
     if (!keepScroll) window.scrollTo(0, 0);
   }
 
+  // ---- Weekly concept review (#/review, #/review/<n>) ----
+  // Derived from data/stories.json at render time, like the index: every
+  // complete block of seven issues (1–7, 8–14, …) automatically becomes a
+  // one-page review quiz, so the daily bot only adds the new story and the
+  // review appears by itself when issue 7, 14, … is published. There is no
+  // separate review file to generate or append to (see BOT_SPEC.md).
+  // Questions reuse each story's post-reveal `quiz` (already trilingual),
+  // with options deterministically reshuffled so the review is not just
+  // remembering where the answer sat; each card links back to its fable
+  // for the answer, explanation, and metaphor map. Choices persist in
+  // localStorage by story date (original option index, language-neutral).
+  function reviewData(stories) {
+    var asc = stories.slice().sort(function (a, b) {
+      return (a.issue - b.issue) || (a.date < b.date ? -1 : 1);
+    });
+    var weeks = [];
+    for (var i = 0; i + 7 <= asc.length; i += 7) {
+      weeks.push({ n: weeks.length + 1, stories: asc.slice(i, i + 7) });
+    }
+    return {
+      asc: asc,
+      weeks: weeks,
+      done: asc.length - weeks.length * 7,
+      nextIssue: weeks.length * 7 + 7
+    };
+  }
+  function reviewScore(week, choices) {
+    var done = 0, right = 0, total = 0;
+    week.stories.forEach(function (raw) {
+      var loc = localize(raw);
+      if (!loc.quiz || !loc.quiz.options) return;
+      total++;
+      if (raw.date in choices) {
+        done++;
+        if (choices[raw.date] === loc.quiz.answer) right++;
+      }
+    });
+    return { done: done, right: right, total: total };
+  }
+  function shuffledIndices(count, seed) {
+    var idx = [];
+    for (var i = 0; i < count; i++) idx.push(i);
+    var x = seed >>> 0 || 1;
+    for (var j = count - 1; j > 0; j--) {
+      x = (Math.imul(x, 1103515245) + 12345) >>> 0;
+      var k = x % (j + 1);
+      var tmp = idx[j]; idx[j] = idx[k]; idx[k] = tmp;
+    }
+    return idx;
+  }
+  function reviewProgressBar(done) {
+    return "<div class=\"review-bar\" role=\"img\" aria-label=\"" + done + " / 7\">" +
+      "<span style=\"width:" + Math.round(done / 7 * 100) + "%\"></span></div>";
+  }
+  function accumulatingList(data) {
+    var current = data.asc.slice(data.weeks.length * 7);
+    if (!current.length) return "";
+    return "<ul>" + current.map(function (raw) {
+      var loc = localize(raw);
+      return "<li><a href=\"#/" + esc(raw.date) + "\">" +
+        "<span class=\"archive-main\"><span class=\"archive-title\">" +
+        "<span class=\"index-issue\">" + esc(ui.issue(raw.issue)) + "</span>" +
+        esc(ui.quote(loc.title)) + "</span></span>" +
+        "<span class=\"date\">" + esc(raw.date) + "</span></a></li>";
+    }).join("") + "</ul>";
+  }
+
+  function renderReview(stories, weekNo, keepScroll) {
+    var data = reviewData(stories);
+    var choices = loadJSON("fable-review-choices", {});
+
+    if (!weekNo) {
+      document.title = ui.reviewTitle + ui.titleSuffix;
+      var weeksHtml = data.weeks.slice().reverse().map(function (week) {
+        var first = week.stories[0], last = week.stories[week.stories.length - 1];
+        var concepts = week.stories.map(function (raw) {
+          return localize(raw).reveal.concept;
+        }).join(" · ");
+        var score = reviewScore(week, choices);
+        return "<li><a href=\"#/review/" + week.n + "\">" +
+          "<span class=\"archive-main\"><span class=\"archive-title\">" +
+          esc(ui.reviewWeek(week.n)) + "</span>" +
+          "<span class=\"archive-meta\"><span class=\"field-tag\">" +
+          esc(ui.reviewRange(first.issue, last.issue)) + " · " +
+          esc(first.date) + " – " + esc(last.date) + "</span></span>" +
+          "<span class=\"review-concepts\">" + esc(concepts) + "</span>" +
+          "<span class=\"review-card-foot\">" +
+          esc(score.done ? ui.reviewProgress(score.done, score.total, score.right)
+                         : ui.reviewStart) + "</span></span></a></li>";
+      }).join("");
+      var pendingHtml = "";
+      if (!data.weeks.length || data.done > 0) {
+        pendingHtml = "<div class=\"review-pending\"><p>" +
+          esc(data.weeks.length ? ui.reviewNext(data.done, data.nextIssue)
+                                : ui.reviewEmpty(data.done, data.nextIssue)) +
+          "</p>" + reviewProgressBar(data.done) + accumulatingList(data) + "</div>";
+      }
+      app.innerHTML =
+        "<section class=\"archive index-page review-page\">" +
+          "<h1 class=\"index-title\">" + esc(ui.reviewTitle) + "</h1>" +
+          "<p class=\"index-intro\">" + esc(ui.reviewIntro) + "</p>" +
+          "<p class=\"index-note review-spoiler\">" + esc(ui.reviewSpoiler) + "</p>" +
+          (weeksHtml ? "<ul class=\"review-weeks\">" + weeksHtml + "</ul>" : "") +
+          pendingHtml +
+        "</section>";
+      if (!keepScroll) window.scrollTo(0, 0);
+      return;
+    }
+
+    var week = data.weeks[weekNo - 1];
+    if (!week) {
+      document.title = ui.reviewTitle + ui.titleSuffix;
+      app.innerHTML =
+        "<section class=\"archive index-page review-page\">" +
+          "<p><a href=\"#/review\">" + esc(ui.reviewAll) + "</a></p>" +
+          "<h1 class=\"index-title\">" + esc(ui.reviewWeek(weekNo)) + "</h1>" +
+          "<p class=\"index-intro\">" + esc(ui.reviewNotYet) + "</p>" +
+          "<p class=\"index-intro\">" +
+            esc(data.weeks.length ? ui.reviewNext(data.done, data.nextIssue)
+                                  : ui.reviewEmpty(data.done, data.nextIssue)) + "</p>" +
+          reviewProgressBar(data.done) + accumulatingList(data) +
+        "</section>";
+      if (!keepScroll) window.scrollTo(0, 0);
+      return;
+    }
+
+    var first = week.stories[0], last = week.stories[week.stories.length - 1];
+    var score = reviewScore(week, choices);
+    document.title = ui.reviewWeek(week.n) + ui.titleSuffix;
+
+    var cards = week.stories.map(function (raw, i) {
+      var loc = localize(raw);
+      var answered = raw.date in choices;
+      var quizHtml = "";
+      if (loc.quiz && loc.quiz.options) {
+        var order = shuffledIndices(loc.quiz.options.length,
+          week.n * 1000 + raw.issue * 37 + loc.quiz.options.length);
+        quizHtml = "<p class=\"review-question\">" + esc(loc.quiz.question) + "</p>" +
+          order.map(function (origIdx) {
+            var cls = "quiz-option review-option";
+            if (answered && origIdx === loc.quiz.answer) cls += " correct";
+            else if (answered && choices[raw.date] === origIdx) cls += " wrong";
+            return "<button class=\"" + cls + "\" type=\"button\" data-date=\"" +
+              esc(raw.date) + "\" data-idx=\"" + origIdx + "\"" +
+              (answered ? " disabled" : "") + ">" +
+              esc(loc.quiz.options[origIdx]) + "</button>";
+          }).join("") +
+          (answered
+            ? "<p class=\"quiz-result\">" +
+              esc((choices[raw.date] === loc.quiz.answer ? ui.quizRight : ui.quizWrong) +
+                  " " + (loc.quiz.explanation || "")) + "</p>"
+            : "");
+      }
+      return "<article class=\"review-card\">" +
+        "<p class=\"review-card-meta\">" + esc(ui.reviewQuestion(i + 1, week.stories.length)) +
+          " · " + esc(ui.issue(raw.issue)) + " · " + esc(raw.date) + "</p>" +
+        "<h2 class=\"review-concept\">" + esc(loc.reveal.concept) + difficultyChip(raw) + "</h2>" +
+        "<p class=\"concept-field\">" + esc(loc.reveal.field || "") + "</p>" +
+        "<p class=\"review-story\">" + esc(ui.quote(loc.title)) + "</p>" +
+        quizHtml +
+        "<p class=\"review-back\"><a href=\"#/" + esc(raw.date) + "\">" +
+          esc(ui.reviewBack) + "</a></p>" +
+      "</article>";
+    }).join("");
+
+    app.innerHTML =
+      "<section class=\"review-page\">" +
+        "<p><a href=\"#/review\">" + esc(ui.reviewAll) + "</a></p>" +
+        "<h1 class=\"index-title\">" + esc(ui.reviewWeek(week.n)) + "</h1>" +
+        "<p class=\"index-count\">" + esc(ui.reviewRange(first.issue, last.issue)) +
+          " · " + esc(first.date) + " – " + esc(last.date) + "</p>" +
+        "<p class=\"index-intro\">" + esc(ui.reviewIntro) + "</p>" +
+        "<p class=\"review-score\" id=\"review-score\">" +
+          esc(ui.reviewProgress(score.done, score.total, score.right)) +
+          (score.done
+            ? " <button type=\"button\" class=\"share-button review-retry\" id=\"review-retry\">" +
+              esc(ui.reviewRetry) + "</button>"
+            : "") + "</p>" +
+        (score.total && score.done === score.total
+          ? "<div class=\"takeaway review-complete\">" +
+            esc(ui.reviewComplete(score.right, score.total)) + "</div>"
+          : "") +
+        cards +
+      "</section>";
+
+    app.querySelectorAll(".review-option").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var date = b.getAttribute("data-date");
+        var current = loadJSON("fable-review-choices", {});
+        if (date in current) return;
+        current[date] = Number(b.getAttribute("data-idx"));
+        saveJSON("fable-review-choices", current);
+        renderReview(stories, weekNo, true);
+      });
+    });
+    var retry = document.getElementById("review-retry");
+    if (retry) retry.addEventListener("click", function () {
+      var current = loadJSON("fable-review-choices", {});
+      week.stories.forEach(function (raw) { delete current[raw.date]; });
+      saveJSON("fable-review-choices", current);
+      renderReview(stories, weekNo, true);
+    });
+    if (!keepScroll) window.scrollTo(0, 0);
+  }
+
   function render(stories, keepScroll) {
     var sorted = stories.slice().sort(function (a, b) {
       return a.date < b.date ? 1 : -1;
     });
     var hash = window.location.hash.replace(/^#\/?/, "");
     if (hash === "archive") { renderArchive(sorted, keepScroll); return; }
+    if (hash === "review") { renderReview(sorted, 0, keepScroll); return; }
+    var reviewMatch = hash.match(/^review\/(\d+)$/);
+    if (reviewMatch) { renderReview(sorted, Number(reviewMatch[1]), keepScroll); return; }
     var idx = sorted.findIndex(function (s) { return s.date === hash; });
     if (idx < 0) idx = 0;
     var raw = sorted[idx];
@@ -488,6 +750,10 @@
     var older = idx < sorted.length - 1 ? sorted[idx + 1] : null;
 
     document.title = ui.quote(story.title) + ui.titleSuffix;
+    var readyWeek = 0;
+    reviewData(sorted).weeks.forEach(function (w) {
+      if (w.stories[w.stories.length - 1].date === raw.date) readyWeek = w.n;
+    });
 
     var mapping = (story.reveal.mapping || []).map(function (m) {
       return "<li><span class=\"from\">" + esc(m.from) + "</span>" +
@@ -587,8 +853,13 @@
           (newer ? "<a href=\"#/" + esc(newer.date) + "\">" + esc(ui.quote(localize(newer).title)) + " →</a>" : "<span></span>") +
         "</nav>" +
       "</article>" +
+      (readyWeek
+        ? "<p class=\"review-ready\"><a href=\"#/review/" + readyWeek + "\">" +
+          esc(ui.reviewReady(readyWeek)) + "</a></p>"
+        : "") +
       "<section class=\"archive\"><h2>" + esc(ui.archive) +
-      " <a class=\"archive-index-link\" href=\"#/archive\">" + esc(ui.indexTitle) + " →</a></h2><ul>" +
+      " <a class=\"archive-index-link\" href=\"#/archive\">" + esc(ui.indexTitle) + " →</a>" +
+      " <a class=\"archive-index-link\" href=\"#/review\">" + esc(ui.reviewTitle) + " →</a></h2><ul>" +
       archive + "</ul></section>";
 
     var btn = document.getElementById("reveal-btn");

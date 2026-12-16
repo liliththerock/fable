@@ -478,3 +478,49 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   font-size: 13px; color: var(--ink-soft); margin-right: 10px; white-space: nowrap;
 }
 .index-empty { color: var(--ink-soft); padding: 32px 0; }
+
+/* Weekly concept review (#/review) */
+.review-page { margin-top: 8px; }
+.review-spoiler { margin: 8px 0 20px; }
+.review-weeks { margin-bottom: 8px; }
+.review-concepts { color: var(--ink-soft); font-size: 15px; }
+.review-card-foot {
+  font-family: "Noto Sans TC", "Noto Sans JP", sans-serif;
+  font-size: 13px; color: var(--accent); margin-top: 4px;
+}
+.review-pending {
+  margin-top: 28px; border: 1px solid var(--line); border-radius: 16px;
+  background: var(--card); padding: 22px 24px;
+}
+.review-pending > p { margin: 0 0 14px; color: var(--ink-soft); font-size: 16px; }
+.review-bar {
+  height: 8px; border-radius: 999px; background: var(--paper-2);
+  border: 1px solid var(--line); overflow: hidden; margin: 0 0 10px;
+}
+.review-bar span { display: block; height: 100%; background: var(--gold); }
+.review-score {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px;
+  font-family: "Noto Sans TC", "Noto Sans JP", sans-serif;
+  font-size: 14px; color: var(--ink-soft); margin: 18px 0 6px;
+}
+.review-retry { padding: 6px 16px; font-size: 13px; }
+.review-complete { margin: 14px 0 6px; }
+.review-card {
+  margin-top: 24px; border: 1px solid var(--line); border-radius: 16px;
+  background: var(--card); padding: 24px 26px;
+}
+.review-card-meta {
+  font-family: "Noto Sans TC", "Noto Sans JP", sans-serif;
+  font-size: 12px; letter-spacing: 0.14em; color: var(--ink-soft);
+  text-transform: uppercase; margin: 0 0 8px;
+}
+.review-concept { font-size: clamp(22px, 4.5vw, 30px); font-weight: 900; margin: 0 0 2px; }
+.review-concept .difficulty-tag { margin-left: 10px; }
+.review-card .concept-field { margin-bottom: 8px; }
+.review-story { color: var(--ink-soft); margin: 0 0 16px; font-size: 16px; }
+.review-question { font-size: 17px; margin: 0 0 14px; }
+.review-back { margin: 14px 0 0; font-size: 15px; }
+.review-ready {
+  margin: 36px 0 0; padding: 16px 20px; border-left: 3px solid var(--gold);
+  background: var(--paper-2); border-radius: 0 12px 12px 0; font-size: 16px;
+}
