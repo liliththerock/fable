@@ -524,3 +524,33 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   margin: 36px 0 0; padding: 16px 20px; border-left: 3px solid var(--gold);
   background: var(--paper-2); border-radius: 0 12px 12px 0; font-size: 16px;
 }
+
+/* Trilingual term card (inside the reveal) */
+.term-card {
+  margin: 4px 0 24px; padding: 18px 20px;
+  border: 1px solid var(--line); border-radius: 14px; background: var(--paper-2);
+}
+.term-card-title {
+  font-family: "Noto Sans TC", "Noto Sans JP", sans-serif;
+  font-size: 13px; letter-spacing: 0.22em; color: var(--gold);
+  margin: 0 0 10px; font-weight: 700;
+}
+.term-table { width: 100%; border-collapse: collapse; }
+.term-table th, .term-table td {
+  text-align: left; vertical-align: baseline; padding: 8px 0;
+  border-top: 1px dashed var(--line);
+}
+.term-table tr:first-child th, .term-table tr:first-child td { border-top: none; }
+.term-table th {
+  font-family: "Noto Sans TC", "Noto Sans JP", sans-serif;
+  font-size: 13px; font-weight: 700; color: var(--ink-soft);
+  white-space: nowrap; padding-right: 16px; width: 1%;
+}
+.term-table tr.term-current th { color: var(--accent); }
+.term-concept { font-size: 19px; font-weight: 900; }
+.term-field {
+  display: block; font-family: "Noto Sans TC", "Noto Sans JP", sans-serif;
+  font-size: 13px; color: var(--ink-soft); margin-top: 1px;
+}
+.term-card-hint { color: var(--ink-soft); font-size: 14px; margin: 12px 0 0; }
+.term-card-actions { margin-top: 14px; }

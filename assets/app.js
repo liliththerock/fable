@@ -58,6 +58,11 @@
       quizRight: "答對了。",
       quizWrong: "再想想，解釋在下面。",
       share: "生成分享卡",
+      termCardTitle: "三語術語對照",
+      termCardHint: "收藏或教學引用時，可下載這張小卡，或複製三語對照文字。",
+      termCardDownload: "下載術語小卡（PNG）",
+      termCardCopy: "複製三語對照",
+      termCardCopied: "已複製三語對照",
       shareLink: "分享連結",
       linkCopied: "連結已複製",
       revealLocked: "先猜一猜，才能揭曉",
@@ -124,6 +129,11 @@
       quizRight: "Correct.",
       quizWrong: "Not quite. The explanation is below.",
       share: "Make a share card",
+      termCardTitle: "The term in three languages",
+      termCardHint: "Download this card (PNG) to keep or cite in teaching, or copy the three-language terms as text.",
+      termCardDownload: "Download term card (PNG)",
+      termCardCopy: "Copy the three terms",
+      termCardCopied: "Terms copied",
       shareLink: "Share link",
       linkCopied: "Link copied",
       revealLocked: "Guess first to reveal",
@@ -190,6 +200,11 @@
       quizRight: "正解です。",
       quizWrong: "もう一度。解説は下にあります。",
       share: "シェアカードを作る",
+      termCardTitle: "三言語の用語対照",
+      termCardHint: "保存や授業での引用に、このカード（PNG）をダウンロードするか、三言語の用語をテキストでコピーできます。",
+      termCardDownload: "用語カードをダウンロード（PNG）",
+      termCardCopy: "三言語の用語をコピー",
+      termCardCopied: "コピーしました",
       shareLink: "リンクを共有",
       linkCopied: "リンクをコピーしました",
       revealLocked: "予想すると答えが見られます",
@@ -818,6 +833,8 @@
         "</p></div>";
     }
 
+    var termCardHtml = termCardSection(raw);
+
     app.innerHTML =
       "<article>" +
         "<div class=\"issue-meta\"><span>" + esc(ui.issue(raw.issue)) + "</span>" +
@@ -836,6 +853,7 @@
           "<div id=\"reveal-content\"" + (state.revealed ? "" : " hidden") + ">" +
             "<h2 class=\"concept-name\">" + esc(story.reveal.concept) + "</h2>" +
             "<p class=\"concept-field\">" + esc(story.reveal.field) + difficultyChip(raw) + "</p>" +
+            termCardHtml +
             "<div class=\"reveal-body\">" + paragraphs(story.reveal.explanation) +
               "<h3>" + esc(ui.mapping) + "</h3><ul class=\"mapping\">" + mapping + "</ul>" +
               (story.reveal.limits ? "<h3>" + esc(ui.limits) + "</h3>" + paragraphs(story.reveal.limits) : "") +
@@ -919,6 +937,19 @@
       });
     });
 
+    var termBtn = document.getElementById("term-card-btn");
+    if (termBtn) termBtn.addEventListener("click", function () { makeTermCard(raw); });
+    var termCopyBtn = document.getElementById("term-copy-btn");
+    if (termCopyBtn) termCopyBtn.addEventListener("click", function () {
+      var text = termCardText(raw);
+      function copied() {
+        termCopyBtn.textContent = ui.termCardCopied;
+        setTimeout(function () { termCopyBtn.textContent = ui.termCardCopy; }, 2000);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(copied).catch(function () {});
+      }
+    });
     var shareBtn = document.getElementById("share-btn");
     if (shareBtn) shareBtn.addEventListener("click", function () { makeShareCard(raw, story); });
     var shareLinkBtn = document.getElementById("share-link-btn");
@@ -938,6 +969,129 @@
     });
 
     if (!keepScroll) window.scrollTo(0, 0);
+  }
+
+
+  // ---- Trilingual term card ----
+  // Derived from each story's i18n reveal.concept / reveal.field, so every
+  // issue (past and future) gets a card automatically; the daily bot only
+  // keeps the three languages complete, as BOT_SPEC already requires.
+  // Shown inside the reveal only, so it never spoils the concept.
+  var TERM_LANGS = [
+    { code: "zh", label: "繁體中文", htmlLang: "zh-Hant" },
+    { code: "en", label: "English", htmlLang: "en" },
+    { code: "ja", label: "日本語", htmlLang: "ja" }
+  ];
+  function termRows(raw) {
+    return TERM_LANGS.map(function (l) {
+      var loc = raw.i18n ? raw.i18n[l.code] : null;
+      var reveal = (loc && loc.reveal) || {};
+      return {
+        code: l.code, label: l.label, htmlLang: l.htmlLang,
+        concept: reveal.concept || "", field: reveal.field || "",
+        title: (loc && loc.title) || ""
+      };
+    }).filter(function (r) { return r.concept; });
+  }
+  function termCardSection(raw) {
+    var rows = termRows(raw);
+    if (rows.length < 2) return "";
+    return "<section class=\"term-card\" aria-label=\"" + esc(ui.termCardTitle) + "\">" +
+      "<h3 class=\"term-card-title\">" + esc(ui.termCardTitle) + "</h3>" +
+      "<table class=\"term-table\"><tbody>" +
+      rows.map(function (r) {
+        return "<tr" + (r.code === lang ? " class=\"term-current\"" : "") +
+          " lang=\"" + esc(r.htmlLang) + "\">" +
+          "<th scope=\"row\">" + esc(r.label) + "</th>" +
+          "<td><span class=\"term-concept\">" + esc(r.concept) + "</span>" +
+          (r.field ? "<span class=\"term-field\">" + esc(r.field) + "</span>" : "") +
+          "</td></tr>";
+      }).join("") +
+      "</tbody></table>" +
+      "<p class=\"term-card-hint\">" + esc(ui.termCardHint) + "</p>" +
+      "<p class=\"share-row term-card-actions\">" +
+      "<button class=\"share-button\" id=\"term-card-btn\" type=\"button\">" +
+        esc(ui.termCardDownload) + "</button>" +
+      "<button class=\"share-button\" id=\"term-copy-btn\" type=\"button\">" +
+        esc(ui.termCardCopy) + "</button></p>" +
+      "</section>";
+  }
+  function termCardText(raw) {
+    var lines = termRows(raw).map(function (r) {
+      return r.label + "：" + r.concept + (r.field ? "（" + r.field + "）" : "");
+    });
+    lines.push("Fable " + ui.issue(raw.issue) + " · " + raw.date +
+      " · https://fable.lilith.day/#/" + raw.date);
+    return lines.join("\n");
+  }
+  function makeTermCard(raw) {
+    var rows = termRows(raw);
+    var story = localize(raw);
+    var canvas = document.createElement("canvas");
+    canvas.width = 1080; canvas.height = 1350;
+    var ctx = canvas.getContext("2d");
+    var dark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var paper = dark ? "#171310" : "#f6f0e2";
+    var ink = dark ? "#ece1cb" : "#241c14";
+    var soft = dark ? "#b7a88f" : "#5c5041";
+    var gold = dark ? "#cfa75e" : "#b08a3e";
+    var accent = dark ? "#e07856" : "#a63d2a";
+    ctx.fillStyle = paper;
+    ctx.fillRect(0, 0, 1080, 1350);
+    ctx.strokeStyle = dark ? "rgba(236,225,203,0.35)" : "rgba(36,28,20,0.35)";
+    ctx.lineWidth = 2;
+    ctx.strokeRect(48, 48, 984, 1254);
+    ctx.textAlign = "center";
+    ctx.fillStyle = gold;
+    ctx.font = "600 34px 'Noto Sans TC','Noto Sans JP',sans-serif";
+    ctx.fillText("F A B L E", 540, 140);
+    ctx.fillStyle = soft;
+    ctx.font = "400 30px 'Noto Sans TC','Noto Sans JP',sans-serif";
+    ctx.fillText(ui.issue(raw.issue) + "  ◆  " + raw.date +
+      (ui.difficulty[raw.difficulty] ? "  ◆  " + ui.difficulty[raw.difficulty] : ""), 540, 205);
+    ctx.fillStyle = ink;
+    ctx.font = "900 50px 'Noto Serif TC','Noto Serif JP',serif";
+    var y = wrapText(ctx, ui.termCardTitle, 540, 275, 860, 60);
+    ctx.fillStyle = soft;
+    ctx.font = "400 34px 'Noto Serif TC','Noto Serif JP',serif";
+    y = wrapText(ctx, ui.quote(story.title), 540, y + 4, 860, 44);
+    y += 22;
+    rows.forEach(function (r, i) {
+      if (i > 0) {
+        ctx.strokeStyle = dark ? "rgba(236,225,203,0.18)" : "rgba(36,28,20,0.16)";
+        ctx.beginPath(); ctx.moveTo(150, y - 28); ctx.lineTo(930, y - 28); ctx.stroke();
+      }
+      ctx.fillStyle = r.code === lang ? accent : gold;
+      ctx.font = "700 28px 'Noto Sans TC','Noto Sans JP',sans-serif";
+      ctx.fillText(r.label, 540, y);
+      ctx.fillStyle = ink;
+      ctx.font = "900 54px 'Noto Serif TC','Noto Serif JP',serif";
+      y = wrapText(ctx, r.concept, 540, y + 58, 860, 64);
+      if (r.field) {
+        ctx.fillStyle = soft;
+        ctx.font = "400 30px 'Noto Sans TC','Noto Sans JP',sans-serif";
+        y = wrapText(ctx, r.field, 540, y + 2, 860, 38);
+      }
+      y += 40;
+    });
+    if (story.reveal && story.reveal.takeaway && y <= 1040) {
+      ctx.fillStyle = accent;
+      ctx.font = "400 30px 'Noto Serif TC','Noto Serif JP',serif";
+      wrapText(ctx, story.reveal.takeaway, 540, y + 14, 840, 42);
+    }
+    ctx.fillStyle = soft;
+    ctx.font = "400 30px 'Noto Sans TC','Noto Sans JP',sans-serif";
+    ctx.fillText("fable.lilith.day/#/" + raw.date, 540, 1245);
+    canvas.toBlob(function (blob) {
+      if (!blob) return;
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "fable-" + raw.date + "-term-card.png";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
+    }, "image/png");
   }
 
   function wrapText(ctx, text, x, y, maxWidth, lineHeight) {
