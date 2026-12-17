@@ -1,6 +1,304 @@
 {
   "stories": [
     {
+      "issue": 6,
+      "date": "2026-12-18",
+      "difficulty": "intro",
+      "title": "刪掉一半的字典",
+      "subtitle": "一千個詞的賬",
+      "story": [
+        "霧港鎮的圖書館只有一面書架，鎮議會卻年年往裡塞新書。冬至那天，議員指著最厚的那本字典說：「裡面有一千個詞，後面五百個平時根本沒人翻。刪掉後半本，書架立刻空出一半。」圖書管理員阿澄抱著字典不肯撒手：「刪之前，先讓我數一數，大家平時到底在用哪些詞。」",
+        "她搬出祖父留下的航海日誌、市場的賬本和孩子們的兒歌，一個冬天逐詞做記號。數完約九千次出現，她把一千張詞卡按次數從高到低排在牆上。排第一的詞出現了一千二百次，第二名六百次，第三名四百次，第四名三百次；到第十名只剩一百二十次，第一百名十二次，牆的後半段密密麻麻，全是一年只露一兩次面的詞。",
+        "議員看著那條陡然下墜、又拖著長尾巴的曲線，反而笑了：「這不正說明後五百個詞沒用嗎？」阿澄搖頭，拿起粉筆算賬：「前十個詞加起來約三千五百一十五次，佔了全部出現的百分之三十九。前一百個詞約六千二百二十五次，佔百分之六十九。後五百個詞全部加起來，也只有約八百三十一次，不到一成。」",
+        "「也就是說，」她說，「刪掉一半的詞條，碰到的只是不到一成的日常說話。詞條的數量和說話的數量，從來不是同一本賬。」議員們面面相覷：原來一千個詞在字典裡各佔一格，在生活裡卻一點也不平等——少數幾個詞天天被喊來喊去，絕大多數詞安安靜靜地排在長尾裡。",
+        "這時老船長翻到字典後半段，指著幾個詞說：「『暗礁』『退潮』『求救』都在你說的長尾裡。平時一年用不了一次，可用上的那一次，是拿來救命的。」會議室安靜下來。出現得少，不等於不重要；有些詞的價值，恰恰在於它只在關鍵時刻出現。",
+        "阿澄提出一個兩全的辦法：印一本隨身小冊，只收最常用的前一百個詞——十分之一的詞條，就能應付約七成的日常出現，孩子學詞、商人記賬都夠用；大字典一詞不刪，搬進閣樓的檔案櫃，專門守著那些罕見卻要緊的詞。書架空出來了，話也一句沒少。",
+        "後來她又數了情書、漁歌和法庭的證詞。每次排在前面的詞都不一樣，牆上那條曲線的形狀卻幾乎沒變：開頭陡得像懸崖，後面拖著一條長得看不見盡頭的尾巴。她在小冊的扉頁寫下一句話：「不要數字典裡有多少詞，要數生活裡每個詞被用了多少次——那是兩種完全不同的富有。」"
+      ],
+      "reveal": {
+        "concept": "齊夫定律",
+        "field": "語言學 · 計量語言學",
+        "explanation": [
+          "這個現象叫齊夫定律，以美國語言學家喬治·金斯利·齊夫命名。他在一九三〇至四〇年代系統地統計詞頻，發現把一種語言的詞按出現次數由高到低排名後，第 r 名的頻率大約與 1/r 成正比：f(r) ≈ C/r，其中 C 是由語料決定的常數。第二名約為第一名的一半，第三名約為三分之一，第十名約為十分之一。",
+          "用故事的數字驗算：取 C＝1200，則各名次的頻率依次是 1200、600、400、300……第十名 120，第一百名 12，第一千名約 1.2。一千個詞的總出現次數約為 1200×(1＋1/2＋…＋1/1000) ≈ 1200×7.49 ≈ 8983 次。前十名合計約 3515 次（約 39%），前一百名約 6225 次（約 69%），後五百名合計只有約 831 次（約 9%）。這就是為什麼「刪掉一半詞條」和「刪掉一半說話」完全是兩回事：前者數的是詞的種類，後者數的是詞的出現次數。",
+          "這種「少數佔據大多數、其餘拖成長尾」的形狀不只出現在詞頻裡，城市人口、姓氏、網站訪問量等許多排名數據也近似服從同類冪律。齊夫本人用「最小努力原則」解釋：說話的人想省力，傾向反覆用少數順手的詞；聽話的人想聽懂，要求詞彙夠豐富、夠精確。兩種壓力拉扯出的平衡，恰好長成這條曲線。後來的模型研究顯示，這種說話者與聽話者之間的權衡確實能自發產生近似的冪律分布。",
+          "理解這條定律，就理解了為什麼學外語先背高頻詞最划算，為什麼搜尋引擎和壓縮算法要為高頻詞留最短的編碼，也為什麼任何「平均分配」的設計——每個詞、每個產品、每個用戶都給一樣多的資源——往往與真實使用方式相差甚遠。真實世界的用量，很少是均勻的。"
+        ],
+        "mapping": [
+          {
+            "from": "詞卡按次數排上牆，1200、600、400、300……",
+            "to": "詞頻與名次成反比：f(r) ≈ C/r"
+          },
+          {
+            "from": "前一百個詞佔約六成九的出現，後五百個不到一成",
+            "to": "詞的種類數與出現次數是兩種分布，少數高頻詞主導實際使用"
+          },
+          {
+            "from": "曲線開頭陡峭、後面拖著長尾",
+            "to": "冪律分布的典型形狀：頭部集中，尾部漫長"
+          },
+          {
+            "from": "情書、漁歌、證詞名單不同，曲線形狀不變",
+            "to": "定律跨語料、跨文體近似成立，換的是詞，形狀保留"
+          },
+          {
+            "from": "「暗礁」「求救」一年用一次卻救命",
+            "to": "頻率不等於重要性，長尾裡的低頻詞承載關鍵信息"
+          }
+        ],
+        "limits": [
+          "齊夫定律是近似的經驗規律，不是精確公式。真實語料的指數未必恰好等於 1，頭部和尾部常有系統性偏離，研究者常用齊夫—曼德爾布羅特公式等修正形式；切詞方式、詞形還原、語料大小和文體都會改變曲線。它的成因也未有定論：最小努力、優先依附、甚至隨機打字式的零模型都能產生相似形狀，所以「形狀像」不能直接證明「機制就是某一種」。最後，低頻不等於可刪——故事裡的長尾守著救命的詞，這正是只看頻率做決策最容易犯的錯。"
+        ],
+        "takeaway": "數種類和數用量是兩本賬：少數高頻者扛起大部分生活，長尾雖安靜，卻守著不可替代的關鍵。",
+        "sources": [
+          {
+            "label": "Piantadosi (2014), Zipf's word frequency law in natural language: A critical review and future directions, Psychonomic Bulletin & Review 21(5), 1112–1130",
+            "url": "https://doi.org/10.3758/s13423-014-0585-6"
+          },
+          {
+            "label": "Ferrer i Cancho & Solé (2003), Least effort and the origins of scaling in human language, PNAS 100(3), 788–791",
+            "url": "https://doi.org/10.1073/pnas.0335980100"
+          }
+        ]
+      },
+      "i18n": {
+        "zh": {
+          "title": "刪掉一半的字典",
+          "subtitle": "一千個詞的賬",
+          "hook": "一本字典刪掉一半的詞，日常說話卻只少了不到一成——少的到底是什麼？",
+          "story": [
+            "霧港鎮的圖書館只有一面書架，鎮議會卻年年往裡塞新書。冬至那天，議員指著最厚的那本字典說：「裡面有一千個詞，後面五百個平時根本沒人翻。刪掉後半本，書架立刻空出一半。」圖書管理員阿澄抱著字典不肯撒手：「刪之前，先讓我數一數，大家平時到底在用哪些詞。」",
+            "她搬出祖父留下的航海日誌、市場的賬本和孩子們的兒歌，一個冬天逐詞做記號。數完約九千次出現，她把一千張詞卡按次數從高到低排在牆上。排第一的詞出現了一千二百次，第二名六百次，第三名四百次，第四名三百次；到第十名只剩一百二十次，第一百名十二次，牆的後半段密密麻麻，全是一年只露一兩次面的詞。",
+            "議員看著那條陡然下墜、又拖著長尾巴的曲線，反而笑了：「這不正說明後五百個詞沒用嗎？」阿澄搖頭，拿起粉筆算賬：「前十個詞加起來約三千五百一十五次，佔了全部出現的百分之三十九。前一百個詞約六千二百二十五次，佔百分之六十九。後五百個詞全部加起來，也只有約八百三十一次，不到一成。」",
+            "「也就是說，」她說，「刪掉一半的詞條，碰到的只是不到一成的日常說話。詞條的數量和說話的數量，從來不是同一本賬。」議員們面面相覷：原來一千個詞在字典裡各佔一格，在生活裡卻一點也不平等——少數幾個詞天天被喊來喊去，絕大多數詞安安靜靜地排在長尾裡。",
+            "這時老船長翻到字典後半段，指著幾個詞說：「『暗礁』『退潮』『求救』都在你說的長尾裡。平時一年用不了一次，可用上的那一次，是拿來救命的。」會議室安靜下來。出現得少，不等於不重要；有些詞的價值，恰恰在於它只在關鍵時刻出現。",
+            "阿澄提出一個兩全的辦法：印一本隨身小冊，只收最常用的前一百個詞——十分之一的詞條，就能應付約七成的日常出現，孩子學詞、商人記賬都夠用；大字典一詞不刪，搬進閣樓的檔案櫃，專門守著那些罕見卻要緊的詞。書架空出來了，話也一句沒少。",
+            "後來她又數了情書、漁歌和法庭的證詞。每次排在前面的詞都不一樣，牆上那條曲線的形狀卻幾乎沒變：開頭陡得像懸崖，後面拖著一條長得看不見盡頭的尾巴。她在小冊的扉頁寫下一句話：「不要數字典裡有多少詞，要數生活裡每個詞被用了多少次——那是兩種完全不同的富有。」"
+          ],
+          "guess": {
+            "options": [
+              "希普斯定律",
+              "齊夫定律",
+              "本福特定律"
+            ],
+            "answer": 1
+          },
+          "quiz": {
+            "question": "你學一門新語言，只能先背一百個詞。哪種選法最可能讓你讀懂日常文本的大部分內容？",
+            "options": [
+              "按字母順序背前一百個詞",
+              "背出現頻率最高的一百個詞",
+              "專背最罕見、最難的一百個詞"
+            ],
+            "answer": 1,
+            "explanation": "少數高頻詞佔了日常出現的大部分，先學它們，覆蓋率最高；但罕見詞仍可能在關鍵處不可或缺。"
+          },
+          "reveal": {
+            "concept": "齊夫定律",
+            "field": "語言學 · 計量語言學",
+            "explanation": [
+              "這個現象叫齊夫定律，以美國語言學家喬治·金斯利·齊夫命名。他在一九三〇至四〇年代系統地統計詞頻，發現把一種語言的詞按出現次數由高到低排名後，第 r 名的頻率大約與 1/r 成正比：f(r) ≈ C/r，其中 C 是由語料決定的常數。第二名約為第一名的一半，第三名約為三分之一，第十名約為十分之一。",
+              "用故事的數字驗算：取 C＝1200，則各名次的頻率依次是 1200、600、400、300……第十名 120，第一百名 12，第一千名約 1.2。一千個詞的總出現次數約為 1200×(1＋1/2＋…＋1/1000) ≈ 1200×7.49 ≈ 8983 次。前十名合計約 3515 次（約 39%），前一百名約 6225 次（約 69%），後五百名合計只有約 831 次（約 9%）。這就是為什麼「刪掉一半詞條」和「刪掉一半說話」完全是兩回事：前者數的是詞的種類，後者數的是詞的出現次數。",
+              "這種「少數佔據大多數、其餘拖成長尾」的形狀不只出現在詞頻裡，城市人口、姓氏、網站訪問量等許多排名數據也近似服從同類冪律。齊夫本人用「最小努力原則」解釋：說話的人想省力，傾向反覆用少數順手的詞；聽話的人想聽懂，要求詞彙夠豐富、夠精確。兩種壓力拉扯出的平衡，恰好長成這條曲線。後來的模型研究顯示，這種說話者與聽話者之間的權衡確實能自發產生近似的冪律分布。",
+              "理解這條定律，就理解了為什麼學外語先背高頻詞最划算，為什麼搜尋引擎和壓縮算法要為高頻詞留最短的編碼，也為什麼任何「平均分配」的設計——每個詞、每個產品、每個用戶都給一樣多的資源——往往與真實使用方式相差甚遠。真實世界的用量，很少是均勻的。"
+            ],
+            "mapping": [
+              {
+                "from": "詞卡按次數排上牆，1200、600、400、300……",
+                "to": "詞頻與名次成反比：f(r) ≈ C/r"
+              },
+              {
+                "from": "前一百個詞佔約六成九的出現，後五百個不到一成",
+                "to": "詞的種類數與出現次數是兩種分布，少數高頻詞主導實際使用"
+              },
+              {
+                "from": "曲線開頭陡峭、後面拖著長尾",
+                "to": "冪律分布的典型形狀：頭部集中，尾部漫長"
+              },
+              {
+                "from": "情書、漁歌、證詞名單不同，曲線形狀不變",
+                "to": "定律跨語料、跨文體近似成立，換的是詞，形狀保留"
+              },
+              {
+                "from": "「暗礁」「求救」一年用一次卻救命",
+                "to": "頻率不等於重要性，長尾裡的低頻詞承載關鍵信息"
+              }
+            ],
+            "limits": [
+              "齊夫定律是近似的經驗規律，不是精確公式。真實語料的指數未必恰好等於 1，頭部和尾部常有系統性偏離，研究者常用齊夫—曼德爾布羅特公式等修正形式；切詞方式、詞形還原、語料大小和文體都會改變曲線。它的成因也未有定論：最小努力、優先依附、甚至隨機打字式的零模型都能產生相似形狀，所以「形狀像」不能直接證明「機制就是某一種」。最後，低頻不等於可刪——故事裡的長尾守著救命的詞，這正是只看頻率做決策最容易犯的錯。"
+            ],
+            "takeaway": "數種類和數用量是兩本賬：少數高頻者扛起大部分生活，長尾雖安靜，卻守著不可替代的關鍵。",
+            "sources": [
+              {
+                "label": "Piantadosi (2014), Zipf's word frequency law in natural language: A critical review and future directions, Psychonomic Bulletin & Review 21(5), 1112–1130",
+                "url": "https://doi.org/10.3758/s13423-014-0585-6"
+              },
+              {
+                "label": "Ferrer i Cancho & Solé (2003), Least effort and the origins of scaling in human language, PNAS 100(3), 788–791",
+                "url": "https://doi.org/10.1073/pnas.0335980100"
+              }
+            ]
+          }
+        },
+        "en": {
+          "title": "Cutting the Dictionary in Half",
+          "subtitle": "The ledger of a thousand words",
+          "hook": "Cut half the words from a dictionary, and everyday speech might lose less than a tenth of what it actually uses. What, exactly, went missing?",
+          "story": [
+            "The library of Fog Harbour had a single wall of shelves, yet the town council kept stuffing new books into it every year. On the winter solstice, a councillor pointed at the thickest dictionary and said: “It holds a thousand words, and nobody ever looks up the last five hundred. Cut the second half, and half the shelf is free.” A-Cheng, the librarian, hugged the dictionary and refused to let go. “Before we cut anything, let me count which words people actually use.”",
+            "She brought out her grandfather's sailing logs, the market ledgers and the children's rhymes, and spent a winter tallying every word. After counting some nine thousand occurrences, she pinned a thousand word-cards to the wall in order of frequency. The top word appeared 1,200 times, the second 600, the third 400, the fourth 300. By tenth place there were only 120, by hundredth place 12, and the whole second half of the wall was a dense crowd of words that surfaced once or twice a year.",
+            "The councillor looked at the curve — plunging steeply, then trailing into a long tail — and laughed. “Doesn't that prove the last five hundred words are useless?” A-Cheng shook her head and did the sums in chalk. “The top ten words add up to about 3,515 occurrences, thirty-nine percent of everything said. The top hundred come to about 6,225, sixty-nine percent. The entire last five hundred together account for only about 831 — less than a tenth.”",
+            "“In other words,” she said, “cutting half the entries touches less than a tenth of everyday speech. The number of words and the amount of talking were never the same ledger.” The councillors looked at one another. In the dictionary, each of the thousand words occupied one equal slot; in life, they were anything but equal. A handful of words were shouted back and forth all day, while the great majority waited quietly in the long tail.",
+            "Then the old sea captain opened the dictionary's second half and pointed. “‘Reef.’ ‘Ebb tide.’ ‘Mayday.’ All in your long tail. We may not use them once a year — but the one time we do, they save lives.” The room went quiet. Rare does not mean unimportant; some words matter precisely because they appear only at the critical moment.",
+            "A-Cheng proposed a compromise. Print a pocket booklet with only the hundred most common words: a tenth of the entries would cover about seventy percent of everyday occurrences, enough for children learning to read and merchants keeping accounts. The great dictionary would lose not a single word; it would move to the archive cabinet in the attic, guarding the rare but vital ones. The shelf was freed, and not one word of speech was lost.",
+            "Later she counted love letters, fishing songs and court testimony. The words at the front changed every time, but the shape of the curve on the wall barely did: a cliff at the start, then a tail stretching out of sight. On the booklet's title page she wrote: “Do not count how many words the dictionary holds. Count how often life uses each one. They are two entirely different kinds of wealth.”"
+          ],
+          "guess": {
+            "options": [
+              "Heaps' law",
+              "Zipf's law",
+              "Benford's law"
+            ],
+            "answer": 1
+          },
+          "quiz": {
+            "question": "You are learning a new language and can memorise only a hundred words first. Which choice is most likely to let you understand most of an everyday text?",
+            "options": [
+              "The first hundred words in alphabetical order",
+              "The hundred most frequent words",
+              "The hundred rarest, hardest words"
+            ],
+            "answer": 1,
+            "explanation": "A small set of frequent words accounts for most everyday occurrences, so learning them first gives the highest coverage — though rare words can still be indispensable at critical moments."
+          },
+          "reveal": {
+            "concept": "Zipf's law",
+            "field": "Linguistics · Quantitative linguistics",
+            "explanation": [
+              "This is Zipf's law, named after the American linguist George Kingsley Zipf, who systematically counted word frequencies in the 1930s and 1940s. Rank the words of a language by frequency, and the frequency of the word at rank r is roughly proportional to 1/r: f(r) ≈ C/r, where C is a constant set by the corpus. The second word appears about half as often as the first, the third about a third as often, the tenth about a tenth.",
+              "Check the story's numbers. With C = 1200, the ranks run 1200, 600, 400, 300, and so on: rank ten has 120, rank one hundred has 12, rank one thousand about 1.2. The total across a thousand words is about 1200 × (1 + 1/2 + … + 1/1000) ≈ 1200 × 7.49 ≈ 8,983 occurrences. The top ten sum to about 3,515 (roughly 39%), the top hundred to about 6,225 (roughly 69%), and the entire bottom five hundred to only about 831 (roughly 9%). That is why cutting half the entries and cutting half of speech are entirely different things: one counts word types, the other counts word tokens.",
+              "The same shape — a few items carrying most of the weight, the rest trailing into a long tail — shows up far beyond word frequency: city populations, surnames and website traffic all approximate similar power laws. Zipf himself explained it with a principle of least effort. Speakers want to save effort and reuse a small stock of handy words; listeners want to understand and need vocabulary rich and precise enough to tell things apart. The balance struck between those pressures has exactly this shape, and later modelling work has shown that such a speaker–listener trade-off can indeed generate approximate power-law distributions on its own.",
+              "Once you see the law, several things fall into place: why learning the most frequent words first is the best bargain in a new language, why search engines and compression algorithms reserve their shortest codes for frequent words, and why any design that allocates resources evenly — the same for every word, product or user — usually misses how the world is actually used. Real usage is rarely uniform."
+            ],
+            "mapping": [
+              {
+                "from": "Word-cards ranked on the wall: 1200, 600, 400, 300…",
+                "to": "Frequency inversely proportional to rank: f(r) ≈ C/r"
+              },
+              {
+                "from": "The top hundred words cover about 69% of occurrences; the bottom five hundred under a tenth",
+                "to": "Word types and word tokens follow different distributions; a few frequent words dominate actual use"
+              },
+              {
+                "from": "A steep head and a long trailing tail",
+                "to": "The classic shape of a power-law distribution: concentrated head, endless tail"
+              },
+              {
+                "from": "Love letters, fishing songs and testimony change the list but not the curve",
+                "to": "The law holds approximately across corpora and genres; the words change, the shape remains"
+              },
+              {
+                "from": "“Reef” and “mayday” are used once a year but save lives",
+                "to": "Frequency is not importance; low-frequency words in the tail carry critical information"
+              }
+            ],
+            "limits": [
+              "Zipf's law is an approximate empirical regularity, not an exact formula. In real corpora the exponent is not always precisely 1, the head and tail often deviate systematically, and researchers use corrections such as the Zipf–Mandelbrot form; tokenisation, lemmatisation, corpus size and genre all bend the curve. Its cause is also unsettled: least effort, preferential attachment, and even random-typing null models can produce similar shapes, so a matching shape does not by itself prove a particular mechanism. Finally, rare does not mean disposable — the story's tail guards life-saving words, which is exactly the mistake frequency-only decisions make."
+            ],
+            "takeaway": "Counting kinds and counting use are two different ledgers: a frequent few carry most of life, while the quiet tail guards what cannot be replaced.",
+            "sources": [
+              {
+                "label": "Piantadosi (2014), Zipf's word frequency law in natural language: A critical review and future directions, Psychonomic Bulletin & Review 21(5), 1112–1130",
+                "url": "https://doi.org/10.3758/s13423-014-0585-6"
+              },
+              {
+                "label": "Ferrer i Cancho & Solé (2003), Least effort and the origins of scaling in human language, PNAS 100(3), 788–791",
+                "url": "https://doi.org/10.1073/pnas.0335980100"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "title": "辞書を半分に切る日",
+          "subtitle": "千の言葉の帳簿",
+          "hook": "辞書の言葉を半分消しても、日常の会話で実際に使う分は一割も減らないことがある。消えたのは何だろう？",
+          "story": [
+            "霧港町の図書館には棚が一面しかなかったのに、町議会は毎年新しい本を詰め込んでいた。冬至の日、議員が一番厚い辞書を指して言った。「千の言葉が載っているが、後半の五百語は誰も引かない。後半を切れば、棚は一気に半分空く。」司書の阿澄は辞書を抱えて放さなかった。「切る前に数えさせてください。みんなが普段どの言葉を使っているのかを。」",
+            "彼女は祖父の航海日誌、市場の帳簿、子どもたちの童謡を持ち出し、ひと冬かけて一語ずつ印をつけた。およそ九千回の出現を数え終えると、千枚の言葉カードを頻度の高い順に壁へ並べた。一位の言葉は千二百回、二位は六百回、三位は四百回、四位は三百回。十位では百二十回、百位では十二回まで減り、壁の後半は年に一度か二度しか顔を出さない言葉でびっしり埋まっていた。",
+            "急降下して長い尾を引く曲線を見て、議員は笑った。「後半の五百語が無駄だという証拠ではないか。」阿澄は首を振り、チョークで計算した。「上位十語で約三千五百十五回、全体の三十九パーセントです。上位百語で約六千二百二十五回、六十九パーセント。後半の五百語を全部合わせても約八百三十一回、一割にも届きません。」",
+            "「つまり、」と彼女は言った。「見出しの半分を切っても、日常の会話の一割弱にしか触れません。言葉の数と、話す量は、最初から別の帳簿なのです。」議員たちは顔を見合わせた。辞書の中では千の言葉が等しく一枠ずつを占めているのに、暮らしの中では決して平等ではない。少数の言葉が毎日飛び交い、大多数は長い尾の中で静かに待っていた。",
+            "そのとき老船長が辞書の後半を開いて指さした。「『暗礁』『引き潮』『救難信号』。どれも君の言う長い尾の中だ。年に一度も使わないかもしれん。だが使うその一度は、命を救う。」部屋が静まり返った。まれであることは、重要でないことではない。決定的な瞬間にだけ現れるからこそ価値のある言葉がある。",
+            "阿澄は折衷案を出した。最もよく使う百語だけの携帯小冊子を作ること。見出しの十分の一で日常の出現の約七割をまかなえ、子どもの読み書きにも商人の帳簿にも足りる。大辞書は一語も削らず、屋根裏の資料棚へ移し、まれだが欠かせない言葉を守らせる。棚は空き、会話の言葉は一つも失われなかった。",
+            "のちに彼女は恋文、漁師の歌、法廷の証言も数えた。先頭に来る言葉は毎回違ったが、壁の曲線の形はほとんど変わらなかった。始まりは崖のように急で、あとは見えないほど長い尾が続く。小冊子の扉に彼女は書いた。「辞書にいくつの言葉があるかを数えるな。暮らしの中でそれぞれが何回使われるかを数えよ。それはまったく違う二つの豊かさである。」"
+          ],
+          "guess": {
+            "options": [
+              "ヒープスの法則",
+              "ジップの法則",
+              "ベンフォードの法則"
+            ],
+            "answer": 1
+          },
+          "quiz": {
+            "question": "新しい言語を学ぶとき、まず百語だけ覚えられるとする。日常の文章の大部分を理解できる可能性が最も高いのはどれか？",
+            "options": [
+              "アルファベット順の最初の百語",
+              "出現頻度が最も高い百語",
+              "最もまれで難しい百語"
+            ],
+            "answer": 1,
+            "explanation": "少数の高頻度語が日常の出現の大半を占めるため、まずそれらを学ぶとカバー率が最も高い。ただし、まれな語が決定的な場面で不可欠なこともある。"
+          },
+          "reveal": {
+            "concept": "ジップの法則",
+            "field": "言語学 · 計量言語学",
+            "explanation": [
+              "この現象は、アメリカの言語学者ジョージ・キングズリー・ジップにちなんでジップの法則と呼ばれる。彼は一九三〇年代から四〇年代にかけて語の頻度を体系的に数え、言語の語を出現回数の多い順に並べると、r 位の語の頻度がおよそ 1/r に比例することを見いだした。すなわち f(r) ≈ C/r で、C はコーパスによって決まる定数である。二位は一位の約半分、三位は約三分の一、十位は約十分の一になる。",
+              "物語の数字で確かめよう。C＝1200 とすると、各順位の頻度は 1200、600、400、300……と続き、十位は 120、百位は 12、千位は約 1.2 になる。千語の出現総数は約 1200×(1＋1/2＋…＋1/1000) ≈ 1200×7.49 ≈ 8983 回である。上位十語の合計は約 3515 回（約39％）、上位百語は約 6225 回（約69％）、下位五百語の合計はわずか約 831 回（約9％）にすぎない。「見出しの半分を切る」ことと「会話の半分を切る」ことがまったく違うのはこのためである。前者は語の種類を数え、後者は語の出現を数えている。",
+              "「少数が大半を担い、残りが長い尾を引く」という形は語の頻度にとどまらない。都市の人口、姓、ウェブサイトへのアクセスなど、多くの順位データが似た冪乗則に近似する。ジップ自身は「最小努力の原理」で説明した。話し手は労力を省き、少数の使いやすい語を繰り返したがる。聞き手は理解するために、十分に豊かで正確な語彙を求める。その圧力の釣り合いが、ちょうどこの曲線の形になる。のちのモデル研究では、話し手と聞き手のこうしたトレードオフから近似的な冪乗分布が自発的に生じることが示されている。",
+              "この法則が分かると、いくつものことが腑に落ちる。外国語学習で高頻度語から覚えるのが最も割に合う理由、検索エンジンや圧縮アルゴリズムが高頻度語に最短の符号を割り当てる理由、そしてすべての語・商品・利用者に等しく資源を配る設計が、実際の使われ方とずれがちな理由である。現実の利用は、めったに均一ではない。"
+            ],
+            "mapping": [
+              {
+                "from": "壁に並んだ言葉カード：1200、600、400、300……",
+                "to": "頻度は順位に反比例する：f(r) ≈ C/r"
+              },
+              {
+                "from": "上位百語が出現の約69％、下位五百語は一割未満",
+                "to": "語の種類数と出現回数は別の分布であり、少数の高頻度語が実際の使用を支配する"
+              },
+              {
+                "from": "急な頭部と長く伸びる尾",
+                "to": "冪乗分布の典型的な形：集中した頭部と果てしない尾"
+              },
+              {
+                "from": "恋文・漁師の歌・証言で顔ぶれは変わっても曲線の形は不変",
+                "to": "法則はコーパスやジャンルを越えて近似的に成り立ち、語が替わっても形は残る"
+              },
+              {
+                "from": "年に一度の「暗礁」「救難信号」が命を救う",
+                "to": "頻度は重要性ではない。尾の低頻度語が決定的な情報を担う"
+              }
+            ],
+            "limits": [
+              "ジップの法則は近似的な経験則であり、正確な公式ではない。実際のコーパスでは指数がちょうど1とは限らず、頭部と尾部には系統的なずれが見られるため、ジップ–マンデルブロの形などの修正が用いられる。分かち書き、原形への還元、コーパスの大きさやジャンルも曲線を変える。原因も未決着である。最小努力、優先的選択、さらにはランダムなタイピングのような帰無モデルでも似た形が生じるため、形が似ていることだけでは特定の仕組みを証明できない。最後に、まれであることは捨ててよいことではない。物語の尾は命を救う言葉を守っており、それこそ頻度だけで判断する決定が最も陥りやすい誤りである。"
+            ],
+            "takeaway": "種類を数えることと使用を数えることは別の帳簿である。頻繁な少数が暮らしの大半を担い、静かな尾が替えのきかないものを守っている。",
+            "sources": [
+              {
+                "label": "Piantadosi (2014), Zipf's word frequency law in natural language: A critical review and future directions, Psychonomic Bulletin & Review 21(5), 1112–1130",
+                "url": "https://doi.org/10.3758/s13423-014-0585-6"
+              },
+              {
+                "label": "Ferrer i Cancho & Solé (2003), Least effort and the origins of scaling in human language, PNAS 100(3), 788–791",
+                "url": "https://doi.org/10.1073/pnas.0335980100"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
       "issue": 5,
       "date": "2026-12-17",
       "difficulty": "intro",
