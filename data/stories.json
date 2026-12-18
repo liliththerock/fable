@@ -1,6 +1,304 @@
 {
   "stories": [
     {
+      "issue": 7,
+      "date": "2026-12-19",
+      "difficulty": "intro",
+      "title": "好馬為什麼離開市集",
+      "subtitle": "一百匹馬的賬",
+      "story": [
+        "河灣鎮的馬市有條老規矩：所有馬同一個價。不是鎮長定的，是買家自己算出來的——馬的外表看不出毛病，有些馬腿腳強健，跑一天也不喘；有些馬藏著舊傷，騎上半天才開始跛。賣家心裡清楚自己牽來的是哪一種，買家牽著韁繩繞三圈，也看不出來。",
+        "那年春天，市集裡正好有一百匹馬。五十匹是健馬，對買家值一百枚金幣，主人最低八十枚才肯放手；五十匹是病馬，對買家只值四十枚，主人二十枚就願意賣。老馬販阿衡把賬寫在木板上：「買家分不清，抽到哪匹全靠運氣，平均一匹值（五十乘一百加五十乘四十）除以一百，等於七十枚。誰也不會出超過七十枚。」",
+        "七十枚的牌子一掛，健馬的主人們先牽著馬走了。「我的馬值一百，你出七十，我連八十的底價都拿不到。」他們寧可把馬牽回家耕田。病馬的主人卻笑著留下：四十枚的馬賣七十枚，誰不賣？市集沒有吵架，沒有人撒謊，每個人都做了對自己最划算的決定。",
+        "第二天，買家們發現留在市集裡的馬，騎回去全都跛了。他們重新算賬：「現在這裡只剩病馬，平均就是四十枚。」牌子換成四十枚，病馬照樣成交——主人底價二十枚，四十枚還賺。只是健馬再也沒有回來。明明買家願意為一匹確定的健馬付一百枚，主人八十枚就肯賣，中間二十枚的好處，五十匹馬共一千枚，就這樣憑空消失了。",
+        "鎮長很生氣：「是不是病馬的主人太狡猾？」阿衡搖頭：「他們一句假話也沒說。問題不在誰誠實，而在價格只能有一個，而這個價格是按平均品質定的。平均價對好馬太低、對病馬太高，於是留下的恰好是最不該留下的，離開的恰好是最想買到的。」",
+        "後來鎮上請來一位獸醫，在馬腿上蓋一個驗訖的印，蓋印收五枚金幣。有印的馬賣九十枚——買家知道是健馬，願意付；主人扣掉五枚驗馬費還剩八十五枚，高過八十枚底價，也願意賣。沒印的馬賣四十枚，買家心裡有數。健馬一匹匹回到市集，不是因為馬變好了，而是因為買家終於分得清了。",
+        "阿衡把舊木板掛在獸醫棚門口，上面還是那道算式：七十枚。他在下面加了一行小字：「當買家分不清好壞，價格就會按平均走；而按平均定的價格，會親手把好東西趕出市場。」"
+      ],
+      "reveal": {
+        "concept": "逆向選擇",
+        "field": "經濟學 · 資訊經濟學",
+        "explanation": [
+          "這個現象叫逆向選擇，是資訊不對稱下最經典的市場失靈之一。交易前，一方知道關鍵事實（馬的真實品質、投保人的真實風險），另一方不知道，只能按全體平均來定價。平均價對高品質一方太低、對低品質一方太高，於是高品質者退出、低品質者留下，市場裡剩下的平均品質比定價時假設的還差，價格被迫再降，更多人退出——這個螺旋就是「逆向」二字的由來：市場選出來的，恰好與想要的相反。",
+          "用故事的數字驗算：一百匹馬，五十匹健馬對買家值 100、主人底價 80；五十匹病馬值 40、底價 20。買家分不清時，期望價值是 (50×100＋50×40)/100＝70，最多出價 70。70 低於健馬底價 80，健馬全部退出；剩下全是病馬，價格跌到 40，病馬成交。注意健馬交易本可創造每匹 100－80＝20 的好處，五十匹共 1000，卻一筆也沒發生——不是沒有買家，也不是價格談不攏，而是單一平均價把他們趕走了。",
+          "喬治·阿克洛夫在 1970 年的論文〈「檸檬」市場〉中用二手車正式寫下這個機制：「檸檬」是美國俚語裡的次品車。他指出，當買家分不清好車壞車，壞車會把好車逐出市場，甚至令整個市場萎縮；這篇論文是資訊經濟學的奠基作之一，阿克洛夫後來因此獲得 2001 年諾貝爾經濟學獎。同樣的螺旋出現在健康保險（健康者退出、保費上漲）、信貸（最需要借錢的人往往最還不起）和二手市場。",
+          "對策不是呼籲誠實，而是改變資訊結構：驗證與認證（故事裡的獸醫印章）、保固、品牌與聲譽、讓高品質一方發出低品質者模仿不起的訊號，或用合約條款把不同風險的人分開。只要買家能以夠低的成本分清好壞，平均價就拆成各自的價格，被趕走的好東西便會回來。"
+        ],
+        "mapping": [
+          {
+            "from": "賣家知道馬的好壞，買家繞三圈也看不出來",
+            "to": "交易前資訊不對稱：品質是賣家的私人資訊"
+          },
+          {
+            "from": "買家按平均價值出價七十枚",
+            "to": "不知情一方按全體平均（期望價值）定價"
+          },
+          {
+            "from": "健馬主人因七十低於八十底價而離開，病馬主人留下",
+            "to": "平均價對高品質太低、對低品質太高，市場組成被反向篩選"
+          },
+          {
+            "from": "第二天價格跌到四十枚，只剩病馬成交",
+            "to": "平均品質下降迫使價格再降的螺旋，市場萎縮"
+          },
+          {
+            "from": "獸醫蓋印後健馬以九十枚回到市集",
+            "to": "驗證、保固、訊號等制度降低資訊不對稱，恢復分開定價"
+          }
+        ],
+        "limits": [
+          "故事把品質簡化成「健／病」兩種、買家完全無法分辨、價格只有一個，現實中品質是連續的，買家多少能看出一點，賣家也會用保固和聲譽自證，所以市場通常是部分萎縮而非徹底崩潰，螺旋的強弱取決於品質差距、驗證成本和重複交易的機會。另外要分清兩個近親：逆向選擇發生在交易前（藏著的類型），道德風險發生在交易後（買了保險之後行為變得大意）；故事裡獸醫印章屬於訊號與驗證，是對策而非問題本身。最後，平均定價並非永遠有害——在保險等場合，強制全民參加正是用平均價保護高風險者，問題只在於自願參加時低風險者會先走。"
+        ],
+        "takeaway": "當好壞分不清，價格只能按平均走，而平均價會親手把最好的那批趕出市場。",
+        "sources": [
+          {
+            "label": "Akerlof (1970), The Market for 'Lemons': Quality Uncertainty and the Market Mechanism, Quarterly Journal of Economics 84(3), 488–500",
+            "url": "https://doi.org/10.2307/1879431"
+          },
+          {
+            "label": "Rothschild & Stiglitz (1976), Equilibrium in Competitive Insurance Markets: An Essay on the Economics of Imperfect Information, Quarterly Journal of Economics 90(4), 629–649",
+            "url": "https://doi.org/10.2307/1885326"
+          }
+        ]
+      },
+      "i18n": {
+        "zh": {
+          "title": "好馬為什麼離開市集",
+          "subtitle": "一百匹馬的賬",
+          "hook": "買家出的價明明是全市集的平均價，為什麼好馬反而一匹接一匹離開？",
+          "story": [
+            "河灣鎮的馬市有條老規矩：所有馬同一個價。不是鎮長定的，是買家自己算出來的——馬的外表看不出毛病，有些馬腿腳強健，跑一天也不喘；有些馬藏著舊傷，騎上半天才開始跛。賣家心裡清楚自己牽來的是哪一種，買家牽著韁繩繞三圈，也看不出來。",
+            "那年春天，市集裡正好有一百匹馬。五十匹是健馬，對買家值一百枚金幣，主人最低八十枚才肯放手；五十匹是病馬，對買家只值四十枚，主人二十枚就願意賣。老馬販阿衡把賬寫在木板上：「買家分不清，抽到哪匹全靠運氣，平均一匹值（五十乘一百加五十乘四十）除以一百，等於七十枚。誰也不會出超過七十枚。」",
+            "七十枚的牌子一掛，健馬的主人們先牽著馬走了。「我的馬值一百，你出七十，我連八十的底價都拿不到。」他們寧可把馬牽回家耕田。病馬的主人卻笑著留下：四十枚的馬賣七十枚，誰不賣？市集沒有吵架，沒有人撒謊，每個人都做了對自己最划算的決定。",
+            "第二天，買家們發現留在市集裡的馬，騎回去全都跛了。他們重新算賬：「現在這裡只剩病馬，平均就是四十枚。」牌子換成四十枚，病馬照樣成交——主人底價二十枚，四十枚還賺。只是健馬再也沒有回來。明明買家願意為一匹確定的健馬付一百枚，主人八十枚就肯賣，中間二十枚的好處，五十匹馬共一千枚，就這樣憑空消失了。",
+            "鎮長很生氣：「是不是病馬的主人太狡猾？」阿衡搖頭：「他們一句假話也沒說。問題不在誰誠實，而在價格只能有一個，而這個價格是按平均品質定的。平均價對好馬太低、對病馬太高，於是留下的恰好是最不該留下的，離開的恰好是最想買到的。」",
+            "後來鎮上請來一位獸醫，在馬腿上蓋一個驗訖的印，蓋印收五枚金幣。有印的馬賣九十枚——買家知道是健馬，願意付；主人扣掉五枚驗馬費還剩八十五枚，高過八十枚底價，也願意賣。沒印的馬賣四十枚，買家心裡有數。健馬一匹匹回到市集，不是因為馬變好了，而是因為買家終於分得清了。",
+            "阿衡把舊木板掛在獸醫棚門口，上面還是那道算式：七十枚。他在下面加了一行小字：「當買家分不清好壞，價格就會按平均走；而按平均定的價格，會親手把好東西趕出市場。」"
+          ],
+          "guess": {
+            "options": [
+              "道德風險",
+              "訊號傳遞",
+              "逆向選擇"
+            ],
+            "answer": 2
+          },
+          "quiz": {
+            "question": "一個自願參加的健康保險計劃按全體平均風險定保費，結果最健康的人紛紛退出。接下來最可能發生什麼？",
+            "options": [
+              "留下的人平均風險較高，保費被迫再漲，可能再趕走下一批較健康的人",
+              "保費自動下降，因為參加的人變少了",
+              "保險公司從此能準確知道每個人的健康狀況"
+            ],
+            "answer": 0,
+            "explanation": "保費按平均風險定，對低風險者太貴，他們先退出；剩下的平均風險更高，保費再漲，循環下去。"
+          },
+          "reveal": {
+            "concept": "逆向選擇",
+            "field": "經濟學 · 資訊經濟學",
+            "explanation": [
+              "這個現象叫逆向選擇，是資訊不對稱下最經典的市場失靈之一。交易前，一方知道關鍵事實（馬的真實品質、投保人的真實風險），另一方不知道，只能按全體平均來定價。平均價對高品質一方太低、對低品質一方太高，於是高品質者退出、低品質者留下，市場裡剩下的平均品質比定價時假設的還差，價格被迫再降，更多人退出——這個螺旋就是「逆向」二字的由來：市場選出來的，恰好與想要的相反。",
+              "用故事的數字驗算：一百匹馬，五十匹健馬對買家值 100、主人底價 80；五十匹病馬值 40、底價 20。買家分不清時，期望價值是 (50×100＋50×40)/100＝70，最多出價 70。70 低於健馬底價 80，健馬全部退出；剩下全是病馬，價格跌到 40，病馬成交。注意健馬交易本可創造每匹 100－80＝20 的好處，五十匹共 1000，卻一筆也沒發生——不是沒有買家，也不是價格談不攏，而是單一平均價把他們趕走了。",
+              "喬治·阿克洛夫在 1970 年的論文〈「檸檬」市場〉中用二手車正式寫下這個機制：「檸檬」是美國俚語裡的次品車。他指出，當買家分不清好車壞車，壞車會把好車逐出市場，甚至令整個市場萎縮；這篇論文是資訊經濟學的奠基作之一，阿克洛夫後來因此獲得 2001 年諾貝爾經濟學獎。同樣的螺旋出現在健康保險（健康者退出、保費上漲）、信貸（最需要借錢的人往往最還不起）和二手市場。",
+              "對策不是呼籲誠實，而是改變資訊結構：驗證與認證（故事裡的獸醫印章）、保固、品牌與聲譽、讓高品質一方發出低品質者模仿不起的訊號，或用合約條款把不同風險的人分開。只要買家能以夠低的成本分清好壞，平均價就拆成各自的價格，被趕走的好東西便會回來。"
+            ],
+            "mapping": [
+              {
+                "from": "賣家知道馬的好壞，買家繞三圈也看不出來",
+                "to": "交易前資訊不對稱：品質是賣家的私人資訊"
+              },
+              {
+                "from": "買家按平均價值出價七十枚",
+                "to": "不知情一方按全體平均（期望價值）定價"
+              },
+              {
+                "from": "健馬主人因七十低於八十底價而離開，病馬主人留下",
+                "to": "平均價對高品質太低、對低品質太高，市場組成被反向篩選"
+              },
+              {
+                "from": "第二天價格跌到四十枚，只剩病馬成交",
+                "to": "平均品質下降迫使價格再降的螺旋，市場萎縮"
+              },
+              {
+                "from": "獸醫蓋印後健馬以九十枚回到市集",
+                "to": "驗證、保固、訊號等制度降低資訊不對稱，恢復分開定價"
+              }
+            ],
+            "limits": [
+              "故事把品質簡化成「健／病」兩種、買家完全無法分辨、價格只有一個，現實中品質是連續的，買家多少能看出一點，賣家也會用保固和聲譽自證，所以市場通常是部分萎縮而非徹底崩潰，螺旋的強弱取決於品質差距、驗證成本和重複交易的機會。另外要分清兩個近親：逆向選擇發生在交易前（藏著的類型），道德風險發生在交易後（買了保險之後行為變得大意）；故事裡獸醫印章屬於訊號與驗證，是對策而非問題本身。最後，平均定價並非永遠有害——在保險等場合，強制全民參加正是用平均價保護高風險者，問題只在於自願參加時低風險者會先走。"
+            ],
+            "takeaway": "當好壞分不清，價格只能按平均走，而平均價會親手把最好的那批趕出市場。",
+            "sources": [
+              {
+                "label": "Akerlof (1970), The Market for 'Lemons': Quality Uncertainty and the Market Mechanism, Quarterly Journal of Economics 84(3), 488–500",
+                "url": "https://doi.org/10.2307/1879431"
+              },
+              {
+                "label": "Rothschild & Stiglitz (1976), Equilibrium in Competitive Insurance Markets: An Essay on the Economics of Imperfect Information, Quarterly Journal of Economics 90(4), 629–649",
+                "url": "https://doi.org/10.2307/1885326"
+              }
+            ]
+          }
+        },
+        "en": {
+          "title": "Why the Good Horses Left the Market",
+          "subtitle": "The account of a hundred horses",
+          "hook": "The buyers offered exactly the market's average price — so why did the good horses leave, one after another?",
+          "story": [
+            "The horse market in Riverbend had an old rule: every horse fetched the same price. No mayor decreed it; the buyers worked it out themselves. A horse's looks gave nothing away. Some were sound and could run all day without blowing; others carried an old injury and only began to limp after half a day under saddle. Each seller knew exactly which kind he had led in. A buyer could walk around a horse three times and still not tell.",
+            "That spring the market held exactly a hundred horses. Fifty were sound: worth a hundred gold pieces to a buyer, and their owners would not part with them for less than eighty. Fifty were lame: worth only forty to a buyer, and their owners would gladly take twenty. Old Heng the horse dealer chalked the account on a board. \"Buyers can't tell them apart, so it's pure luck which they draw. The average horse is worth (fifty times a hundred plus fifty times forty) divided by a hundred — seventy pieces. Nobody will offer more than seventy.\"",
+            "The moment the seventy-piece sign went up, the owners of the sound horses led them away. \"My horse is worth a hundred and you offer seventy? I can't even get my floor of eighty.\" They would rather take their horses home to plough. The owners of the lame horses stayed, smiling: a forty-piece horse selling for seventy — who wouldn't sell? There was no quarrel and no lying. Everyone simply made the choice that paid best.",
+            "The next day the buyers found that every horse left in the market went lame on the ride home. They redid the sum: \"Now only lame horses remain, so the average is forty.\" The sign changed to forty, and the lame horses still sold — their owners' floor was twenty, so forty was still a gain. But the sound horses never came back. A buyer would happily pay a hundred for a horse known to be sound, and its owner would sell at eighty; the twenty pieces of gain in between, a thousand pieces across fifty horses, simply vanished.",
+            "The mayor was furious. \"Were the lame horses' owners too cunning?\" Heng shook his head. \"They didn't tell a single lie. The problem isn't honesty. It's that there can only be one price, and that price is set by the average quality. The average price is too low for a good horse and too high for a bad one — so the ones who stay are exactly the ones you least want, and the ones who leave are exactly the ones you came to buy.\"",
+            "Later the town hired a veterinarian to stamp each inspected horse on the leg, five pieces a stamp. A stamped horse sold for ninety: buyers knew it was sound and paid gladly, and the owner, after the five-piece fee, kept eighty-five — above his floor of eighty. An unstamped horse sold for forty, and buyers knew what that meant. The sound horses came back one by one, not because the horses had improved, but because buyers could finally tell them apart.",
+            "Heng hung the old board by the veterinarian's shed. The sum was still on it: seventy. Underneath he added a line in small characters: \"When buyers cannot tell good from bad, the price follows the average — and a price set by the average drives the good out of the market with its own hands.\""
+          ],
+          "guess": {
+            "options": [
+              "Moral hazard",
+              "Signaling",
+              "Adverse selection"
+            ],
+            "answer": 2
+          },
+          "quiz": {
+            "question": "A voluntary health-insurance plan sets its premium by the average risk of the whole pool, and the healthiest members start dropping out. What is most likely to happen next?",
+            "options": [
+              "Those who remain are higher-risk on average, so the premium must rise again, possibly driving out the next-healthiest group",
+              "The premium automatically falls, because fewer people are enrolled",
+              "The insurer can now tell exactly how healthy each person is"
+            ],
+            "answer": 0,
+            "explanation": "A premium set by average risk is too dear for low-risk members, who leave first; the remaining pool is riskier, so the premium rises and the cycle repeats."
+          },
+          "reveal": {
+            "concept": "Adverse selection",
+            "field": "Economics · Information economics",
+            "explanation": [
+              "This is adverse selection, one of the classic market failures under asymmetric information. Before the trade, one side knows a key fact — the horse's true quality, the applicant's true risk — and the other does not, so price is set by the average of the whole pool. That average price is too low for the high-quality side and too high for the low-quality side, so the good leave and the bad stay. The average quality left in the market is worse than the price assumed, the price must fall again, and more leave. That spiral is what \"adverse\" means: the market selects exactly the opposite of what anyone wanted.",
+              "Check the story's numbers. Of a hundred horses, fifty sound ones are worth 100 to buyers with owners' floor at 80; fifty lame ones are worth 40 with a floor of 20. Unable to tell them apart, a buyer's expected value is (50×100 + 50×40)/100 = 70, so 70 is the most anyone offers. Seventy is below the sound owners' floor of 80, so every sound horse leaves; only lame horses remain, the price falls to 40, and they trade. Yet each sound-horse trade could have created 100 − 80 = 20 of gain — 1,000 across fifty horses — and not one happened. There was no shortage of buyers and no failure to agree on price; the single average price drove them out.",
+              "George Akerlof formalised the mechanism in his 1970 paper \"The Market for 'Lemons'\", using used cars: a \"lemon\" is American slang for a defective car. When buyers cannot distinguish good cars from bad, the bad drive out the good and the market can shrink or collapse. The paper is a founding work of information economics, and Akerlof later shared the 2001 Nobel Prize in Economic Sciences for it. The same spiral appears in health insurance (the healthy leave, premiums rise), in credit (those most eager to borrow are often least likely to repay), and in second-hand markets of every kind.",
+              "The remedy is not to plead for honesty but to change the information structure: inspection and certification (the veterinarian's stamp), warranties, brands and reputation, signals that the low-quality side cannot afford to imitate, or contract terms that separate different risks. Once buyers can tell good from bad at low enough cost, the single average price splits into separate prices, and what was driven out comes back."
+            ],
+            "mapping": [
+              {
+                "from": "Sellers know each horse; buyers circle three times and still cannot tell",
+                "to": "Pre-trade asymmetric information: quality is the seller's private information"
+              },
+              {
+                "from": "Buyers offer seventy, the average value",
+                "to": "The uninformed side prices by the pool average (expected value)"
+              },
+              {
+                "from": "Sound owners leave because seventy is below their floor of eighty; lame owners stay",
+                "to": "The average price is too low for high quality and too high for low, so the pool is selected in reverse"
+              },
+              {
+                "from": "Next day the price falls to forty and only lame horses trade",
+                "to": "Falling average quality forces the price down again — the spiral that shrinks the market"
+              },
+              {
+                "from": "After the veterinarian's stamp, sound horses return at ninety",
+                "to": "Inspection, warranties and signals reduce the information gap and restore separate prices"
+              }
+            ],
+            "limits": [
+              "The story simplifies quality into two kinds, buyers who can tell nothing at all, and a single price. In reality quality is continuous, buyers can usually tell something, and sellers vouch for themselves with warranties and reputation, so markets usually shrink partly rather than collapse outright; how strong the spiral is depends on the quality gap, the cost of verification, and chances for repeat dealing. Two close relatives are worth separating: adverse selection happens before the trade (a hidden type), while moral hazard happens after it (behaviour grows careless once insured); the veterinarian's stamp is signaling and verification — the cure, not the disease. Finally, average pricing is not always harmful: in insurance, compulsory universal enrolment uses the average price precisely to protect high-risk people. The trouble begins only when joining is voluntary and the low-risk can walk away first."
+            ],
+            "takeaway": "When good and bad cannot be told apart, the price follows the average — and the average price drives the best out of the market.",
+            "sources": [
+              {
+                "label": "Akerlof (1970), The Market for 'Lemons': Quality Uncertainty and the Market Mechanism, Quarterly Journal of Economics 84(3), 488–500",
+                "url": "https://doi.org/10.2307/1879431"
+              },
+              {
+                "label": "Rothschild & Stiglitz (1976), Equilibrium in Competitive Insurance Markets: An Essay on the Economics of Imperfect Information, Quarterly Journal of Economics 90(4), 629–649",
+                "url": "https://doi.org/10.2307/1885326"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "title": "良い馬はなぜ市場を去ったのか",
+          "subtitle": "百頭の馬の勘定",
+          "hook": "買い手が出したのは市場の平均価格そのものだった。なのに、なぜ良い馬ばかりが次々と去っていったのか？",
+          "story": [
+            "川辺の町の馬市には古い決まりがあった。どの馬も同じ値段で取引される。町長が決めたのではない。買い手が自分で計算したのだ。馬の見た目では何も分からない。脚の丈夫な馬は一日走っても息を切らさないが、古傷を抱えた馬は半日乗って初めてびっこを引く。売り手は自分の連れてきた馬がどちらか正確に知っている。買い手が手綱を持って三周回っても見分けはつかない。",
+            "その春、市場にはちょうど百頭の馬がいた。五十頭は丈夫な馬で、買い手にとって百枚の金貨の価値があり、飼い主は八十枚未満では手放さない。五十頭は脚の悪い馬で、買い手にとって四十枚の価値しかなく、飼い主は二十枚で喜んで売る。老馬商人の阿衡は板に勘定を書いた。「買い手には見分けがつかない。どちらを引くかは運次第だ。平均すれば一頭は（五十かける百たす五十かける四十）わる百で七十枚。誰も七十枚より高くは出さない」。",
+            "七十枚の札が掲げられた途端、丈夫な馬の飼い主たちは馬を引いて帰っていった。「私の馬は百枚の価値があるのに七十枚だって？ 下限の八十枚にも届かない」。彼らは馬を家に連れて帰って畑を耕すほうを選んだ。脚の悪い馬の飼い主は笑って残った。四十枚の馬が七十枚で売れるのだ。誰が売らないだろう。喧嘩も嘘もなかった。全員が自分にとって最も得な選択をしただけだ。",
+            "翌日、買い手たちは市場に残った馬が家への道でことごとくびっこを引くことに気づいた。計算し直す。「今ここにいるのは脚の悪い馬だけだ。平均は四十枚だ」。札は四十枚に変わり、脚の悪い馬は相変わらず売れた。飼い主の下限は二十枚だから、四十枚でも得だ。しかし丈夫な馬は二度と戻らなかった。丈夫だと分かっている馬には買い手は喜んで百枚払い、飼い主は八十枚で売る。その間にある二十枚の得、五十頭で千枚が、そっくり消えてしまった。",
+            "町長は怒った。「脚の悪い馬の飼い主がずるかったのか？」阿衡は首を振った。「彼らは一言も嘘をついていない。問題は正直さではない。値段が一つしかありえず、その値段が平均の品質で決まることだ。平均価格は良い馬には安すぎ、悪い馬には高すぎる。だから残るのは最も残ってほしくないもので、去るのは最も買いたかったものだ」。",
+            "後になって町は獣医を雇い、検査した馬の脚に印を押すことにした。印一つ五枚。有印の馬は九十枚で売れた。買い手は丈夫だと分かって喜んで払い、飼い主も五枚の検査料を引いて八十五枚残り、下限の八十枚を上回るので喜んで売る。無印の馬は四十枚で、買い手もその意味を分かっている。丈夫な馬は一頭ずつ市場に戻ってきた。馬が良くなったからではない。買い手がようやく見分けられるようになったからだ。",
+            "阿衡は古い板を獣医小屋の戸口に掛けた。勘定はそのまま残っている。七十枚。その下に小さな字で一行加えた。「買い手が良し悪しを見分けられないとき、値段は平均に従う。そして平均で決まる値段は、良いものを自分の手で市場から追い出す」。"
+          ],
+          "guess": {
+            "options": [
+              "モラルハザード",
+              "シグナリング",
+              "逆選択"
+            ],
+            "answer": 2
+          },
+          "quiz": {
+            "question": "任意加入の健康保険が全体の平均リスクで保険料を決めたところ、最も健康な人々が次々と脱退した。次に最も起こりやすいのはどれか？",
+            "options": [
+              "残った人々の平均リスクが高くなり、保険料は再び上がって、次に健康な層まで追い出すかもしれない",
+              "加入者が減ったので、保険料は自動的に下がる",
+              "保険会社は一人ひとりの健康状態を正確に知るようになる"
+            ],
+            "answer": 0,
+            "explanation": "平均リスクで決まる保険料は低リスクの人には割高で、彼らが先に抜ける。残りの平均リスクは上がり、保険料も上がる循環が続く。"
+          },
+          "reveal": {
+            "concept": "逆選択",
+            "field": "経済学 · 情報の経済学",
+            "explanation": [
+              "この現象は逆選択と呼ばれ、情報の非対称性のもとで起こる代表的な市場の失敗の一つである。取引の前に、一方は決定的な事実（馬の本当の品質、加入者の本当のリスク）を知っているが、もう一方は知らないため、価格は全体の平均で決まる。その平均価格は高品質な側には安すぎ、低品質な側には高すぎるので、良いものが去り、悪いものが残る。市場に残った平均品質は価格が前提としたより悪くなり、価格は再び下がって、さらに多くが去る。この螺旋こそ「逆」の意味である。市場が選び出すのは、誰もが望んだのと正反対のものだ。",
+              "物語の数字で検算しよう。百頭のうち、丈夫な五十頭は買い手にとって100、下限は80。脚の悪い五十頭は40、下限は20。見分けがつかない買い手の期待値は (50×100＋50×40)/100＝70 で、誰も70より高くは出さない。70は丈夫な馬の下限80を下回るため、丈夫な馬はすべて去り、脚の悪い馬だけが残って価格は40に下がり、取引される。ところが丈夫な馬の取引は一頭ごとに 100－80＝20、五十頭で1000の得を生みえたのに、一件も成立しなかった。買い手が足りなかったのでも、価格で折り合えなかったのでもない。一つの平均価格が彼らを追い出したのだ。",
+              "ジョージ・アカロフは1970年の論文「『レモン』の市場」で中古車を用いてこの仕組みを定式化した。「レモン」は欠陥車を指すアメリカの俗語である。買い手が良い車と悪い車を見分けられないとき、悪い車が良い車を市場から追い出し、市場そのものが縮小しかねない。この論文は情報の経済学の基礎の一つであり、アカロフは後にこの業績で2001年のノーベル経済学賞を共同受賞した。同じ螺旋は健康保険（健康な人が抜けて保険料が上がる）、信用市場（最も借りたがる人が最も返せないことが多い）、あらゆる中古市場に現れる。",
+              "対策は正直さを訴えることではなく、情報の構造を変えることである。検査と認証（物語の獣医の印）、保証、ブランドと評判、低品質な側には真似できないシグナル、あるいは異なるリスクを分ける契約条件。買い手が十分に安い費用で良し悪しを見分けられるようになれば、一つの平均価格はそれぞれの価格に分かれ、追い出されていた良いものが戻ってくる。"
+            ],
+            "mapping": [
+              {
+                "from": "売り手は馬を知り尽くし、買い手は三周回っても見分けられない",
+                "to": "取引前の情報の非対称性：品質は売り手の私的情報"
+              },
+              {
+                "from": "買い手は平均価値である七十枚を出す",
+                "to": "知らない側が全体の平均（期待値）で価格を決める"
+              },
+              {
+                "from": "丈夫な馬の飼い主は七十枚が下限の八十枚を下回るため去り、脚の悪い馬の飼い主が残る",
+                "to": "平均価格は高品質には安すぎ低品質には高すぎるため、集団が逆向きに選別される"
+              },
+              {
+                "from": "翌日価格は四十枚に下がり、脚の悪い馬だけが取引される",
+                "to": "平均品質の低下が再び価格を下げる螺旋と市場の縮小"
+              },
+              {
+                "from": "獣医の印の後、丈夫な馬が九十枚で戻ってくる",
+                "to": "検査・保証・シグナルが情報格差を縮め、価格の分離を回復させる"
+              }
+            ],
+            "limits": [
+              "物語は品質を「丈夫／脚が悪い」の二種類に単純化し、買い手はまったく見分けられず、価格は一つだけだとしている。現実には品質は連続的で、買い手にも多少は分かり、売り手も保証や評判で自らを証明するため、市場は完全に崩壊するより部分的に縮小することが多い。螺旋の強さは品質の差、検証の費用、繰り返し取引の機会に左右される。近い親戚二つと区別しておこう。逆選択は取引の前（隠れたタイプ）に起こり、モラルハザードは取引の後（保険に入ってから行動が油断する）に起こる。獣医の印はシグナリングと検証であり、病気ではなく治療のほうだ。最後に、平均価格が常に有害なわけではない。保険では全員加入を義務づけることで、平均価格が高リスクの人を守るために使われる。問題は任意加入で、低リスクの人が先に去れるときに始まる。"
+            ],
+            "takeaway": "良し悪しが見分けられないとき、価格は平均に従い、その平均価格が最も良いものを市場から追い出す。",
+            "sources": [
+              {
+                "label": "Akerlof (1970), The Market for 'Lemons': Quality Uncertainty and the Market Mechanism, Quarterly Journal of Economics 84(3), 488–500",
+                "url": "https://doi.org/10.2307/1879431"
+              },
+              {
+                "label": "Rothschild & Stiglitz (1976), Equilibrium in Competitive Insurance Markets: An Essay on the Economics of Imperfect Information, Quarterly Journal of Economics 90(4), 629–649",
+                "url": "https://doi.org/10.2307/1885326"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
       "issue": 6,
       "date": "2026-12-18",
       "difficulty": "intro",
