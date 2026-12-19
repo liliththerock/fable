@@ -1,6 +1,304 @@
 {
   "stories": [
     {
+      "issue": 8,
+      "date": "2026-12-20",
+      "difficulty": "intro",
+      "title": "全村來幫忙那天",
+      "subtitle": "一百分鐘的賬",
+      "story": [
+        "山腳下有一間小印刷坊，師傅阿棠手藝好，脾氣也倔：每一張新帖子的木版，都要她親手刻。刻版要二十分鐘，刻好之後才能印；印刷和摺疊加起來八十分鐘，誰來做都一樣。那天她接到一張急單，自己一個人從頭做到尾，正好一百分鐘。",
+        "第二天又來了同樣一張急單。阿棠請來三個幫手，連她自己共四個人印刷。她心裡算：四個人，一百分鐘除以四，二十五分鐘就該做完。結果木版刻了二十分鐘，四個人分印八十分鐘的活，每人二十分鐘，總共四十分鐘才交貨。阿棠瞪著幫手：「你們是不是偷懶了？」幫手們攤開手，一分鐘也沒停過。",
+        "第三天，她索性請了八個人印刷。八十分鐘的活分給八個人，每人十分鐘，加上刻版的二十分鐘，總共三十分鐘。阿棠更不滿意了：「人手翻了一倍，怎麼只省了十分鐘？」昨天四個人四十分鐘，今天八個人三十分鐘，快是快了，卻遠遠不是她想像的一半。",
+        "消息傳開，全村都來看熱鬧，順便幫忙。八十個人排成一排印刷摺疊，八十分鐘的活分下去，每人只做一分鐘。可是木版還是阿棠一個人刻，還是二十分鐘。整張訂單二十一分鐘完成。八十個人，只比她一個人快了不到五倍；就算全天下的人都來，印刷那部分縮到幾乎沒有，刻版的二十分鐘還在，最快也只能到二十分鐘，也就是五倍。",
+        "小學徒在牆上畫了一條長線，分成兩段：前面一段塗黑，寫「二十分鐘，誰也幫不了」；後面一段寫「八十分鐘，人越多越短」。他說：「師傅，我們加人手，縮短的只是後面那段。前面那段不動，整條線就短不到哪裡去。人加得越多，後面那段越接近沒有，總時間就越貼近前面那二十分鐘，再也下不去。」",
+        "阿棠盯著那條線看了一會兒，第二天沒有再請人，反而花了一個下午，把常用的花邊和字體預先刻成一套活版。下一張急單，刻版只要十分鐘。四個人印刷，十分鐘加二十分鐘，三十分鐘交貨——和請八個人時一模一樣，卻只用一半人手。她這才明白：想再快，眼睛不該盯著人數，該盯著那段誰也幫不了的時間。",
+        "後來印刷坊牆上一直留著那條線，黑段旁邊寫了一行小字：「加人手，只能縮短能分的那部分；不能分的那部分，決定了你最快能有多快。」"
+      ],
+      "reveal": {
+        "concept": "阿姆達爾定律",
+        "field": "計算機科學 · 並行計算",
+        "explanation": [
+          "這個上限叫阿姆達爾定律，是並行計算最基本的賬。把一項工作分成兩部分：比例為 s 的部分只能依序完成（串行部分），比例為 1－s 的部分可以平均分給 N 個處理器（並行部分）。用 N 個處理器時，總時間變成原來的 s＋(1－s)/N，所以加速比 S＝1／(s＋(1－s)/N)。N 越大，第二項越接近零，加速比越貼近天花板 1/s——串行比例決定了加速的上限，加多少處理器也突破不了。",
+          "用故事的數字驗算：工作共 100 分鐘，刻版 20 分鐘是串行部分，s＝0.2；印刷 80 分鐘可分。4 個人時總時間 20＋80/4＝40 分鐘，加速 100/40＝2.5 倍；8 個人時 20＋80/8＝30 分鐘，加速約 3.33 倍；80 個人時 20＋80/80＝21 分鐘，加速約 4.76 倍。處理器無限多時總時間趨近 20 分鐘，加速上限是 1/0.2＝5 倍。注意人手從 4 翻倍到 8，只省 10 分鐘；再翻十倍到 80，也只再省 9 分鐘——收益遞減正是這條定律的日常面貌。",
+          "這條定律以計算機科學家吉恩·阿姆達爾命名，他在 1967 年的論文中反駁當時「用大量處理器堆出大型計算能力」的樂觀想法，指出只要程式有一小部分必須依序執行，大規模並行的收益就會被那一小部分吃掉。同樣的賬也適用於任何「優化其中一部分」的場合：把佔總時間 20% 的步驟加速到零，整體最多也只快 1/(1－0.2)＝1.25 倍。所以性能優化的第一課，是先量出時間到底花在哪一段，再決定力氣往哪裡使。",
+          "對策不是盲目加處理器，而是縮小串行比例：把只能依序做的部分改造成可並行、減少鎖與同步、或像故事裡預刻活版那樣直接縮短串行部分本身。串行比例從 0.2 降到 0.1，加速上限就從 5 倍翻倍到 10 倍——這往往比把處理器數量翻倍便宜得多。"
+        ],
+        "mapping": [
+          {
+            "from": "刻版二十分鐘只有阿棠能做，刻好才能開印",
+            "to": "串行部分：比例 s 的工作只能依序完成，是加速的下限"
+          },
+          {
+            "from": "印刷八十分鐘誰都能做，人越多每人分得越少",
+            "to": "並行部分：比例 1－s 的工作可平均分給 N 個處理器，時間變成 (1－s)/N"
+          },
+          {
+            "from": "四個人四十分鐘、八個人三十分鐘，人翻倍只省十分鐘",
+            "to": "加速比 S＝1／(s＋(1－s)/N)，處理器增加的收益迅速遞減"
+          },
+          {
+            "from": "八十個人也要二十一分鐘，全天下來幫忙也快不過二十分鐘",
+            "to": "N 趨向無限時加速比趨近上限 1/s，串行比例決定天花板"
+          },
+          {
+            "from": "預刻活版把刻版縮到十分鐘，四個人就追平八個人",
+            "to": "縮小串行比例 s，比增加處理器更能抬高加速上限"
+          }
+        ],
+        "limits": [
+          "故事做了幾個理想化假設：工作總量固定不變、並行部分能完美均分、加人手沒有溝通與協調成本。現實中協調、同步和記憶體頻寬等開銷會隨處理器增加而長大，實際加速通常比公式還差；人多到一定程度甚至可能變慢。另外，定律假設問題規模固定；1988 年古斯塔夫森指出，人們拿到更強的機器時往往不是把同一道題做得更快，而是把題目做得更大——規模放大時串行比例相對縮小，加速可以遠超固定規模下的天花板。最後，串行與並行的切分不是天生的：換個算法或資料結構，串行部分可能大幅縮小，所以 1/s 是當前做法的上限，不是問題本身的宿命。"
+        ],
+        "takeaway": "加處理器只能縮短能分的那部分；不能分的那一小部分，決定了你最快能有多快。",
+        "sources": [
+          {
+            "label": "Amdahl (1967), Validity of the Single Processor Approach to Achieving Large Scale Computing Capabilities, AFIPS Spring Joint Computer Conference, 483–485",
+            "url": "https://doi.org/10.1145/1465482.1465560"
+          },
+          {
+            "label": "Gustafson (1988), Reevaluating Amdahl's Law, Communications of the ACM 31(5), 532–533",
+            "url": "https://doi.org/10.1145/42411.42415"
+          }
+        ]
+      },
+      "i18n": {
+        "zh": {
+          "title": "全村來幫忙那天",
+          "subtitle": "一百分鐘的賬",
+          "hook": "八十個人一起動手，工作為什麼只快了不到五倍？",
+          "story": [
+            "山腳下有一間小印刷坊，師傅阿棠手藝好，脾氣也倔：每一張新帖子的木版，都要她親手刻。刻版要二十分鐘，刻好之後才能印；印刷和摺疊加起來八十分鐘，誰來做都一樣。那天她接到一張急單，自己一個人從頭做到尾，正好一百分鐘。",
+            "第二天又來了同樣一張急單。阿棠請來三個幫手，連她自己共四個人印刷。她心裡算：四個人，一百分鐘除以四，二十五分鐘就該做完。結果木版刻了二十分鐘，四個人分印八十分鐘的活，每人二十分鐘，總共四十分鐘才交貨。阿棠瞪著幫手：「你們是不是偷懶了？」幫手們攤開手，一分鐘也沒停過。",
+            "第三天，她索性請了八個人印刷。八十分鐘的活分給八個人，每人十分鐘，加上刻版的二十分鐘，總共三十分鐘。阿棠更不滿意了：「人手翻了一倍，怎麼只省了十分鐘？」昨天四個人四十分鐘，今天八個人三十分鐘，快是快了，卻遠遠不是她想像的一半。",
+            "消息傳開，全村都來看熱鬧，順便幫忙。八十個人排成一排印刷摺疊，八十分鐘的活分下去，每人只做一分鐘。可是木版還是阿棠一個人刻，還是二十分鐘。整張訂單二十一分鐘完成。八十個人，只比她一個人快了不到五倍；就算全天下的人都來，印刷那部分縮到幾乎沒有，刻版的二十分鐘還在，最快也只能到二十分鐘，也就是五倍。",
+            "小學徒在牆上畫了一條長線，分成兩段：前面一段塗黑，寫「二十分鐘，誰也幫不了」；後面一段寫「八十分鐘，人越多越短」。他說：「師傅，我們加人手，縮短的只是後面那段。前面那段不動，整條線就短不到哪裡去。人加得越多，後面那段越接近沒有，總時間就越貼近前面那二十分鐘，再也下不去。」",
+            "阿棠盯著那條線看了一會兒，第二天沒有再請人，反而花了一個下午，把常用的花邊和字體預先刻成一套活版。下一張急單，刻版只要十分鐘。四個人印刷，十分鐘加二十分鐘，三十分鐘交貨——和請八個人時一模一樣，卻只用一半人手。她這才明白：想再快，眼睛不該盯著人數，該盯著那段誰也幫不了的時間。",
+            "後來印刷坊牆上一直留著那條線，黑段旁邊寫了一行小字：「加人手，只能縮短能分的那部分；不能分的那部分，決定了你最快能有多快。」"
+          ],
+          "guess": {
+            "options": [
+              "古斯塔夫森定律",
+              "阿姆達爾定律",
+              "布魯克斯定律"
+            ],
+            "answer": 1
+          },
+          "quiz": {
+            "question": "一份報告一個人做要十小時，其中兩小時是主管逐頁審批、只能一個人依序完成，其餘八小時可以分給同事。就算找來無數同事幫忙，這份報告最快也要多久？",
+            "options": [
+              "接近零小時，人夠多就什麼都快",
+              "接近兩小時，審批那部分縮不掉",
+              "五小時，人多只能快一倍"
+            ],
+            "answer": 1,
+            "explanation": "能分的那八小時可以被壓到接近零，但只能依序完成的兩小時審批還在，所以總時間的下限是兩小時。"
+          },
+          "reveal": {
+            "concept": "阿姆達爾定律",
+            "field": "計算機科學 · 並行計算",
+            "explanation": [
+              "這個上限叫阿姆達爾定律，是並行計算最基本的賬。把一項工作分成兩部分：比例為 s 的部分只能依序完成（串行部分），比例為 1－s 的部分可以平均分給 N 個處理器（並行部分）。用 N 個處理器時，總時間變成原來的 s＋(1－s)/N，所以加速比 S＝1／(s＋(1－s)/N)。N 越大，第二項越接近零，加速比越貼近天花板 1/s——串行比例決定了加速的上限，加多少處理器也突破不了。",
+              "用故事的數字驗算：工作共 100 分鐘，刻版 20 分鐘是串行部分，s＝0.2；印刷 80 分鐘可分。4 個人時總時間 20＋80/4＝40 分鐘，加速 100/40＝2.5 倍；8 個人時 20＋80/8＝30 分鐘，加速約 3.33 倍；80 個人時 20＋80/80＝21 分鐘，加速約 4.76 倍。處理器無限多時總時間趨近 20 分鐘，加速上限是 1/0.2＝5 倍。注意人手從 4 翻倍到 8，只省 10 分鐘；再翻十倍到 80，也只再省 9 分鐘——收益遞減正是這條定律的日常面貌。",
+              "這條定律以計算機科學家吉恩·阿姆達爾命名，他在 1967 年的論文中反駁當時「用大量處理器堆出大型計算能力」的樂觀想法，指出只要程式有一小部分必須依序執行，大規模並行的收益就會被那一小部分吃掉。同樣的賬也適用於任何「優化其中一部分」的場合：把佔總時間 20% 的步驟加速到零，整體最多也只快 1/(1－0.2)＝1.25 倍。所以性能優化的第一課，是先量出時間到底花在哪一段，再決定力氣往哪裡使。",
+              "對策不是盲目加處理器，而是縮小串行比例：把只能依序做的部分改造成可並行、減少鎖與同步、或像故事裡預刻活版那樣直接縮短串行部分本身。串行比例從 0.2 降到 0.1，加速上限就從 5 倍翻倍到 10 倍——這往往比把處理器數量翻倍便宜得多。"
+            ],
+            "mapping": [
+              {
+                "from": "刻版二十分鐘只有阿棠能做，刻好才能開印",
+                "to": "串行部分：比例 s 的工作只能依序完成，是加速的下限"
+              },
+              {
+                "from": "印刷八十分鐘誰都能做，人越多每人分得越少",
+                "to": "並行部分：比例 1－s 的工作可平均分給 N 個處理器，時間變成 (1－s)/N"
+              },
+              {
+                "from": "四個人四十分鐘、八個人三十分鐘，人翻倍只省十分鐘",
+                "to": "加速比 S＝1／(s＋(1－s)/N)，處理器增加的收益迅速遞減"
+              },
+              {
+                "from": "八十個人也要二十一分鐘，全天下來幫忙也快不過二十分鐘",
+                "to": "N 趨向無限時加速比趨近上限 1/s，串行比例決定天花板"
+              },
+              {
+                "from": "預刻活版把刻版縮到十分鐘，四個人就追平八個人",
+                "to": "縮小串行比例 s，比增加處理器更能抬高加速上限"
+              }
+            ],
+            "limits": [
+              "故事做了幾個理想化假設：工作總量固定不變、並行部分能完美均分、加人手沒有溝通與協調成本。現實中協調、同步和記憶體頻寬等開銷會隨處理器增加而長大，實際加速通常比公式還差；人多到一定程度甚至可能變慢。另外，定律假設問題規模固定；1988 年古斯塔夫森指出，人們拿到更強的機器時往往不是把同一道題做得更快，而是把題目做得更大——規模放大時串行比例相對縮小，加速可以遠超固定規模下的天花板。最後，串行與並行的切分不是天生的：換個算法或資料結構，串行部分可能大幅縮小，所以 1/s 是當前做法的上限，不是問題本身的宿命。"
+            ],
+            "takeaway": "加處理器只能縮短能分的那部分；不能分的那一小部分，決定了你最快能有多快。",
+            "sources": [
+              {
+                "label": "Amdahl (1967), Validity of the Single Processor Approach to Achieving Large Scale Computing Capabilities, AFIPS Spring Joint Computer Conference, 483–485",
+                "url": "https://doi.org/10.1145/1465482.1465560"
+              },
+              {
+                "label": "Gustafson (1988), Reevaluating Amdahl's Law, Communications of the ACM 31(5), 532–533",
+                "url": "https://doi.org/10.1145/42411.42415"
+              }
+            ]
+          }
+        },
+        "en": {
+          "title": "The Day the Whole Village Came to Help",
+          "subtitle": "The account of a hundred minutes",
+          "hook": "Eighty people set to work at once — why did the job finish less than five times faster?",
+          "story": [
+            "At the foot of the hill stood a small print shop. Its master, Atang, was skilled and stubborn: the wooden block for every new card had to be carved by her own hand. Carving took twenty minutes, and only then could printing begin; printing and folding together took eighty minutes, and anyone could do them. One day an urgent order came in, and working alone from start to finish she took exactly a hundred minutes.",
+            "The next day the same urgent order arrived again. Atang hired three helpers, making four people at the printing. She did the sums in her head: four people, a hundred minutes divided by four — twenty-five minutes should do it. But the block still took twenty minutes to carve, and the eighty minutes of printing split four ways was twenty minutes each: forty minutes in all. Atang glared at her helpers. \"Have you been slacking?\" They held up their hands. Not one of them had stopped for a minute.",
+            "On the third day she hired eight people to print. Eighty minutes of work shared among eight was ten minutes each, plus the twenty minutes of carving: thirty minutes in total. Atang was even less pleased. \"Twice the hands — why did we only save ten minutes?\" Four people had taken forty minutes; eight people took thirty. Faster, yes, but nowhere near half the time.",
+            "Word spread, and the whole village turned up to watch — and to help. Eighty people stood in a row printing and folding, and the eighty minutes of work divided among them came to one minute each. But the block was still carved by Atang alone, and it still took twenty minutes. The order was done in twenty-one minutes. Eighty people had beaten her solo time by less than five times; and even if the whole world came to help, the printing would shrink to almost nothing while the twenty minutes of carving remained — twenty minutes, five times faster, was the absolute limit.",
+            "Her young apprentice drew a long line on the wall in two segments. The first he coloured black and labelled \"twenty minutes — nobody can help with this\"; the second he labelled \"eighty minutes — shorter the more hands we have\". \"Master,\" he said, \"when we add people, only the second segment shrinks. The first never moves, so the whole line can only get so short. The more people we add, the closer the second segment gets to nothing, and the closer the total gets to those twenty minutes — and it can go no lower.\"",
+            "Atang stared at the line for a while. The next day she hired nobody. Instead she spent an afternoon pre-carving the common borders and typefaces into a set of reusable blocks. On the next urgent order, carving took only ten minutes. Four people printed: ten plus twenty, thirty minutes — exactly what eight people had achieved, with half the hands. She understood at last: to go faster, she should not stare at the headcount, but at the stretch of time nobody could help with.",
+            "The line stayed on the print-shop wall ever after, and beside the black segment someone wrote in small characters: \"Adding hands only shortens the part that can be shared. The part that cannot be shared decides how fast you can ever go.\""
+          ],
+          "guess": {
+            "options": [
+              "Gustafson's law",
+              "Amdahl's law",
+              "Brooks's law"
+            ],
+            "answer": 1
+          },
+          "quiz": {
+            "question": "A report takes one person ten hours. Two of those hours are a manager's page-by-page approval, which only one person can do in sequence; the other eight hours can be shared among colleagues. With unlimited colleagues helping, how fast can the report possibly be finished?",
+            "options": [
+              "Close to zero hours — enough people make anything fast",
+              "Close to two hours — the approval part cannot shrink",
+              "Five hours — more people can only ever double the speed"
+            ],
+            "answer": 1,
+            "explanation": "The shareable eight hours can be squeezed toward zero, but the two hours of sequential approval remain, so two hours is the floor for the total."
+          },
+          "reveal": {
+            "concept": "Amdahl's law",
+            "field": "Computer Science · Parallel Computing",
+            "explanation": [
+              "This ceiling is Amdahl's law, the basic arithmetic of parallel computing. Split a task into two parts: a fraction s that must run in sequence (the serial part), and a fraction 1－s that can be divided evenly among N processors (the parallel part). With N processors the total time becomes s＋(1－s)/N of the original, so the speedup is S＝1／(s＋(1－s)/N). As N grows, the second term shrinks toward zero and the speedup approaches the ceiling 1/s — the serial fraction sets the maximum speedup, and no number of processors can break through it.",
+              "Check it with the story's numbers: the job takes 100 minutes, carving is the 20-minute serial part so s＝0.2, and the 80 minutes of printing can be shared. With 4 people the total is 20＋80/4＝40 minutes, a speedup of 100/40＝2.5; with 8 people, 20＋80/8＝30 minutes, about 3.33 times faster; with 80 people, 20＋80/80＝21 minutes, about 4.76 times faster. With infinitely many processors the total approaches 20 minutes and the speedup approaches its ceiling of 1/0.2＝5. Note that doubling the hands from 4 to 8 saves only 10 minutes, and multiplying them tenfold again to 80 saves only 9 more — diminishing returns are the everyday face of this law.",
+              "The law is named after computer scientist Gene Amdahl, who in a 1967 paper pushed back against the era's optimism about achieving large-scale computing by piling up processors: if even a small part of a program must run sequentially, that small part devours the gains of massive parallelism. The same arithmetic governs any attempt to speed up one part of a system: making a step that takes 20% of the total time infinitely fast improves the whole by at most 1/(1－0.2)＝1.25 times. The first lesson of performance work is therefore to measure where the time actually goes before deciding where to push.",
+              "The remedy is not blindly adding processors but shrinking the serial fraction: restructuring sequential work so it can run in parallel, reducing locks and synchronisation, or — like pre-carving the blocks in the story — shortening the serial part itself. Cutting the serial fraction from 0.2 to 0.1 doubles the speedup ceiling from 5 to 10, which is usually far cheaper than doubling the processor count."
+            ],
+            "mapping": [
+              {
+                "from": "Carving takes twenty minutes, only Atang can do it, and printing cannot start until it is done",
+                "to": "The serial part: a fraction s of the work must run in sequence and sets the floor on total time"
+              },
+              {
+                "from": "The eighty minutes of printing can be done by anyone, and each person's share shrinks as hands are added",
+                "to": "The parallel part: a fraction 1－s divided among N processors takes (1－s)/N of the time"
+              },
+              {
+                "from": "Four people take forty minutes, eight take thirty — doubling the hands saves only ten minutes",
+                "to": "Speedup S＝1／(s＋(1－s)/N): the returns on adding processors diminish rapidly"
+              },
+              {
+                "from": "Eighty people still need twenty-one minutes, and the whole world could not beat twenty",
+                "to": "As N approaches infinity the speedup approaches the ceiling 1/s set by the serial fraction"
+              },
+              {
+                "from": "Pre-carved blocks halve the carving to ten minutes, and four people match what eight achieved",
+                "to": "Shrinking the serial fraction s raises the speedup ceiling more than adding processors"
+              }
+            ],
+            "limits": [
+              "The story idealises in a few ways: the total amount of work is fixed, the parallel part divides perfectly, and adding people costs nothing in communication or coordination. In reality, coordination, synchronisation and memory bandwidth overheads grow with the processor count, so actual speedups usually fall short of the formula — and past a point, more processors can even slow things down. The law also assumes a fixed problem size; in 1988 Gustafson pointed out that people given a more powerful machine usually do not solve the same problem faster but solve a bigger problem — as the problem grows, the serial fraction shrinks in relative terms and speedups can far exceed the fixed-size ceiling. Finally, the split between serial and parallel is not God-given: a different algorithm or data structure can shrink the serial part dramatically, so 1/s is the ceiling of the current approach, not the destiny of the problem itself."
+            ],
+            "takeaway": "Adding processors only shortens the part that can be shared; the small part that cannot decides how fast you can ever go.",
+            "sources": [
+              {
+                "label": "Amdahl (1967), Validity of the Single Processor Approach to Achieving Large Scale Computing Capabilities, AFIPS Spring Joint Computer Conference, 483–485",
+                "url": "https://doi.org/10.1145/1465482.1465560"
+              },
+              {
+                "label": "Gustafson (1988), Reevaluating Amdahl's Law, Communications of the ACM 31(5), 532–533",
+                "url": "https://doi.org/10.1145/42411.42415"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "title": "村中が手伝いに来た日",
+          "subtitle": "百分の勘定",
+          "hook": "八十人が一斉に働いても、仕事はなぜ五倍も速くならなかったのか？",
+          "story": [
+            "山のふもとに小さな印刷屋があった。職人の阿棠は腕がよく、頑固でもあった。新しい札の木版は、必ず自分の手で彫らなければ気が済まない。彫るのに二十分かかり、それが終わって初めて印刷できる。印刷と折る作業は合わせて八十分、誰がやっても同じだった。ある日、急ぎの注文が入り、一人で最初から最後までやると、ちょうど百分かかった。",
+            "翌日、同じ急ぎの注文がまた来た。阿棠は三人の手伝いを雇い、自分を含めて四人で印刷した。頭の中で計算する。四人なら、百分を四で割って二十五分で終わるはずだ。ところが木版を彫るのに二十分、四人で分けた八十分の印刷は一人二十分、合計四十分かかった。阿棠は手伝いたちをにらんだ。「さぼっていたんじゃないか？」三人は両手を広げた。一分たりとも止まっていなかったのだ。",
+            "三日目、彼女は思い切って八人を雇って印刷させた。八十分の仕事を八人で分ければ一人十分、彫る二十分を足して合計三十分。阿棠はますます不満だった。「人数が倍になったのに、なぜ十分しか縮まらないの？」四人で四十分、八人で三十分。速くはなったが、半分の時間にはほど遠かった。",
+            "噂が広がり、村中が見物がてら手伝いに来た。八十人が一列に並んで印刷し、折り、八十分の仕事を分け合うと一人一分になった。けれども木版は相変わらず阿棠一人で彫り、相変わらず二十分かかった。注文は二十一分で終わった。八十人いても、一人でやるより五倍も速くならなかった。世界中の人が来ても、印刷の部分はほぼ無くなっても彫る二十分は残る。最速でも二十分、つまり五倍が限界だった。",
+            "若い弟子が壁に長い線を引き、二つに分けた。前の部分を黒く塗り、「二十分、誰も手伝えない」と書き、後ろに「八十分、人が多いほど短い」と書いた。「師匠、人を増やして縮むのは後ろの部分だけです。前が動かない以上、線全体はそこまでしか短くなりません。人が増えるほど後ろは無に近づき、合計はあの二十分に貼りついて、それ以下には下がらないのです。」",
+            "阿棠はしばらくその線を見つめていた。翌日、彼女は誰も雇わなかった。代わりに午後いっぱいかけて、よく使う縁飾りや書体をあらかじめ彫り、組み合わせて使える版の組を作った。次の急ぎの注文では、彫る時間は十分で済んだ。四人で印刷して、十分足す二十分で三十分——八人を雇ったときとまったく同じで、人数は半分だった。もっと速くしたければ、人数ではなく、誰も手伝えないあの時間をにらむべきだと、彼女はようやく理解した。",
+            "その線はその後もずっと印刷屋の壁に残り、黒い部分のそばに小さな字でこう書かれた。「人を増やしても縮むのは分け合える部分だけ。分け合えない部分が、どれだけ速くなれるかを決める。」"
+          ],
+          "guess": {
+            "options": [
+              "グスタフソンの法則",
+              "アムダールの法則",
+              "ブルックスの法則"
+            ],
+            "answer": 1
+          },
+          "quiz": {
+            "question": "一つの報告書を一人で作ると十時間かかる。そのうち二時間は上司が一ページずつ順に承認する時間で、一人でしか進められない。残りの八時間は同僚と分け合える。無限の同僚が手伝ったら、この報告書は最速でどれくらいで終わるか？",
+            "options": [
+              "ほぼ零時間。人数が多ければ何でも速くなる",
+              "ほぼ二時間。承認の部分は縮まらない",
+              "五時間。人数を増やしても二倍までしか速くならない"
+            ],
+            "answer": 1,
+            "explanation": "分け合える八時間はほぼ零まで圧縮できるが、順に進めるしかない二時間の承認が残るため、合計の下限は二時間になる。"
+          },
+          "reveal": {
+            "concept": "アムダールの法則",
+            "field": "計算機科学 · 並列処理",
+            "explanation": [
+              "この上限はアムダールの法則と呼ばれ、並列計算の基本の勘定である。仕事を二つに分ける。割合 s の部分は順に実行するしかなく（逐次部分）、割合 1－s の部分は N 個のプロセッサに均等に分けられる（並列部分）。N 個のプロセッサを使うと総時間は元の s＋(1－s)/N になり、高速化率は S＝1／(s＋(1－s)/N) になる。N が大きくなるほど第二項は零に近づき、高速化率は天井 1/s に貼りつく——逐次部分の割合が高速化の上限を決め、プロセッサをいくら増やしても突破できない。",
+              "物語の数字で検算する。仕事は合計 100 分、彫る 20 分が逐次部分で s＝0.2、印刷の 80 分は分け合える。4 人なら総時間は 20＋80/4＝40 分で高速化率は 100/40＝2.5 倍、8 人なら 20＋80/8＝30 分で約 3.33 倍、80 人なら 20＋80/80＝21 分で約 4.76 倍である。プロセッサが無限にあれば総時間は 20 分に近づき、高速化率の上限は 1/0.2＝5 倍になる。人数を 4 人から 8 人へ倍にしても 10 分しか縮まず、さらに十倍の 80 人にしてもあと 9 分しか縮まない——収穫逓減こそこの法則の日常の顔である。",
+              "この法則は計算機科学者ジーン・アムダールの名にちなむ。彼は 1967 年の論文で、プロセッサを大量に積み上げて大規模計算を実現しようという当時の楽観論に反論し、プログラムのほんの一部でも逐次実行が必要なら、大規模な並列化の利益はその小さな部分に食われてしまうと指摘した。同じ勘定は、システムの一部だけを速くするあらゆる試みに当てはまる。総時間の 20% を占める手順を無限に速くしても、全体は最大で 1/(1－0.2)＝1.25 倍しか速くならない。性能改善の第一の教訓は、力を入れる前に、時間が実際にどこへ消えているかを測ることである。",
+              "対策は闇雲にプロセッサを増やすことではなく、逐次部分の割合を縮めることだ。順にやるしかなかった作業を並列化できる形に組み替え、ロックや同期を減らし、あるいは物語の版の組のように逐次部分そのものを短くする。逐次割合を 0.2 から 0.1 に下げれば高速化の上限は 5 倍から 10 倍へ倍になる——これはたいてい、プロセッサ数を倍にするよりずっと安い。"
+            ],
+            "mapping": [
+              {
+                "from": "木版を彫る二十分は阿棠にしかできず、終わるまで印刷を始められない",
+                "to": "逐次部分：割合 s の仕事は順に実行するしかなく、総時間の下限を決める"
+              },
+              {
+                "from": "印刷の八十分は誰でもでき、人数が増えるほど一人の分は減る",
+                "to": "並列部分：割合 1－s を N 個のプロセッサで分けると時間は (1－s)/N になる"
+              },
+              {
+                "from": "四人で四十分、八人で三十分。人数が倍でも十分しか縮まらない",
+                "to": "高速化率 S＝1／(s＋(1－s)/N)。プロセッサ追加の利益は急速に逓減する"
+              },
+              {
+                "from": "八十人でも二十一分かかり、世界中が来ても二十分は切れない",
+                "to": "N が無限に近づくと高速化率は逐次割合が決める上限 1/s に近づく"
+              },
+              {
+                "from": "あらかじめ彫った版で彫る時間が十分になり、四人で八人の成果に追いつく",
+                "to": "逐次割合 s を縮める方が、プロセッサ追加より高速化の上限を引き上げる"
+              }
+            ],
+            "limits": [
+              "物語はいくつかの理想化をしている。仕事の総量は固定で、並列部分は完璧に均分でき、人を増やしても連絡や調整のコストはかからない。現実には調整・同期・メモリ帯域といった負担がプロセッサ数とともに増えるため、実際の高速化はたいてい公式を下回り、ある点を超えるとプロセッサを増やすほど遅くなることすらある。またこの法則は問題の規模が固定であることを前提とする。1988 年にグスタフソンは、より強力な機械を手にした人は同じ問題を速く解くのではなく、より大きな問題を解くのだと指摘した——規模が大きくなれば逐次部分の相対的な割合は縮み、固定規模での天井をはるかに超える高速化が可能になる。最後に、逐次と並列の切り分けは天から与えられたものではない。アルゴリズムやデータ構造を変えれば逐次部分は大幅に縮みうる。つまり 1/s は現在のやり方の上限であって、問題そのものの宿命ではない。"
+            ],
+            "takeaway": "プロセッサを増やしても縮むのは分け合える部分だけ。分け合えない小さな部分が、どれだけ速くなれるかを決める。",
+            "sources": [
+              {
+                "label": "Amdahl (1967), Validity of the Single Processor Approach to Achieving Large Scale Computing Capabilities, AFIPS Spring Joint Computer Conference, 483–485",
+                "url": "https://doi.org/10.1145/1465482.1465560"
+              },
+              {
+                "label": "Gustafson (1988), Reevaluating Amdahl's Law, Communications of the ACM 31(5), 532–533",
+                "url": "https://doi.org/10.1145/42411.42415"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
       "issue": 7,
       "date": "2026-12-19",
       "difficulty": "intro",
