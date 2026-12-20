@@ -1,6 +1,304 @@
 {
   "stories": [
     {
+      "issue": 9,
+      "date": "2026-12-21",
+      "difficulty": "intro",
+      "title": "村長的第三次投票",
+      "subtitle": "九十戶人家的賬",
+      "story": [
+        "河灣村要建一座新糧倉，選址剩下三處：河邊空地、山腰台地和集市後院。村長阿衡不想讓嗓門大的人說了算，便請全村九十戶人家，把三處地點由最喜歡到最不喜歡排好，再把地點兩兩拿來比較，哪一處得到多數人支持，哪一處就勝出。他想，這樣總該公平又清楚。",
+        "收上來的排序恰好分成三派，每派三十戶。漁戶把河邊排第一、山腰第二、集市第三：近碼頭最好，山腰乾爽次之，集市太吵。農戶排的是山腰、集市、河邊：山腰防潮，集市近路，河邊怕淹。商戶排的是集市、河邊、山腰：集市有客人，河邊能行船，山路最陡。每戶的排序都前後一致，沒有誰自相矛盾。",
+        "阿衡先比較河邊和山腰。漁戶和商戶都把河邊排在山腰前面，共六十戶；只有三十戶農戶選山腰，河邊以六十比三十勝出。接著比較山腰和集市：漁戶和農戶都把山腰排在集市前面，也是六十比三十，山腰勝出。村民紛紛點頭：河邊贏山腰，山腰贏集市，那河邊當然也贏集市。",
+        "最後比較集市和河邊，廣場卻安靜下來。農戶和商戶都把集市排在河邊前面，共六十戶；只有三十戶漁戶選河邊。集市同樣以六十比三十勝出。阿衡在木板上寫下三行：河邊贏山腰，山腰贏集市，集市贏河邊，像三隻小狗互相追著尾巴。大家重數了三次，沒有人改票，數字也沒有算錯。",
+        "漁戶說：「河邊贏了山腰，應該建在河邊。」農戶說：「山腰贏了集市，應該建在山腰。」商戶說：「集市贏了河邊，應該建在集市。」每一句話都是真的，合起來卻選不出第一名：每個地點都贏一場、輸一場，沒有哪一處能贏過另外兩處。阿衡這才發現，問題不在算錯，而在「全村最喜歡的順序」可能根本不存在。",
+        "更麻煩的是淘汰的先後。若先比河邊和山腰，河邊勝出，再輸給集市，最後贏的是集市；若先比山腰和集市，山腰勝出，再輸給河邊，最後贏的是河邊；若先比集市和河邊，集市勝出，再輸給山腰，最後贏的是山腰。票一張沒變，誰決定先比哪兩個，誰就可能決定最後的贏家。阿衡不敢偷偷排順序，他把三派的排序公開，讓大家商量防洪、修路和補償，先改變方案本身，而不是假裝票數已經給出唯一答案。",
+        "後來那塊木板一直留在祠堂裡，底下添了一行小字：「每個人排得清清楚楚，不保證一群人合起來也排得清清楚楚。」"
+      ],
+      "reveal": {
+        "concept": "孔多塞悖論",
+        "field": "數學 · 社會選擇理論",
+        "explanation": [
+          "這個循環叫孔多塞悖論。法國數學家孔多塞在 1785 年的《論多數決策的概率分析》一書中討論兩兩多數決時指出：即使每個人的偏好都前後一致——喜歡甲多於乙、乙多於丙，就也喜歡甲多於丙，這種性質叫傳遞性——把所有人用多數決合起來，集體偏好仍可能失去傳遞性，繞成一個圈。",
+          "用故事的數字驗算：九十戶分成三派，每派三十戶，排序分別是河邊＞山腰＞集市、山腰＞集市＞河邊、集市＞河邊＞山腰。河邊對山腰時，漁戶和商戶共六十戶選河邊，河邊以 60 比 30 勝；山腰對集市時，漁戶和農戶共六十戶選山腰，山腰以 60 比 30 勝；集市對河邊時，農戶和商戶共六十戶選集市，集市也以 60 比 30 勝。於是集體偏好是河邊＞山腰＞集市＞河邊，沒有起點，也沒有終點。",
+          "在兩兩比較中贏過所有其他選項的選項，叫孔多塞贏家；這個例子裡每個地點都輸給另一個地點，所以孔多塞贏家不存在。這不只是哲學遊戲：若用逐輪淘汰的方式決策，比較的先後次序就能決定結果，在這個對稱的例子裡最後登場的地點總是贏家。換句話說，掌握議程的人可能比投票的人更有權力。這與後來的阿羅不可能定理有關但不同：阿羅問的是，有沒有任何彙總規則能同時滿足一組看似合理的條件；孔多塞悖論則具體顯示，最自然的兩兩多數決本身就可能給不出一致的集體排序。",
+          "現實中的委員會、議會和選舉都可能遇到類似結構，所以制度設計要事先說清：用什麼規則彙總偏好、循環出現時如何打破、議程由誰排、是否公開。有些投票方法保證只要孔多塞贏家存在就選它，但循環時仍需要額外的打破規則；其他方法如計分制能給出排序，卻要付出別的代價。先承認「多數」不一定自動拼成一個一致的意志，才不會把議程安排誤當成民意本身。"
+        ],
+        "mapping": [
+          {
+            "from": "九十戶分成三派，每派三十戶，排序各不相同",
+            "to": "選民的偏好分布：三組人對三個選項有不同的完整排序"
+          },
+          {
+            "from": "每戶的排序都前後一致，沒有自相矛盾",
+            "to": "個人偏好具傳遞性：甲＞乙、乙＞丙，則甲＞丙"
+          },
+          {
+            "from": "河邊贏山腰、山腰贏集市、集市贏河邊，都是六十比三十",
+            "to": "兩兩多數決形成循環，集體偏好失去傳遞性"
+          },
+          {
+            "from": "每個地點都贏一場、輸一場，沒有哪一處贏過另外兩處",
+            "to": "不存在孔多塞贏家：沒有選項能在兩兩比較中擊敗所有對手"
+          },
+          {
+            "from": "先比哪兩個地點，最後就換一個贏家",
+            "to": "議程操縱：逐輪淘汰時，比較次序可以決定結果"
+          }
+        ],
+        "limits": [
+          "故事做了幾個理想化假設：三派人數恰好相等、每個人都真誠投票、偏好在討論中不變、選項固定只有三個，而且只看排序不看喜歡的強弱。現實中人數通常不等，偏好也可能沿著單一議題整齊排列——例如只爭論預算高低——這時循環較難出現；討論、妥協和新方案也可能改變排序。孔多塞悖論證明的是循環可能發生，不是說每次多數決都會循環，更不是說多數決毫無價值。另外，兩兩多數只是判斷集體選擇的一種標準，權利保障、強度與後果同樣重要。最後，策略性投票是另一個問題：故事裡沒有人說謊，循環照樣出現。"
+        ],
+        "takeaway": "每個人都有清楚的排名，不保證多數合起來也有清楚的排名。",
+        "sources": [
+          {
+            "label": "Christian List, “Social Choice Theory”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/Entries/social-choice/index.html"
+          },
+          {
+            "label": "Eric Pacuit, “Voting Methods”, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/entries/voting-methods/"
+          }
+        ]
+      },
+      "i18n": {
+        "zh": {
+          "title": "村長的第三次投票",
+          "subtitle": "九十戶人家的賬",
+          "hook": "每個地點都以六十票對三十票贏過另一個地點，為什麼全村還是選不出第一名？",
+          "story": [
+            "河灣村要建一座新糧倉，選址剩下三處：河邊空地、山腰台地和集市後院。村長阿衡不想讓嗓門大的人說了算，便請全村九十戶人家，把三處地點由最喜歡到最不喜歡排好，再把地點兩兩拿來比較，哪一處得到多數人支持，哪一處就勝出。他想，這樣總該公平又清楚。",
+            "收上來的排序恰好分成三派，每派三十戶。漁戶把河邊排第一、山腰第二、集市第三：近碼頭最好，山腰乾爽次之，集市太吵。農戶排的是山腰、集市、河邊：山腰防潮，集市近路，河邊怕淹。商戶排的是集市、河邊、山腰：集市有客人，河邊能行船，山路最陡。每戶的排序都前後一致，沒有誰自相矛盾。",
+            "阿衡先比較河邊和山腰。漁戶和商戶都把河邊排在山腰前面，共六十戶；只有三十戶農戶選山腰，河邊以六十比三十勝出。接著比較山腰和集市：漁戶和農戶都把山腰排在集市前面，也是六十比三十，山腰勝出。村民紛紛點頭：河邊贏山腰，山腰贏集市，那河邊當然也贏集市。",
+            "最後比較集市和河邊，廣場卻安靜下來。農戶和商戶都把集市排在河邊前面，共六十戶；只有三十戶漁戶選河邊。集市同樣以六十比三十勝出。阿衡在木板上寫下三行：河邊贏山腰，山腰贏集市，集市贏河邊，像三隻小狗互相追著尾巴。大家重數了三次，沒有人改票，數字也沒有算錯。",
+            "漁戶說：「河邊贏了山腰，應該建在河邊。」農戶說：「山腰贏了集市，應該建在山腰。」商戶說：「集市贏了河邊，應該建在集市。」每一句話都是真的，合起來卻選不出第一名：每個地點都贏一場、輸一場，沒有哪一處能贏過另外兩處。阿衡這才發現，問題不在算錯，而在「全村最喜歡的順序」可能根本不存在。",
+            "更麻煩的是淘汰的先後。若先比河邊和山腰，河邊勝出，再輸給集市，最後贏的是集市；若先比山腰和集市，山腰勝出，再輸給河邊，最後贏的是河邊；若先比集市和河邊，集市勝出，再輸給山腰，最後贏的是山腰。票一張沒變，誰決定先比哪兩個，誰就可能決定最後的贏家。阿衡不敢偷偷排順序，他把三派的排序公開，讓大家商量防洪、修路和補償，先改變方案本身，而不是假裝票數已經給出唯一答案。",
+            "後來那塊木板一直留在祠堂裡，底下添了一行小字：「每個人排得清清楚楚，不保證一群人合起來也排得清清楚楚。」"
+          ],
+          "guess": {
+            "options": [
+              "阿羅不可能定理",
+              "孔多塞陪審團定理",
+              "孔多塞悖論"
+            ],
+            "answer": 2
+          },
+          "quiz": {
+            "question": "三個部門要選新辦公室的地點，偏好形成同樣的循環。主席提議兩兩淘汰，但先比哪兩個由他決定。最該警惕什麼？",
+            "options": [
+              "只要每個人排序一致，集體結果就必然一致",
+              "三個地點得票相同，所以最後一定平手",
+              "主席安排比較的先後次序，可能決定最後的贏家"
+            ],
+            "answer": 2,
+            "explanation": "偏好循環時，逐輪淘汰的結果會隨議程次序改變；同樣的票，換一個先後次序就可能換一個贏家。"
+          },
+          "reveal": {
+            "concept": "孔多塞悖論",
+            "field": "數學 · 社會選擇理論",
+            "explanation": [
+              "這個循環叫孔多塞悖論。法國數學家孔多塞在 1785 年的《論多數決策的概率分析》一書中討論兩兩多數決時指出：即使每個人的偏好都前後一致——喜歡甲多於乙、乙多於丙，就也喜歡甲多於丙，這種性質叫傳遞性——把所有人用多數決合起來，集體偏好仍可能失去傳遞性，繞成一個圈。",
+              "用故事的數字驗算：九十戶分成三派，每派三十戶，排序分別是河邊＞山腰＞集市、山腰＞集市＞河邊、集市＞河邊＞山腰。河邊對山腰時，漁戶和商戶共六十戶選河邊，河邊以 60 比 30 勝；山腰對集市時，漁戶和農戶共六十戶選山腰，山腰以 60 比 30 勝；集市對河邊時，農戶和商戶共六十戶選集市，集市也以 60 比 30 勝。於是集體偏好是河邊＞山腰＞集市＞河邊，沒有起點，也沒有終點。",
+              "在兩兩比較中贏過所有其他選項的選項，叫孔多塞贏家；這個例子裡每個地點都輸給另一個地點，所以孔多塞贏家不存在。這不只是哲學遊戲：若用逐輪淘汰的方式決策，比較的先後次序就能決定結果，在這個對稱的例子裡最後登場的地點總是贏家。換句話說，掌握議程的人可能比投票的人更有權力。這與後來的阿羅不可能定理有關但不同：阿羅問的是，有沒有任何彙總規則能同時滿足一組看似合理的條件；孔多塞悖論則具體顯示，最自然的兩兩多數決本身就可能給不出一致的集體排序。",
+              "現實中的委員會、議會和選舉都可能遇到類似結構，所以制度設計要事先說清：用什麼規則彙總偏好、循環出現時如何打破、議程由誰排、是否公開。有些投票方法保證只要孔多塞贏家存在就選它，但循環時仍需要額外的打破規則；其他方法如計分制能給出排序，卻要付出別的代價。先承認「多數」不一定自動拼成一個一致的意志，才不會把議程安排誤當成民意本身。"
+            ],
+            "mapping": [
+              {
+                "from": "九十戶分成三派，每派三十戶，排序各不相同",
+                "to": "選民的偏好分布：三組人對三個選項有不同的完整排序"
+              },
+              {
+                "from": "每戶的排序都前後一致，沒有自相矛盾",
+                "to": "個人偏好具傳遞性：甲＞乙、乙＞丙，則甲＞丙"
+              },
+              {
+                "from": "河邊贏山腰、山腰贏集市、集市贏河邊，都是六十比三十",
+                "to": "兩兩多數決形成循環，集體偏好失去傳遞性"
+              },
+              {
+                "from": "每個地點都贏一場、輸一場，沒有哪一處贏過另外兩處",
+                "to": "不存在孔多塞贏家：沒有選項能在兩兩比較中擊敗所有對手"
+              },
+              {
+                "from": "先比哪兩個地點，最後就換一個贏家",
+                "to": "議程操縱：逐輪淘汰時，比較次序可以決定結果"
+              }
+            ],
+            "limits": [
+              "故事做了幾個理想化假設：三派人數恰好相等、每個人都真誠投票、偏好在討論中不變、選項固定只有三個，而且只看排序不看喜歡的強弱。現實中人數通常不等，偏好也可能沿著單一議題整齊排列——例如只爭論預算高低——這時循環較難出現；討論、妥協和新方案也可能改變排序。孔多塞悖論證明的是循環可能發生，不是說每次多數決都會循環，更不是說多數決毫無價值。另外，兩兩多數只是判斷集體選擇的一種標準，權利保障、強度與後果同樣重要。最後，策略性投票是另一個問題：故事裡沒有人說謊，循環照樣出現。"
+            ],
+            "takeaway": "每個人都有清楚的排名，不保證多數合起來也有清楚的排名。",
+            "sources": [
+              {
+                "label": "Christian List, “Social Choice Theory”, Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/Entries/social-choice/index.html"
+              },
+              {
+                "label": "Eric Pacuit, “Voting Methods”, Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/voting-methods/"
+              }
+            ]
+          }
+        },
+        "en": {
+          "title": "The Village Chief's Third Vote",
+          "subtitle": "The account of ninety households",
+          "hook": "Every site beats another site by sixty votes to thirty — so why can the village still not pick a winner?",
+          "story": [
+            "Riverbend Village was building a new granary, and three sites remained: the open ground by the river, the terrace on the hillside, and the yard behind the market. Chief Aheng did not want the loudest voices to decide, so he asked all ninety households to rank the three sites from most to least preferred. Then the sites would be compared two at a time, and whichever a majority preferred would win. That, he thought, would be fair and clear.",
+            "The rankings came back in three camps of thirty households each. The fishing households ranked river first, hillside second, market third: the river was near the jetty, the hillside was dry, and the market was noisy. The farming households ranked hillside, market, river: the hillside was safe from damp, the market was near the road, and the river might flood. The trading households ranked market, river, hillside: the market had customers, the river had boats, and the hill path was steep. Every household's ranking was consistent; nobody contradicted themselves.",
+            "Aheng first compared the river with the hillside. The fishing and trading households both ranked the river above the hillside — sixty households in all — against thirty farming households for the hillside, so the river won sixty to thirty. Next he compared the hillside with the market: the fishing and farming households both ranked the hillside above the market, again sixty to thirty, so the hillside won. The villagers nodded: the river beats the hillside, and the hillside beats the market, so of course the river must beat the market.",
+            "Then came the final comparison, market against river, and the square fell silent. The farming and trading households both ranked the market above the river — sixty households — against only thirty fishing households for the river. The market, too, won sixty to thirty. On the board Aheng wrote three lines: river beats hillside, hillside beats market, market beats river, like three puppies chasing each other's tails. They counted three times. Nobody had changed a vote, and no number was wrong.",
+            "The fishing households said, “The river beat the hillside, so build by the river.” The farming households said, “The hillside beat the market, so build on the hillside.” The trading households said, “The market beat the river, so build at the market.” Every statement was true, yet together they picked no winner: each site won once and lost once, and none beat both of the others. Aheng saw that the problem was not a miscount. “The village's favourite, in order” might simply not exist.",
+            "Worse still was the order of elimination. Compare river and hillside first and the river wins, then loses to the market, so the market ends up winning. Compare hillside and market first and the hillside wins, then loses to the river, so the river wins. Compare market and river first and the market wins, then loses to the hillside, so the hillside wins. Not one vote had changed, yet whoever chose which pair met first could choose the final winner. Aheng refused to set the order in secret. He posted all three rankings and let everyone discuss flood defences, road repairs, and compensation — changing the options themselves, rather than pretending the votes had already given a single answer.",
+            "The board stayed in the village hall ever after, with a line of small characters added underneath: “That everyone can rank things clearly does not guarantee that a group, added together, can.”"
+          ],
+          "guess": {
+            "options": [
+              "Arrow's impossibility theorem",
+              "Condorcet's jury theorem",
+              "Condorcet's paradox"
+            ],
+            "answer": 2
+          },
+          "quiz": {
+            "question": "Three departments are choosing a site for a new office, and their preferences form the same cycle. The chair proposes pairwise elimination, with the order of comparisons decided by the chair. What should you watch out for most?",
+            "options": [
+              "As long as each person's ranking is consistent, the group result must be consistent too",
+              "The three sites have equal votes, so the result must be a tie",
+              "The chair's ordering of the comparisons may decide the final winner"
+            ],
+            "answer": 2,
+            "explanation": "When preferences cycle, the outcome of sequential elimination depends on the agenda order: the same votes can produce a different winner if the order changes."
+          },
+          "reveal": {
+            "concept": "Condorcet's paradox",
+            "field": "Mathematics · Social Choice Theory",
+            "explanation": [
+              "This cycle is Condorcet's paradox. In his 1785 Essay on the Application of Analysis to the Probability of Majority Decisions, the French mathematician the Marquis de Condorcet pointed out that even when every individual's preferences are consistent — if you prefer A to B and B to C, you also prefer A to C, a property called transitivity — combining everyone by majority rule can still produce a collective preference that loses transitivity and runs in a circle.",
+              "Check the story's numbers: ninety households split into three camps of thirty, ranking river > hillside > market, hillside > market > river, and market > river > hillside. River against hillside: the fishing and trading households, sixty in all, choose the river, so the river wins 60 to 30. Hillside against market: the fishing and farming households, sixty in all, choose the hillside, so the hillside wins 60 to 30. Market against river: the farming and trading households, sixty in all, choose the market, so the market also wins 60 to 30. The collective preference reads river > hillside > market > river, with no beginning and no end.",
+              "An option that beats every other option in pairwise comparisons is called a Condorcet winner; here each site loses to another, so no Condorcet winner exists. This is more than a parlour puzzle: under sequential elimination, the order of comparisons can decide the result — in this symmetric example, whichever site enters last always wins. Whoever controls the agenda may hold more power than the voters. This is related to, but distinct from, Arrow's later impossibility theorem: Arrow asked whether any aggregation rule can satisfy a set of seemingly reasonable conditions at once, whereas Condorcet's paradox shows concretely that the most natural rule, pairwise majority, may itself fail to yield a consistent collective ranking.",
+              "Committees, legislatures, and elections can all meet this structure, so institutions should settle in advance which rule aggregates preferences, how cycles are broken, who sets the agenda, and whether it is public. Some voting methods guarantee that a Condorcet winner, when one exists, is chosen, but still need an extra rule to break cycles; other methods, such as scoring systems, always produce a ranking but pay for it elsewhere. Admitting that “the majority” does not automatically assemble into one consistent will is the first step to not mistaking agenda-setting for the people's voice."
+            ],
+            "mapping": [
+              {
+                "from": "Ninety households in three camps of thirty, each ranking differently",
+                "to": "The preference profile: three groups with different complete rankings of three options"
+              },
+              {
+                "from": "Every household's ranking is consistent, with no contradictions",
+                "to": "Transitive individual preferences: A > B and B > C imply A > C"
+              },
+              {
+                "from": "River beats hillside, hillside beats market, market beats river, each sixty to thirty",
+                "to": "Pairwise majority rule cycles; the collective preference is intransitive"
+              },
+              {
+                "from": "Each site wins once and loses once; none beats both others",
+                "to": "No Condorcet winner exists: no option defeats every rival head-to-head"
+              },
+              {
+                "from": "Whichever pair is compared first, a different site ends up winning",
+                "to": "Agenda manipulation: under sequential elimination, the order of comparisons can decide the outcome"
+              }
+            ],
+            "limits": [
+              "The story makes several idealising assumptions: the three camps are exactly equal, everyone votes sincerely, preferences do not change during discussion, there are exactly three fixed options, and only rankings count, not how strongly people care. In reality camps are rarely equal, and preferences may line up along a single dimension — say, only the size of a budget — which makes cycles harder to produce; discussion, compromise, and new options can also change rankings. Condorcet's paradox shows that cycles are possible, not that every majority decision cycles, and not that majority rule is worthless. Pairwise majority is also only one standard for judging a collective choice; rights, intensity, and consequences matter too. Finally, strategic voting is a separate issue: nobody in the story lied, and the cycle appeared anyway."
+            ],
+            "takeaway": "Everyone can have a clear ranking without the majority, added together, having one.",
+            "sources": [
+              {
+                "label": "Christian List, “Social Choice Theory”, Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/Entries/social-choice/index.html"
+              },
+              {
+                "label": "Eric Pacuit, “Voting Methods”, Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/voting-methods/"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "title": "村長の三度目の投票",
+          "subtitle": "九十世帯の勘定",
+          "hook": "どの場所も六十票対三十票で別の場所に勝っているのに、なぜ村は一位を決められないのだろう？",
+          "story": [
+            "川辺の村に新しい穀物倉庫を建てることになり、候補地は三つ残った。川辺の空き地、山腹の台地、市場の裏庭である。村長のアーヘンは声の大きい者に決めさせたくなかったので、村の九十世帯すべてに、三つの候補地を好きな順に並べてもらった。次に候補地を二つずつ比べ、多数が支持した方を勝ちとする。これなら公平で分かりやすいはずだと考えた。",
+            "集まった順位は、ちょうど三十世帯ずつの三派に分かれた。漁師の世帯は川辺、山腹、市場の順だった。川辺は船着き場に近く、山腹は乾いていて、市場はうるさい。農家の世帯は山腹、市場、川辺の順だった。山腹は湿気を避けられ、市場は道に近く、川辺は洪水が心配だ。商人の世帯は市場、川辺、山腹の順だった。市場には客がいて、川辺では船が使え、山道は急だ。どの世帯の順位も筋が通っていて、矛盾した者はいなかった。",
+            "アーヘンはまず川辺と山腹を比べた。漁師と商人の世帯はどちらも川辺を山腹より上に置いており、合わせて六十世帯。山腹を選んだ農家は三十世帯で、川辺が六十対三十で勝った。次に山腹と市場を比べると、漁師と農家の世帯が山腹を市場より上に置いており、やはり六十対三十で山腹が勝った。村人たちはうなずいた。川辺が山腹に勝ち、山腹が市場に勝つのだから、川辺は当然市場にも勝つはずだ。",
+            "最後に市場と川辺を比べると、広場は静まり返った。農家と商人の世帯はどちらも市場を川辺より上に置いており、合わせて六十世帯。川辺を選んだ漁師は三十世帯だけだった。市場も六十対三十で勝ったのである。アーヘンは板に三行書いた。川辺は山腹に勝ち、山腹は市場に勝ち、市場は川辺に勝つ。三匹の子犬が互いの尻尾を追いかけるようだった。三度数え直しても、票を変えた者はおらず、数字も間違っていなかった。",
+            "漁師たちは言った。「川辺は山腹に勝ったのだから、川辺に建てるべきだ」。農家たちは言った。「山腹は市場に勝ったのだから、山腹に建てるべきだ」。商人たちは言った。「市場は川辺に勝ったのだから、市場に建てるべきだ」。どの主張も正しかったが、合わせても一位は決まらなかった。どの候補地も一勝一敗で、残りの二つ両方に勝つ場所がなかったのだ。問題は数え間違いではない、とアーヘンは気づいた。「村全体が好きな順序」そのものが存在しないのかもしれない。",
+            "さらに厄介なのは、落としていく順序だった。先に川辺と山腹を比べれば川辺が勝ち、次に市場に負けて、最後に勝つのは市場になる。先に山腹と市場を比べれば山腹が勝ち、次に川辺に負けて、川辺が勝つ。先に市場と川辺を比べれば市場が勝ち、次に山腹に負けて、山腹が勝つ。票は一票も変わっていないのに、どの組み合わせを先に比べるかを決める者が、最後の勝者を決められてしまう。アーヘンは順序をこっそり決めることを拒み、三派の順位を公開して、治水や道路の修理、補償について話し合ってもらった。票がすでに唯一の答えを出しているふりをするのではなく、案そのものを変えるためである。",
+            "その板はその後も村の集会所に残り、下に小さな文字が添えられた。「一人ひとりがはっきり順位をつけられても、集団を合わせたときに同じとは限らない」。"
+          ],
+          "guess": {
+            "options": [
+              "アローの不可能性定理",
+              "コンドルセの陪審定理",
+              "コンドルセのパラドックス"
+            ],
+            "answer": 2
+          },
+          "quiz": {
+            "question": "三つの部門が新しいオフィスの場所を選ぼうとしており、好みは同じ循環をなしている。議長は二つずつの勝ち抜き方式を提案し、比べる順序は議長が決めるという。最も警戒すべきなのは何か？",
+            "options": [
+              "一人ひとりの順位が筋通っていれば、集団の結果も必ず筋が通る",
+              "三つの場所の票が同じなので、結果は必ず同点になる",
+              "議長が比べる順序を決めることで、最後の勝者が決まってしまうかもしれない"
+            ],
+            "answer": 2,
+            "explanation": "好みが循環しているとき、勝ち抜き方式の結果は議題の順序に左右される。同じ票でも、順序を変えれば勝者が変わりうる。"
+          },
+          "reveal": {
+            "concept": "コンドルセのパラドックス",
+            "field": "数学 · 社会選択理論",
+            "explanation": [
+              "この循環はコンドルセのパラドックスと呼ばれる。フランスの数学者コンドルセは1785年の『多数決の確率分析への応用に関する試論』で、二つずつの多数決について次のことを指摘した。一人ひとりの好みが筋通っていても——甲を乙より、乙を丙より好むなら甲を丙より好む、という推移性が成り立っていても——全員を多数決で合わせた集団の好みは推移性を失い、円を描くことがある。",
+              "物語の数字で確かめよう。九十世帯は三十世帯ずつの三派に分かれ、順位は川辺＞山腹＞市場、山腹＞市場＞川辺、市場＞川辺＞山腹である。川辺対山腹では、漁師と商人の合わせて六十世帯が川辺を選び、川辺が60対30で勝つ。山腹対市場では、漁師と農家の六十世帯が山腹を選び、山腹が60対30で勝つ。市場対川辺では、農家と商人の六十世帯が市場を選び、市場も60対30で勝つ。集団の好みは川辺＞山腹＞市場＞川辺となり、始まりも終わりもない。",
+              "二つずつの比較で他のすべての選択肢に勝つ選択肢をコンドルセ勝者と呼ぶ。この例ではどの候補地も別の候補地に負けるので、コンドルセ勝者は存在しない。これは単なる言葉遊びではない。勝ち抜き方式で決める場合、比べる順序が結果を決めてしまう。この対称的な例では、最後に登場した候補地が常に勝つ。つまり、議題を握る者が投票者より大きな力を持ちうる。これは後年のアローの不可能性定理と関係はあるが別物である。アローが問うたのは、もっともらしい条件をすべて同時に満たす集計規則が存在するかであり、コンドルセのパラドックスは、最も自然な規則である二つずつの多数決そのものが、筋の通った集団の順位を与えられない場合があることを具体的に示している。",
+              "委員会や議会、選挙でも似た構造は起こりうる。だから制度はあらかじめ決めておくべきだ。どの規則で好みを集計するか、循環が起きたらどう断ち切るか、議題の順序を誰が決め、それを公開するか。コンドルセ勝者が存在すれば必ずそれを選ぶ投票方式もあるが、循環のときには追加の決め方が必要になる。得点方式のように常に順位を出す方法は、別のところで代償を払う。「多数」が自動的に一つの筋の通った意志に組み上がるわけではないと認めることが、議題設定を民意そのものと取り違えない第一歩である。"
+            ],
+            "mapping": [
+              {
+                "from": "九十世帯が三十世帯ずつの三派に分かれ、順位がそれぞれ違う",
+                "to": "選好の分布：三つの集団が三つの選択肢に異なる完全な順位をつけている"
+              },
+              {
+                "from": "どの世帯の順位も筋が通っていて、矛盾がない",
+                "to": "個人の選好の推移性：甲＞乙、乙＞丙なら甲＞丙"
+              },
+              {
+                "from": "川辺は山腹に、山腹は市場に、市場は川辺に、いずれも六十対三十で勝つ",
+                "to": "二つずつの多数決が循環し、集団の選好は推移性を失う"
+              },
+              {
+                "from": "どの候補地も一勝一敗で、残りの二つ両方に勝つ場所がない",
+                "to": "コンドルセ勝者の不在：すべての相手に一対一で勝つ選択肢がない"
+              },
+              {
+                "from": "どの組み合わせを先に比べるかで、最後の勝者が変わる",
+                "to": "議題操作：勝ち抜き方式では、比較の順序が結果を決めうる"
+              }
+            ],
+            "limits": [
+              "物語にはいくつかの理想化がある。三派の人数がちょうど等しいこと、全員が正直に投票すること、話し合いの間に好みが変わらないこと、選択肢が三つに固定されていること、そして好きさの強さではなく順位だけを見ることである。現実には人数はたいてい等しくなく、好みが予算の大小のような一つの軸に沿って整然と並ぶこともあり、その場合は循環は起こりにくい。話し合いや妥協、新しい案によって順位が変わることもある。コンドルセのパラドックスが示すのは循環が起こりうるということであり、多数決がいつも循環するとか、多数決に価値がないということではない。また、二つずつの多数は集団の選択を判断する一つの基準にすぎず、権利の保障や好みの強さ、結果の重さも重要である。最後に、戦略的投票は別の問題である。物語では誰も嘘をついていないのに、循環は現れた。"
+            ],
+            "takeaway": "一人ひとりに明確な順位があっても、多数を合わせたときに明確な順位があるとは限らない。",
+            "sources": [
+              {
+                "label": "Christian List, “Social Choice Theory”, Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/Entries/social-choice/index.html"
+              },
+              {
+                "label": "Eric Pacuit, “Voting Methods”, Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/voting-methods/"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
       "issue": 8,
       "date": "2026-12-20",
       "difficulty": "intro",
