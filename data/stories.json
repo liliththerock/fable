@@ -1,6 +1,304 @@
 {
   "stories": [
     {
+      "issue": 10,
+      "date": "2026-12-22",
+      "difficulty": "intro",
+      "title": "多留三十秒的那隻手",
+      "subtitle": "兩盆冰水的賬",
+      "story": [
+        "山間旅店的學徒阿澄，奉老闆娘之命試兩種冷水浴。她請三十二位客人各把一隻手放進冰水兩次，次序隨機交換，並請他們隨時轉動刻度盤，記下當下有多不舒服。阿澄原以為，這只是一道再簡單不過的加法題：哪一次冰得久，哪一次就比較糟。",
+        "第一次很短：手在攝氏十四度的水裡停留六十秒，冷意從指尖一路咬到手腕。時間一到，手立刻抽出。也就是說，這段經歷在最冰、最難受的狀態下突然結束，客人記住的最後一幕，正是那股沒有緩和過的冷。",
+        "第二次卻更長。另一隻手同樣在十四度的水裡泡滿六十秒，之後還不能抽出，要再多留三十秒；只是這三十秒裡，溫水慢慢注入，水溫緩緩升到十五度。仍然冰，仍然不舒服，卻能感覺到冷意正在退潮，像一場雨終於小了下來。",
+        "阿澄把賬算了三遍。第二次包含了第一次的全部六十秒，還額外加上三十秒，總長九十秒，是第一次的一倍半。多出的每一個瞬間都仍有痛感，沒有哪一秒是獎勵。若把每一秒的不舒服加起來，第二次只會更多，不可能更少。她在賬本上寫下：選短的，毫無疑問。",
+        "可是當她問客人，若必須重做一次，會選哪一次時，三十二人裡有二十二人指向比較久的那盆水。阿澄以為他們記錯了時間，又問哪一次比較長，多數人明明答得出來，卻仍說：「久的那次，好像沒有那麼難受。」二十二除以三十二，約是百分之六十九。",
+        "阿澄翻看刻度紀錄，慢慢看出了差別。兩次最難受的一刻幾乎一樣，差別只在結尾：短的那次在最冰時戛然而止，長的那次卻以稍微緩和的冷收場。客人回頭評價時，沒有把九十秒逐秒加總；他們抓住的是最痛的一刻和最後一刻，至於經歷持續了多久，反而在記憶裡變得很輕。",
+        "那晚，阿澄在賬本最後添了一句：「人離開一盆水之後，替他作決定的，往往不是每一秒，而是記憶留下的那兩個瞬間。」"
+      ],
+      "reveal": {
+        "concept": "峰終定律",
+        "field": "心理學 · 判斷與決策",
+        "explanation": [
+          "這個現象叫峰終定律。心理學家丹尼爾・卡尼曼、芭芭拉・弗雷德里克森、查爾斯・施賴伯與唐納德・雷德梅爾在 1993 年的冷水實驗中發現，人回頭評價一段有明確開始和結束的經歷時，往往主要依據感受最強烈的一刻（峰值）和最後一刻（結尾），而不是把每一刻的感受加總或平均。與此相連的現象叫持續時間忽視：經歷持續多久，對事後評價的影響常常出乎意料地小。",
+          "用故事的數字驗算：短的那次是十四度冰水六十秒；長的那次同樣先泡六十秒，再多泡三十秒，水溫只緩緩升到十五度，總長九十秒。長的那次包含了短的那次的全部不舒服，還額外增加了三十秒，因此逐秒加總必然更糟。但兩次的峰值相近，結尾卻不同：短的在最冰時結束，長的在冷意稍退時結束。三十二名參加者中有二十二人願意重做較長的那次，22 ÷ 32 = 0.6875，約百分之六十九。",
+          "1996 年，雷德梅爾與卡尼曼追蹤一百五十四名大腸鏡檢查病人和一百三十三名碎石治療病人，請他們在過程中即時報告疼痛，事後再評價整段經歷。事後評價與最痛的一刻、以及最後三分鐘的疼痛密切相關；程序持續多久，則沒有同等程度的影響。卡尼曼後來把這區分為「經驗的自我」和「記憶的自我」：前者逐秒承受，後者保存故事並替未來作選擇，而兩者的賬本並不一致。",
+          "這條定律能解釋為什麼一場演講的最高潮與收尾、一趟旅行的難忘瞬間與最後一天，常不成比例地決定我們日後的評價。但它不是延長痛苦的許可證：多出的不舒服仍然真實存在，倫理上不能只為了操縱記憶就故意拖長。更合理的做法是降低最糟的一刻、讓結尾清楚而平緩，同時誠實告知總時間與代價，讓記憶的自我和經驗的自我都不被欺騙。"
+        ],
+        "mapping": [
+          {
+            "from": "兩次冰水最難受的一刻幾乎一樣",
+            "to": "峰值：經歷中感受最強烈的一刻，兩次相近"
+          },
+          {
+            "from": "短的那次在最冰時結束，長的那次在冷意稍退時結束",
+            "to": "結尾：最後一刻的感受不同，改變了事後評價"
+          },
+          {
+            "from": "長的那次九十秒，包含了短的那次六十秒還多三十秒",
+            "to": "逐秒加總的總不舒服較多，卻不必然得到較差的回憶評價"
+          },
+          {
+            "from": "客人知道哪一次較長，卻仍覺得較長的那次沒那麼難受",
+            "to": "持續時間忽視：時長對回憶評價的影響相對微弱"
+          },
+          {
+            "from": "三十二人中二十二人願意重做較長的那次",
+            "to": "記憶的自我替未來作選擇，並可能偏好總痛苦較多、結尾較好的經歷"
+          }
+        ],
+        "limits": [
+          "峰終定律是對回憶評價的近似描述，不是精確公式。原始冷水實驗只有三十二名參加者，經歷短暫、邊界清楚；面對漫長、複雜或意義重大的經歷時，變化趨勢、期待、敘事、個人意義和多個重要時刻都可能發揮更大作用。愉快經歷、持續改善或惡化的過程，也不一定完全服從同樣的權重。更重要的是，結尾較好不代表多受的痛苦不存在：若為了改善記憶而故意延長醫療程序或其他不適，仍須衡量實際傷害、知情同意與替代方案。"
+        ],
+        "takeaway": "回憶替整段經歷打分時，最強烈的一刻和最後一刻，往往比持續了多久更響亮。",
+        "sources": [
+          {
+            "label": "Kahneman, Fredrickson, Schreiber & Redelmeier (1993), “When More Pain Is Preferred to Less: Adding a Better End”, Psychological Science",
+            "url": "https://doi.org/10.1111/j.1467-9280.1993.tb00589.x"
+          },
+          {
+            "label": "Redelmeier & Kahneman (1996), “Patients’ Memories of Painful Medical Treatments”, Pain",
+            "url": "https://doi.org/10.1016/0304-3959(96)02994-6"
+          }
+        ]
+      },
+      "i18n": {
+        "zh": {
+          "title": "多留三十秒的那隻手",
+          "subtitle": "兩盆冰水的賬",
+          "hook": "明明多忍了三十秒冰水，為什麼多數人反而願意重做比較久的那一次？",
+          "story": [
+            "山間旅店的學徒阿澄，奉老闆娘之命試兩種冷水浴。她請三十二位客人各把一隻手放進冰水兩次，次序隨機交換，並請他們隨時轉動刻度盤，記下當下有多不舒服。阿澄原以為，這只是一道再簡單不過的加法題：哪一次冰得久，哪一次就比較糟。",
+            "第一次很短：手在攝氏十四度的水裡停留六十秒，冷意從指尖一路咬到手腕。時間一到，手立刻抽出。也就是說，這段經歷在最冰、最難受的狀態下突然結束，客人記住的最後一幕，正是那股沒有緩和過的冷。",
+            "第二次卻更長。另一隻手同樣在十四度的水裡泡滿六十秒，之後還不能抽出，要再多留三十秒；只是這三十秒裡，溫水慢慢注入，水溫緩緩升到十五度。仍然冰，仍然不舒服，卻能感覺到冷意正在退潮，像一場雨終於小了下來。",
+            "阿澄把賬算了三遍。第二次包含了第一次的全部六十秒，還額外加上三十秒，總長九十秒，是第一次的一倍半。多出的每一個瞬間都仍有痛感，沒有哪一秒是獎勵。若把每一秒的不舒服加起來，第二次只會更多，不可能更少。她在賬本上寫下：選短的，毫無疑問。",
+            "可是當她問客人，若必須重做一次，會選哪一次時，三十二人裡有二十二人指向比較久的那盆水。阿澄以為他們記錯了時間，又問哪一次比較長，多數人明明答得出來，卻仍說：「久的那次，好像沒有那麼難受。」二十二除以三十二，約是百分之六十九。",
+            "阿澄翻看刻度紀錄，慢慢看出了差別。兩次最難受的一刻幾乎一樣，差別只在結尾：短的那次在最冰時戛然而止，長的那次卻以稍微緩和的冷收場。客人回頭評價時，沒有把九十秒逐秒加總；他們抓住的是最痛的一刻和最後一刻，至於經歷持續了多久，反而在記憶裡變得很輕。",
+            "那晚，阿澄在賬本最後添了一句：「人離開一盆水之後，替他作決定的，往往不是每一秒，而是記憶留下的那兩個瞬間。」"
+          ],
+          "guess": {
+            "options": [
+              "近因效應",
+              "峰終定律",
+              "適應水平理論"
+            ],
+            "answer": 1
+          },
+          "quiz": {
+            "question": "一間診所發現，檢查時間相近的病人，對整次經歷的評價卻差很多。依照這個概念，最值得先檢查什麼？",
+            "options": [
+              "最不舒服的一刻有多強，以及最後幾分鐘是否平緩、清楚",
+              "只看檢查的總分鐘數，分鐘數相同，記憶就必然相同",
+              "只看病人進門時的第一印象，後面的感受不會影響回憶"
+            ],
+            "answer": 0,
+            "explanation": "回憶評價常受最強烈的一刻和結尾影響較大，持續時間的影響則相對較小。"
+          },
+          "reveal": {
+            "concept": "峰終定律",
+            "field": "心理學 · 判斷與決策",
+            "explanation": [
+              "這個現象叫峰終定律。心理學家丹尼爾・卡尼曼、芭芭拉・弗雷德里克森、查爾斯・施賴伯與唐納德・雷德梅爾在 1993 年的冷水實驗中發現，人回頭評價一段有明確開始和結束的經歷時，往往主要依據感受最強烈的一刻（峰值）和最後一刻（結尾），而不是把每一刻的感受加總或平均。與此相連的現象叫持續時間忽視：經歷持續多久，對事後評價的影響常常出乎意料地小。",
+              "用故事的數字驗算：短的那次是十四度冰水六十秒；長的那次同樣先泡六十秒，再多泡三十秒，水溫只緩緩升到十五度，總長九十秒。長的那次包含了短的那次的全部不舒服，還額外增加了三十秒，因此逐秒加總必然更糟。但兩次的峰值相近，結尾卻不同：短的在最冰時結束，長的在冷意稍退時結束。三十二名參加者中有二十二人願意重做較長的那次，22 ÷ 32 = 0.6875，約百分之六十九。",
+              "1996 年，雷德梅爾與卡尼曼追蹤一百五十四名大腸鏡檢查病人和一百三十三名碎石治療病人，請他們在過程中即時報告疼痛，事後再評價整段經歷。事後評價與最痛的一刻、以及最後三分鐘的疼痛密切相關；程序持續多久，則沒有同等程度的影響。卡尼曼後來把這區分為「經驗的自我」和「記憶的自我」：前者逐秒承受，後者保存故事並替未來作選擇，而兩者的賬本並不一致。",
+              "這條定律能解釋為什麼一場演講的最高潮與收尾、一趟旅行的難忘瞬間與最後一天，常不成比例地決定我們日後的評價。但它不是延長痛苦的許可證：多出的不舒服仍然真實存在，倫理上不能只為了操縱記憶就故意拖長。更合理的做法是降低最糟的一刻、讓結尾清楚而平緩，同時誠實告知總時間與代價，讓記憶的自我和經驗的自我都不被欺騙。"
+            ],
+            "mapping": [
+              {
+                "from": "兩次冰水最難受的一刻幾乎一樣",
+                "to": "峰值：經歷中感受最強烈的一刻，兩次相近"
+              },
+              {
+                "from": "短的那次在最冰時結束，長的那次在冷意稍退時結束",
+                "to": "結尾：最後一刻的感受不同，改變了事後評價"
+              },
+              {
+                "from": "長的那次九十秒，包含了短的那次六十秒還多三十秒",
+                "to": "逐秒加總的總不舒服較多，卻不必然得到較差的回憶評價"
+              },
+              {
+                "from": "客人知道哪一次較長，卻仍覺得較長的那次沒那麼難受",
+                "to": "持續時間忽視：時長對回憶評價的影響相對微弱"
+              },
+              {
+                "from": "三十二人中二十二人願意重做較長的那次",
+                "to": "記憶的自我替未來作選擇，並可能偏好總痛苦較多、結尾較好的經歷"
+              }
+            ],
+            "limits": [
+              "峰終定律是對回憶評價的近似描述，不是精確公式。原始冷水實驗只有三十二名參加者，經歷短暫、邊界清楚；面對漫長、複雜或意義重大的經歷時，變化趨勢、期待、敘事、個人意義和多個重要時刻都可能發揮更大作用。愉快經歷、持續改善或惡化的過程，也不一定完全服從同樣的權重。更重要的是，結尾較好不代表多受的痛苦不存在：若為了改善記憶而故意延長醫療程序或其他不適，仍須衡量實際傷害、知情同意與替代方案。"
+            ],
+            "takeaway": "回憶替整段經歷打分時，最強烈的一刻和最後一刻，往往比持續了多久更響亮。",
+            "sources": [
+              {
+                "label": "Kahneman, Fredrickson, Schreiber & Redelmeier (1993), “When More Pain Is Preferred to Less: Adding a Better End”, Psychological Science",
+                "url": "https://doi.org/10.1111/j.1467-9280.1993.tb00589.x"
+              },
+              {
+                "label": "Redelmeier & Kahneman (1996), “Patients’ Memories of Painful Medical Treatments”, Pain",
+                "url": "https://doi.org/10.1016/0304-3959(96)02994-6"
+              }
+            ]
+          }
+        },
+        "en": {
+          "title": "The Hand That Stayed Thirty Seconds Longer",
+          "subtitle": "The account of two basins of ice water",
+          "hook": "Why would most people choose to repeat the longer trial, even though it added thirty seconds of icy pain?",
+          "story": [
+            "A-Cheng, an apprentice at a mountain inn, was asked by the proprietor to test two kinds of cold-water bath. Thirty-two guests each placed one hand in icy water twice, in randomized order, turning a dial to record how uncomfortable they felt at each moment. A-Cheng assumed it was a simple sum: whichever trial lasted longer in the cold would surely be worse.",
+            "The first trial was short. A hand stayed for sixty seconds in water at fourteen degrees Celsius, while the cold bit from fingertips to wrist. When the time was up, the hand came straight out. The experience ended abruptly at its iciest and most unpleasant, so the final scene a guest remembered was cold that had never eased.",
+            "The second trial lasted longer. The other hand spent the same sixty seconds in fourteen-degree water, but then had to stay for thirty seconds more. During that extra half minute, warm water slowly flowed in and the temperature rose to fifteen degrees. It was still icy and still unpleasant, yet the cold could be felt receding, like rain finally beginning to slacken.",
+            "A-Cheng checked the account three times. The second trial contained all sixty seconds of the first, plus thirty more: ninety seconds in all, one and a half times as long. Every added moment still hurt; none of it was a reward. If discomfort were added up second by second, the second trial could only total more, never less. In her ledger she wrote: they will choose the short one, without question.",
+            "But when she asked which trial they would repeat if they had to do one again, twenty-two of the thirty-two pointed to the longer basin. Thinking they had misremembered the time, A-Cheng asked which had lasted longer. Most could answer correctly, yet still said, “The longer one somehow did not feel as bad.” Twenty-two divided by thirty-two is about sixty-nine percent.",
+            "Looking through the dial records, A-Cheng slowly saw the difference. The worst moment was almost the same in both trials; only the ending differed. The short trial stopped at the iciest point, while the long one closed with cold that had eased a little. Looking back, the guests had not added up all ninety seconds. They held on to the most painful moment and the final moment, while how long the experience lasted had become strangely light in memory.",
+            "That night, A-Cheng added a line at the end of the ledger: “After a person leaves a basin of water, the decision is often made not by every second, but by the two moments memory keeps.”"
+          ],
+          "guess": {
+            "options": [
+              "The recency effect",
+              "The peak–end rule",
+              "Adaptation-level theory"
+            ],
+            "answer": 1
+          },
+          "quiz": {
+            "question": "A clinic finds that patients whose examinations last about the same length of time judge the whole experience very differently. Under this concept, what is most worth examining first?",
+            "options": [
+              "How intense the most uncomfortable moment was, and whether the final minutes were gentle and clear",
+              "Only the total number of minutes: equal durations must produce equal memories",
+              "Only the first impression on arrival: later feelings do not affect memory"
+            ],
+            "answer": 0,
+            "explanation": "Retrospective judgments are often influenced more by the most intense moment and the ending, while duration has relatively little effect."
+          },
+          "reveal": {
+            "concept": "The Peak–End Rule",
+            "field": "Psychology · Judgment and Decision-Making",
+            "explanation": [
+              "This pattern is called the peak–end rule. In a 1993 cold-water experiment, psychologists Daniel Kahneman, Barbara Fredrickson, Charles Schreiber, and Donald Redelmeier found that when people look back on an experience with a clear beginning and end, they often judge it mainly by its most intense moment (the peak) and its final moment (the end), rather than by adding up or averaging every moment. The related phenomenon is duration neglect: how long an experience lasted often has surprisingly little effect on the retrospective judgment.",
+              "Check the numbers in the story. The short trial was sixty seconds in water at fourteen degrees Celsius. The long trial began with the same sixty seconds, then added thirty more as the water warmed only to fifteen degrees, for ninety seconds in total. It contained all the discomfort of the short trial and then some, so a second-by-second sum had to be worse. But the peaks were similar and the endings differed: the short trial ended at the iciest point, while the long one ended after the cold had eased slightly. Twenty-two of thirty-two participants chose to repeat the longer trial; 22 ÷ 32 = 0.6875, about sixty-nine percent.",
+              "In 1996, Redelmeier and Kahneman followed 154 colonoscopy patients and 133 lithotripsy patients, recording pain during the procedures and asking for an overall judgment afterward. The retrospective judgment was closely related to the worst pain and to pain during the last three minutes; how long the procedure lasted did not have a comparable effect. Kahneman later described this as a divide between the “experiencing self,” which endures each second, and the “remembering self,” which keeps the story and makes future choices. Their ledgers do not agree.",
+              "The rule helps explain why the climax and closing of a talk, or the standout moment and final day of a trip, can disproportionately shape later evaluations. It is not a licence to prolong suffering: added discomfort is still real, and deliberately extending it merely to manipulate memory raises ethical problems. The better response is to soften the worst moment, make the ending clear and gentle, and honestly state the total time and cost, so that neither the remembering self nor the experiencing self is deceived."
+            ],
+            "mapping": [
+              {
+                "from": "The worst moment was almost the same in both trials",
+                "to": "The peak: the most intense moment of the experience, similar in both trials"
+              },
+              {
+                "from": "The short trial ended at the iciest point; the long one ended as the cold eased",
+                "to": "The end: a different final moment changes the retrospective judgment"
+              },
+              {
+                "from": "The ninety-second trial contained the sixty-second trial plus thirty seconds",
+                "to": "Greater total discomfort when added second by second, yet not necessarily a worse remembered evaluation"
+              },
+              {
+                "from": "Guests knew which trial was longer but still found it less bad",
+                "to": "Duration neglect: length has relatively little influence on remembered evaluation"
+              },
+              {
+                "from": "Twenty-two of thirty-two chose to repeat the longer trial",
+                "to": "The remembering self makes future choices and may prefer more total pain with a better ending"
+              }
+            ],
+            "limits": [
+              "The peak–end rule is an approximate description of retrospective judgment, not an exact formula. The original cold-water experiment had only thirty-two participants and involved a brief experience with clear boundaries. In long, complex, or deeply meaningful experiences, trends, expectations, narrative, personal significance, and multiple important moments may matter more. Pleasant experiences and steadily improving or worsening sequences may not follow exactly the same weights. Above all, a better ending does not erase added pain: deliberately prolonging a medical procedure or other discomfort to improve memory still requires weighing real harm, informed consent, and alternatives."
+            ],
+            "takeaway": "When memory scores a whole experience, its most intense moment and its final moment often speak louder than its duration.",
+            "sources": [
+              {
+                "label": "Kahneman, Fredrickson, Schreiber & Redelmeier (1993), “When More Pain Is Preferred to Less: Adding a Better End”, Psychological Science",
+                "url": "https://doi.org/10.1111/j.1467-9280.1993.tb00589.x"
+              },
+              {
+                "label": "Redelmeier & Kahneman (1996), “Patients’ Memories of Painful Medical Treatments”, Pain",
+                "url": "https://doi.org/10.1016/0304-3959(96)02994-6"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "title": "三十秒長く残った手",
+          "subtitle": "二つの氷水の計算",
+          "hook": "なぜ多くの人は、三十秒余分に氷水の痛みが増えた長い方を、もう一度やりたいと選んだのだろうか。",
+          "story": [
+            "山間の宿の見習い阿澄は、女将に頼まれて二種類の冷水浴を試すことになった。三十二人の客が、順序を入れ替えながら片手を二回氷水に入れ、そのつど不快さを示すダイヤルを回した。阿澄は単純な足し算だと思っていた。冷たい水に長く入っていた方が、悪いに決まっている。",
+            "最初は短かった。摂氏十四度の水に六十秒、手を入れる。冷たさが指先から手首まで噛みついた。時間が来ると手はすぐ引き上げられた。つまり体験は最も冷たく、最もつらい状態で突然終わり、客が覚えている最後の場面は、少しも和らいでいない冷たさだった。",
+            "二回目は長かった。もう一方の手を同じ十四度の水に六十秒入れた後、さらに三十秒残さなければならなかった。ただしその三十秒の間に温かい水が少しずつ注がれ、水温は十五度までゆっくり上がった。まだ冷たく、まだ不快だったが、冷たさが引いていくのが分かった。雨がようやく弱まっていくようだった。",
+            "阿澄は計算を三度確かめた。二回目は一回目の六十秒をすべて含み、さらに三十秒が加わる。合計九十秒、一・五倍である。増えたどの瞬間も痛みがあり、ご褒美の時間など一秒もない。一秒ごとの不快さを合計すれば、二回目は多くなるだけで、少なくなるはずがなかった。彼女は帳簿に書いた。選ぶのは短い方に決まっている。",
+            "ところが、もう一度やるならどちらかと聞くと、三十二人のうち二十二人が長い方を指した。時間を覚え間違えたのだと思い、どちらが長かったか聞くと、多くは正しく答えられた。それでも「長い方が、なぜかそれほどつらくなかった」と言った。二十二割る三十二は、約六十九パーセントである。",
+            "ダイヤルの記録を見返すうち、阿澄は違いに気づいた。最もつらい瞬間は二回ともほぼ同じで、違ったのは終わり方だけだった。短い方は最も冷たいところで終わり、長い方は冷たさが少し和らいで終わった。客たちは九十秒を一秒ずつ合計して振り返っていたのではない。最も痛い瞬間と最後の瞬間をつかみ、体験がどれだけ続いたかは、記憶の中で不思議なほど軽くなっていた。",
+            "その夜、阿澄は帳簿の最後に一行加えた。「人が水盤を離れた後、決断を下すのは、しばしば一秒一秒ではなく、記憶が残した二つの瞬間である。」"
+          ],
+          "guess": {
+            "options": [
+              "新近性効果",
+              "ピーク・エンドの法則",
+              "順応水準理論"
+            ],
+            "answer": 1
+          },
+          "quiz": {
+            "question": "ある診療所では、検査時間がほぼ同じ患者でも、体験全体の評価が大きく違う。この概念によれば、まず何を調べる価値が最も高いか。",
+            "options": [
+              "最も不快な瞬間がどれほど強かったか、そして最後の数分が穏やかで分かりやすかったか",
+              "合計の分数だけ。時間が同じなら記憶も必ず同じになる",
+              "到着時の第一印象だけ。その後の感覚は記憶に影響しない"
+            ],
+            "answer": 0,
+            "explanation": "振り返りの評価は、最も強い瞬間と終わり方に影響されやすく、持続時間の影響は相対的に小さい。"
+          },
+          "reveal": {
+            "concept": "ピーク・エンドの法則",
+            "field": "心理学 · 判断と意思決定",
+            "explanation": [
+              "この現象はピーク・エンドの法則と呼ばれる。心理学者ダニエル・カーネマン、バーバラ・フレドリクソン、チャールズ・シュライバー、ドナルド・レーデルマイヤーは一九九三年の冷水実験で、始まりと終わりがはっきりした体験を振り返るとき、人は一瞬ごとの感覚を合計したり平均したりするのではなく、最も強かった瞬間（ピーク）と最後の瞬間（エンド）を主に手がかりにすることを示した。関連する現象が持続時間の無視である。体験がどれだけ続いたかは、事後の評価に驚くほど小さな影響しか与えないことが多い。",
+              "物語の数字で確かめよう。短い方は摂氏十四度の水に六十秒。長い方は同じ六十秒の後、水温が十五度までしか上がらない中でさらに三十秒、合計九十秒である。長い方は短い方の不快さをすべて含み、さらに増えているため、一秒ごとの合計では必ず悪い。しかしピークはほぼ同じで、終わりが違った。短い方は最も冷たいところで終わり、長い方は冷たさが少し和らいで終わった。三十二人の参加者のうち二十二人が長い方を繰り返すと選び、22 ÷ 32 = 0.6875、約六十九パーセントだった。",
+              "一九九六年、レーデルマイヤーとカーネマンは大腸内視鏡検査の患者百五十四人と結石破砕治療の患者百三十三人を追跡し、処置中の痛みを記録して、後で全体の評価を尋ねた。事後の評価は最も強い痛みと最後の三分間の痛みに密接に関係していたが、処置の長さには同程度の影響がなかった。カーネマンは後にこれを、一秒ごとに耐える「経験する自己」と、物語を保存して将来の選択をする「記憶する自己」のずれとして説明した。二つの帳簿は一致しない。",
+              "この法則は、講演の山場と締めくくりや、旅行で際立った瞬間と最終日が、後の評価を不釣り合いに左右する理由を説明する。しかし苦痛を長引かせる許可証ではない。増えた不快さは現実であり、記憶を操作するためだけに意図的に延ばすことには倫理的問題がある。よりよい対応は、最悪の瞬間を和らげ、終わりを分かりやすく穏やかにし、合計時間と代償を正直に伝えることである。記憶する自己も経験する自己も欺かれてはならない。"
+            ],
+            "mapping": [
+              {
+                "from": "二回とも最もつらい瞬間はほぼ同じだった",
+                "to": "ピーク：体験で最も強い瞬間が、両条件でほぼ同じ"
+              },
+              {
+                "from": "短い方は最も冷たいところで終わり、長い方は冷たさが和らいで終わった",
+                "to": "エンド：最後の瞬間の違いが事後の評価を変える"
+              },
+              {
+                "from": "九十秒の試行は六十秒の試行に三十秒を加えたものだった",
+                "to": "一秒ごとの合計では不快さが大きいが、記憶の評価が必ずしも悪くならない"
+              },
+              {
+                "from": "客はどちらが長いか知っていたのに、長い方をつらくないと感じた",
+                "to": "持続時間の無視：長さが記憶の評価に与える影響は相対的に小さい"
+              },
+              {
+                "from": "三十二人中二十二人が長い方を繰り返すと選んだ",
+                "to": "記憶する自己が将来の選択をし、結末のよい、より大きな総苦痛を好むことがある"
+              }
+            ],
+            "limits": [
+              "ピーク・エンドの法則は振り返りの評価を近似する記述であり、正確な公式ではない。元の冷水実験の参加者は三十二人だけで、体験は短く境界も明確だった。長く複雑な体験や意味の大きい体験では、変化の傾向、期待、物語、個人的な意義、複数の重要な瞬間がより大きく働くことがある。楽しい体験や、絶えず改善・悪化する過程も、まったく同じ重み付けに従うとは限らない。何より、終わりがよいことは増えた痛みを消さない。記憶をよくするために医療処置などの不快さを意図的に延ばすなら、実際の害、インフォームド・コンセント、代替案を検討しなければならない。"
+            ],
+            "takeaway": "記憶が体験全体に点をつけるとき、最も強い瞬間と最後の瞬間は、持続時間よりも大きな声を持つことが多い。",
+            "sources": [
+              {
+                "label": "Kahneman, Fredrickson, Schreiber & Redelmeier (1993), “When More Pain Is Preferred to Less: Adding a Better End”, Psychological Science",
+                "url": "https://doi.org/10.1111/j.1467-9280.1993.tb00589.x"
+              },
+              {
+                "label": "Redelmeier & Kahneman (1996), “Patients’ Memories of Painful Medical Treatments”, Pain",
+                "url": "https://doi.org/10.1016/0304-3959(96)02994-6"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
       "issue": 9,
       "date": "2026-12-21",
       "difficulty": "intro",
