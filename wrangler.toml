@@ -1,0 +1,10 @@
+name = "fable"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+routes = [
+  { pattern = "fable.lilith.day", custom_domain = true },
+]
+
+[assets]
+directory = "."
+binding = "ASSETS"
