@@ -1,1 +1,15 @@
-{"$schema":"node_modules/wrangler/config-schema.json","assets":{"directory":"."},"compatibility_date":"2026-12-01","name":"fable","routes":[{"custom_domain":true,"pattern":"fable.lilith.day"}]}
+{
+  "name": "fable",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS"
+  },
+  "routes": [
+    {
+      "custom_domain": true,
+      "pattern": "fable.lilith.day"
+    }
+  ]
+}
