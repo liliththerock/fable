@@ -1,6 +1,284 @@
 {
   "stories": [
     {
+      "issue": 11,
+      "date": "2026-12-23",
+      "difficulty": "intro",
+      "title": "兩間病房同時變好了",
+      "subtitle": "二百人的賬",
+      "story": [
+        "山丘醫院的病歷員阿蘅，每年都要替兩間病房結賬。晨光房住的是病灶只在一處的病人，長夜房住的是病灶已經擴散到遠處的病人。她翻開去年的名冊：兩間房各有一百人，五年後，晨光房有八十二人還活著，長夜房只有二十人。數字雖然沉重，至少清清楚楚。",
+        "今年，醫院換了一盞更亮的檢查燈。阿蘅用新燈重新查看同一批二百人的入院影像，發現晨光房裡有二十個人，身體其他地方其實藏著從前看不見的微小陰影。按照原來的規矩，病灶既然已經擴散，這二十人應該搬到長夜房。她把名牌一張張挪過去，沒有換藥，也沒有多做一次手術。",
+        "重新結賬時，阿蘅先算晨光房。房裡只剩八十人，其中七十二人活過了五年，存活率是百分之九十，比原來的百分之八十二還高。她揉了揉眼睛：明明搬走了二十個人，留下的人一個也沒有變得更健康，這間房怎麼反而變好了？",
+        "再算長夜房。原來的一百人加上搬來的二十人，共有一百二十人；活過五年的，是原來的二十人，再加上搬來者中的十人，一共三十人。三十除以一百二十，是百分之二十五，也比原來的百分之二十高。兩間房，一間從百分之八十二升到九十，一間從百分之二十升到二十五。",
+        "阿蘅把搬走的那二十人單獨算了一遍：十人活過五年，存活率百分之五十。這個數字比晨光房留下者的百分之九十差，所以他們離開後，晨光房的平均被拉高了；但它又比長夜房原住者的百分之二十好，所以他們加入後，長夜房的平均也被拉高了。同一批人，在一間房裡是拖累，在另一間房裡卻是助力。",
+        "最後，她算了全院的總賬。搬動之前，二百人中活過五年的有八十二加二十，共一百零二人；搬動之後，七十二加三十，仍然是一百零二人。總存活率前後都是百分之五十一，沒有一個人因為名牌被挪動而多活一天。",
+        "阿蘅把年報上「兩間病房全面進步」的標題劃掉，改寫了一句：「搬動名冊不是治好病人。若只盯著每一間房的百分比，我們會把重新分類，誤認成起死回生。」"
+      ],
+      "reveal": {
+        "concept": "威爾·羅傑斯現象",
+        "field": "醫學 · 臨床流行病學",
+        "explanation": [
+          "這個現象叫威爾·羅傑斯現象，又與分期遷移密切相關。1985 年，阿爾萬・范斯坦、丹尼爾・索辛與卡羅琳・韋爾斯在《新英格蘭醫學雜誌》比較肺癌病人：1977 年首次治療的一組，各個 TNM 分期的六個月存活率都高於 1953 至 1964 年的一組；但新一組用了許多新的影像檢查，找到了從前沉默、未被發現的轉移，於是許多原本會被歸入較好分期的病人，被改歸入較差的分期。名稱來自一句常被歸於美國幽默作家威爾・羅傑斯的玩笑：奧克拉荷馬人搬到加州後，兩個州的平均智力都提高了。",
+          "關鍵在搬動者的預後位置。用故事的數字驗算：搬動前，晨光房 82 ÷ 100 = 82%，長夜房 20 ÷ 100 = 20%。被搬動的二十人存活率是 10 ÷ 20 = 50%，比晨光房留下者的 72 ÷ 80 = 90% 差，卻比長夜房原住者的 20% 好。搬動後，晨光房升到 90%，長夜房變成 30 ÷ 120 = 25%。但全院始終是 102 ÷ 200 = 51%，總存活率完全沒變。",
+          "這不是說新檢查沒有價值：更準確地知道病情，可能幫助醫生為個別病人選對治療。問題出在比較方式——當診斷技術改變了「誰算早期、誰算晚期」，各分期的存活率就不再是同一把尺量出來的。范斯坦等人發現，若改用不受診斷技術改變的症狀分期，兩個年代的存活率其實相近。因此，看到每一期都進步時，要同時檢查全體病人的總存活率、人口死亡率，以及分期標準是否前後一致。"
+        ],
+        "mapping": [
+          {
+            "from": "更亮的檢查燈照出二十人體內微小的陰影",
+            "to": "更靈敏的影像檢查發現從前未被察覺的轉移"
+          },
+          {
+            "from": "二十人從晨光房搬到長夜房",
+            "to": "分期遷移：病人由較好的分期被重新歸入較差的分期"
+          },
+          {
+            "from": "搬動者存活率百分之五十，介於百分之九十與百分之二十之間",
+            "to": "搬動者的預後比原組留下者差、比新組原住者好，這是兩邊平均同時上升的條件"
+          },
+          {
+            "from": "晨光房百分之八十二升到九十，長夜房百分之二十升到二十五",
+            "to": "各分期存活率同時上升，看似每一期治療都進步了"
+          },
+          {
+            "from": "全院始終一百零二人活過五年，總存活率百分之五十一",
+            "to": "沒有任何病人的結局改變，總存活率不變；改變的只是分類"
+          }
+        ],
+        "limits": [
+          "寓言為了算得清楚，讓阿蘅重新分類同一批病人；真實研究比較的通常是不同年代的兩組病人，除了分期遷移，治療、病人組成、就醫時機也可能同時改變，必須逐項排查，不能一看到各期上升就斷定全是假象。現象成立也有條件：搬動者的預後必須介於兩組之間；若搬動者比兩組都差或都好，兩邊平均就不會同時上升。最後，總存活率不變只說明這次上升來自分類，不代表更準確的診斷對個別病人沒有好處。"
+        ],
+        "takeaway": "每一組的平均都變好，可能只是中間那批人換了組；先看總賬，再談進步。",
+        "sources": [
+          {
+            "label": "Feinstein, Sosin & Wells (1985), “The Will Rogers Phenomenon: Stage Migration and New Diagnostic Techniques as a Source of Misleading Statistics for Survival in Cancer”, The New England Journal of Medicine",
+            "url": "https://pubmed.ncbi.nlm.nih.gov:443/4000199/"
+          }
+        ]
+      },
+      "i18n": {
+        "zh": {
+          "title": "兩間病房同時變好了",
+          "subtitle": "二百人的賬",
+          "hook": "沒有一個病人多活一天，兩間病房的存活率卻同時上升——這怎麼可能？",
+          "story": [
+            "山丘醫院的病歷員阿蘅，每年都要替兩間病房結賬。晨光房住的是病灶只在一處的病人，長夜房住的是病灶已經擴散到遠處的病人。她翻開去年的名冊：兩間房各有一百人，五年後，晨光房有八十二人還活著，長夜房只有二十人。數字雖然沉重，至少清清楚楚。",
+            "今年，醫院換了一盞更亮的檢查燈。阿蘅用新燈重新查看同一批二百人的入院影像，發現晨光房裡有二十個人，身體其他地方其實藏著從前看不見的微小陰影。按照原來的規矩，病灶既然已經擴散，這二十人應該搬到長夜房。她把名牌一張張挪過去，沒有換藥，也沒有多做一次手術。",
+            "重新結賬時，阿蘅先算晨光房。房裡只剩八十人，其中七十二人活過了五年，存活率是百分之九十，比原來的百分之八十二還高。她揉了揉眼睛：明明搬走了二十個人，留下的人一個也沒有變得更健康，這間房怎麼反而變好了？",
+            "再算長夜房。原來的一百人加上搬來的二十人，共有一百二十人；活過五年的，是原來的二十人，再加上搬來者中的十人，一共三十人。三十除以一百二十，是百分之二十五，也比原來的百分之二十高。兩間房，一間從百分之八十二升到九十，一間從百分之二十升到二十五。",
+            "阿蘅把搬走的那二十人單獨算了一遍：十人活過五年，存活率百分之五十。這個數字比晨光房留下者的百分之九十差，所以他們離開後，晨光房的平均被拉高了；但它又比長夜房原住者的百分之二十好，所以他們加入後，長夜房的平均也被拉高了。同一批人，在一間房裡是拖累，在另一間房裡卻是助力。",
+            "最後，她算了全院的總賬。搬動之前，二百人中活過五年的有八十二加二十，共一百零二人；搬動之後，七十二加三十，仍然是一百零二人。總存活率前後都是百分之五十一，沒有一個人因為名牌被挪動而多活一天。",
+            "阿蘅把年報上「兩間病房全面進步」的標題劃掉，改寫了一句：「搬動名冊不是治好病人。若只盯著每一間房的百分比，我們會把重新分類，誤認成起死回生。」"
+          ],
+          "guess": {
+            "options": [
+              "威爾·羅傑斯現象",
+              "前導時間偏倚",
+              "長度偏倚"
+            ],
+            "answer": 0
+          },
+          "quiz": {
+            "question": "一家醫院換了更靈敏的掃描儀後，早期與晚期病人的存活率在隔年同時上升，院方宣稱治療有了突破。最先應該核對什麼？",
+            "options": [
+              "只挑上升最多的那一期病人來宣傳",
+              "全體病人的總存活率，以及分期標準是否因新儀器而改變",
+              "把新掃描儀退掉，讓數字回到原來的樣子"
+            ],
+            "answer": 1,
+            "explanation": "新儀器可能把預後介於兩組之間的病人重新分類，讓每一期的存活率同時上升；要判斷治療是否真的進步，必須看全體總存活率並用一致的標準比較。"
+          },
+          "reveal": {
+            "concept": "威爾·羅傑斯現象",
+            "field": "醫學 · 臨床流行病學",
+            "explanation": [
+              "這個現象叫威爾·羅傑斯現象，又與分期遷移密切相關。1985 年，阿爾萬・范斯坦、丹尼爾・索辛與卡羅琳・韋爾斯在《新英格蘭醫學雜誌》比較肺癌病人：1977 年首次治療的一組，各個 TNM 分期的六個月存活率都高於 1953 至 1964 年的一組；但新一組用了許多新的影像檢查，找到了從前沉默、未被發現的轉移，於是許多原本會被歸入較好分期的病人，被改歸入較差的分期。名稱來自一句常被歸於美國幽默作家威爾・羅傑斯的玩笑：奧克拉荷馬人搬到加州後，兩個州的平均智力都提高了。",
+              "關鍵在搬動者的預後位置。用故事的數字驗算：搬動前，晨光房 82 ÷ 100 = 82%，長夜房 20 ÷ 100 = 20%。被搬動的二十人存活率是 10 ÷ 20 = 50%，比晨光房留下者的 72 ÷ 80 = 90% 差，卻比長夜房原住者的 20% 好。搬動後，晨光房升到 90%，長夜房變成 30 ÷ 120 = 25%。但全院始終是 102 ÷ 200 = 51%，總存活率完全沒變。",
+              "這不是說新檢查沒有價值：更準確地知道病情，可能幫助醫生為個別病人選對治療。問題出在比較方式——當診斷技術改變了「誰算早期、誰算晚期」，各分期的存活率就不再是同一把尺量出來的。范斯坦等人發現，若改用不受診斷技術改變的症狀分期，兩個年代的存活率其實相近。因此，看到每一期都進步時，要同時檢查全體病人的總存活率、人口死亡率，以及分期標準是否前後一致。"
+            ],
+            "mapping": [
+              {
+                "from": "更亮的檢查燈照出二十人體內微小的陰影",
+                "to": "更靈敏的影像檢查發現從前未被察覺的轉移"
+              },
+              {
+                "from": "二十人從晨光房搬到長夜房",
+                "to": "分期遷移：病人由較好的分期被重新歸入較差的分期"
+              },
+              {
+                "from": "搬動者存活率百分之五十，介於百分之九十與百分之二十之間",
+                "to": "搬動者的預後比原組留下者差、比新組原住者好，這是兩邊平均同時上升的條件"
+              },
+              {
+                "from": "晨光房百分之八十二升到九十，長夜房百分之二十升到二十五",
+                "to": "各分期存活率同時上升，看似每一期治療都進步了"
+              },
+              {
+                "from": "全院始終一百零二人活過五年，總存活率百分之五十一",
+                "to": "沒有任何病人的結局改變，總存活率不變；改變的只是分類"
+              }
+            ],
+            "limits": [
+              "寓言為了算得清楚，讓阿蘅重新分類同一批病人；真實研究比較的通常是不同年代的兩組病人，除了分期遷移，治療、病人組成、就醫時機也可能同時改變，必須逐項排查，不能一看到各期上升就斷定全是假象。現象成立也有條件：搬動者的預後必須介於兩組之間；若搬動者比兩組都差或都好，兩邊平均就不會同時上升。最後，總存活率不變只說明這次上升來自分類，不代表更準確的診斷對個別病人沒有好處。"
+            ],
+            "takeaway": "每一組的平均都變好，可能只是中間那批人換了組；先看總賬，再談進步。",
+            "sources": [
+              {
+                "label": "Feinstein, Sosin & Wells (1985), “The Will Rogers Phenomenon: Stage Migration and New Diagnostic Techniques as a Source of Misleading Statistics for Survival in Cancer”, The New England Journal of Medicine",
+                "url": "https://pubmed.ncbi.nlm.nih.gov:443/4000199/"
+              }
+            ]
+          }
+        },
+        "en": {
+          "title": "Both Wards Got Better at Once",
+          "subtitle": "The Ledger of Two Hundred People",
+          "hook": "Not one patient lived a day longer, yet the survival rate in both wards went up — how?",
+          "story": [
+            "A-Heng kept the records at the hospital on the hill, and every year she settled the accounts for two wards. The Morning Ward held patients whose disease was in one place only; the Long Night Ward held those whose disease had already spread far. She opened last year's register: one hundred people in each ward, and five years on, eighty-two of the Morning Ward were still alive, against only twenty in the Long Night Ward. The numbers were grim, but at least they were clear.",
+            "This year the hospital installed a brighter examination lamp. A-Heng re-read the admission images of the same two hundred people under the new light and found that twenty patients in the Morning Ward carried tiny shadows elsewhere in the body, invisible before. By the hospital's own rule, disease that had spread belonged in the Long Night Ward. So she moved their name cards, one by one. No medicine was changed; no extra operation was performed.",
+            "Recounting, she started with the Morning Ward. Eighty people remained, and seventy-two of them had lived past five years: a survival rate of ninety percent, higher than the original eighty-two. She rubbed her eyes. Twenty people had been taken away, and not one of those who stayed had become any healthier. How had the ward improved?",
+            "Then the Long Night Ward. Its original hundred plus the twenty newcomers made one hundred and twenty people. Those who lived past five years were the original twenty, plus ten of the newcomers: thirty in all. Thirty divided by one hundred and twenty is twenty-five percent — also higher than the original twenty. One ward had risen from eighty-two to ninety percent, the other from twenty to twenty-five.",
+            "A-Heng worked out the twenty movers on their own: ten had lived past five years, a survival rate of fifty percent. That was worse than the ninety percent of those who stayed in the Morning Ward, so their leaving pulled that ward's average up. But it was better than the twenty percent of the Long Night Ward's original residents, so their arrival pulled that average up too. The same people were a drag in one ward and a boost in the other.",
+            "Finally she checked the hospital's total. Before the move, the five-year survivors numbered eighty-two plus twenty: one hundred and two of two hundred. After the move, seventy-two plus thirty: still one hundred and two. The overall survival rate was fifty-one percent either way. Nobody had lived a single day longer because a name card had been moved.",
+            "A-Heng crossed out the annual report's headline, “Both Wards Improve Across the Board,” and wrote instead: “Moving the register is not curing the patient. Stare only at each ward's percentage, and we will mistake reclassification for resurrection.”"
+          ],
+          "guess": {
+            "options": [
+              "The Will Rogers phenomenon",
+              "Lead-time bias",
+              "Length bias"
+            ],
+            "answer": 0
+          },
+          "quiz": {
+            "question": "After a hospital installs a more sensitive scanner, survival rises the next year for both early-stage and late-stage patients, and the hospital announces a treatment breakthrough. What should be checked first?",
+            "options": [
+              "Publicise only the stage whose survival rose the most",
+              "Overall survival for all patients, and whether the staging standard changed with the new machine",
+              "Send the new scanner back so the numbers return to what they were"
+            ],
+            "answer": 1,
+            "explanation": "A more sensitive scanner may reclassify patients whose prognosis lies between the two groups, lifting survival in every stage at once; judging real progress requires overall survival compared under a consistent standard."
+          },
+          "reveal": {
+            "concept": "The Will Rogers Phenomenon",
+            "field": "Medicine · Clinical Epidemiology",
+            "explanation": [
+              "This is the Will Rogers phenomenon, closely tied to stage migration. In 1985, Alvan Feinstein, Daniel Sosin and Carolyn Wells compared lung-cancer patients in The New England Journal of Medicine: those first treated in 1977 had higher six-month survival in every TNM stage than those treated between 1953 and 1964. But the later cohort had undergone many new imaging procedures, which revealed metastases that had formerly been silent and unidentified, so many patients who would once have been placed in a favourable stage were assigned to an unfavourable one. The name comes from a quip often attributed to the American humorist Will Rogers: when Oklahomans moved to California, the average intelligence of both states went up.",
+              "The key is where the movers' prognosis sits. Check the story's arithmetic: before the move, the Morning Ward stood at 82 ÷ 100 = 82% and the Long Night Ward at 20 ÷ 100 = 20%. The twenty movers survived at 10 ÷ 20 = 50% — worse than the 72 ÷ 80 = 90% of those who stayed in the Morning Ward, but better than the 20% of the Long Night Ward's original residents. After the move, the Morning Ward rose to 90% and the Long Night Ward to 30 ÷ 120 = 25%. Yet the hospital as a whole stayed at 102 ÷ 200 = 51% throughout.",
+              "None of this means better imaging is worthless: knowing a patient's condition more accurately can help doctors choose the right treatment for that individual. The problem is the comparison — once diagnostic technology changes who counts as early-stage and who counts as late-stage, stage-by-stage survival is no longer measured with the same ruler. Feinstein and colleagues found that when patients were classified by symptom stages that diagnostic techniques could not alter, the two cohorts had similar survival. So when every stage appears to improve, check overall survival, population mortality, and whether the staging standard stayed consistent."
+            ],
+            "mapping": [
+              {
+                "from": "The brighter lamp reveals tiny shadows in twenty patients",
+                "to": "More sensitive imaging detects metastases that previously went unnoticed"
+              },
+              {
+                "from": "Twenty people move from the Morning Ward to the Long Night Ward",
+                "to": "Stage migration: patients are reassigned from a favourable stage to an unfavourable one"
+              },
+              {
+                "from": "The movers' 50% survival sits between 90% and 20%",
+                "to": "The movers' prognosis is worse than those they leave and better than those they join — the condition for both averages to rise"
+              },
+              {
+                "from": "The Morning Ward rises from 82% to 90%, the Long Night Ward from 20% to 25%",
+                "to": "Survival rises in every stage, as if treatment had improved across the board"
+              },
+              {
+                "from": "The hospital always has 102 five-year survivors, 51% overall",
+                "to": "No patient's outcome changed and overall survival is unchanged; only the classification moved"
+              }
+            ],
+            "limits": [
+              "For clarity, the fable has A-Heng reclassify one and the same cohort; real studies usually compare patients from different eras, where treatment, case mix and timing of care may also have changed, so each must be checked rather than assuming every stage-wise rise is an artifact. The phenomenon also has a condition: the movers' prognosis must lie between the two groups — if movers were worse than both or better than both, the two averages would not rise together. And unchanged overall survival shows only that this particular rise came from classification; it does not mean more accurate diagnosis cannot benefit individual patients."
+            ],
+            "takeaway": "Every group's average can improve just because the people in the middle changed groups; check the total before celebrating progress.",
+            "sources": [
+              {
+                "label": "Feinstein, Sosin & Wells (1985), “The Will Rogers Phenomenon: Stage Migration and New Diagnostic Techniques as a Source of Misleading Statistics for Survival in Cancer”, The New England Journal of Medicine",
+                "url": "https://pubmed.ncbi.nlm.nih.gov:443/4000199/"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "title": "二つの病棟が同時に良くなった",
+          "subtitle": "二百人の帳簿",
+          "hook": "誰一人として一日も長く生きていないのに、二つの病棟の生存率は同時に上がった。なぜだろう？",
+          "story": [
+            "丘の上の病院で記録係を務める阿蘅は、毎年二つの病棟の帳簿を締めていた。朝光病棟には病巣が一か所だけの患者が、長夜病棟には病巣が遠くまで広がった患者が入っていた。昨年の名簿を開くと、どちらの病棟も百人ずつ。五年後に生きていたのは、朝光病棟で八十二人、長夜病棟ではわずか二十人だった。数字は重かったが、少なくともはっきりしていた。",
+            "今年、病院はもっと明るい検査灯を導入した。阿蘅が同じ二百人の入院時の画像を新しい光で見直すと、朝光病棟の二十人の体には、これまで見えなかった小さな影が別の場所に潜んでいた。病院の決まりでは、病巣が広がっていれば長夜病棟である。彼女は名札を一枚ずつ移した。薬は変えていないし、手術も増やしていない。",
+            "数え直しは朝光病棟から始めた。残ったのは八十人、そのうち七十二人が五年を超えて生きていた。生存率は九十パーセントで、元の八十二パーセントより高い。彼女は目をこすった。二十人が出ていき、残った誰も健康になったわけではないのに、この病棟はどうして良くなったのだろう。",
+            "次に長夜病棟を数えた。元の百人に移ってきた二十人を加えて百二十人。五年を超えて生きたのは、元の二十人に、移ってきた人々のうち十人を加えた三十人だった。三十を百二十で割ると二十五パーセントで、元の二十パーセントよりやはり高い。一方は八十二から九十へ、もう一方は二十から二十五へ、両方とも上がっていた。",
+            "阿蘅は移った二十人だけを別に計算した。五年を超えて生きたのは十人、生存率五十パーセント。これは朝光病棟に残った人々の九十パーセントより悪いので、彼らが出ていくと朝光病棟の平均は上がる。しかし長夜病棟の元々の入院者の二十パーセントよりは良いので、彼らが加わると長夜病棟の平均も上がる。同じ人々が、一方の病棟では足を引っ張り、もう一方では押し上げていたのだ。",
+            "最後に病院全体の合計を確認した。移動の前、五年を超えて生きたのは八十二人と二十人で、二百人中百二人。移動の後は七十二人と三十人で、やはり百二人。全体の生存率は前後とも五十一パーセントで、名札を移されたからといって一日でも長く生きた人は一人もいなかった。",
+            "阿蘅は年次報告書の見出し「両病棟とも全面的に改善」に線を引き、代わりにこう書いた。「名簿を移すことは、患者を治すことではない。各病棟の割合だけを見つめれば、分類し直したことを、蘇生と取り違えてしまう。」"
+          ],
+          "guess": {
+            "options": [
+              "ウィル・ロジャース現象",
+              "リードタイム・バイアス",
+              "レングス・バイアス"
+            ],
+            "answer": 0
+          },
+          "quiz": {
+            "question": "病院がより感度の高いスキャナーを導入した翌年、早期と進行期の両方で生存率が上がり、病院は治療の突破口だと発表した。まず確認すべきことは何か？",
+            "options": [
+              "生存率が最も上がった病期だけを取り上げて宣伝する",
+              "全患者の総生存率と、新しい機器によって病期分類の基準が変わっていないか",
+              "新しいスキャナーを返却して、数字を元に戻す"
+            ],
+            "answer": 1,
+            "explanation": "感度の高い機器は、予後が二つの群の中間にある患者を分類し直し、すべての病期の生存率を同時に押し上げることがある。本当の進歩かどうかは、総生存率を一貫した基準で比べなければ分からない。"
+          },
+          "reveal": {
+            "concept": "ウィル・ロジャース現象",
+            "field": "医学 · 臨床疫学",
+            "explanation": [
+              "この現象はウィル・ロジャース現象と呼ばれ、病期の移行（ステージ・マイグレーション）と深く関係している。1985年、アルヴァン・ファインスタイン、ダニエル・ソシン、キャロリン・ウェルズは『ニューイングランド医学雑誌』で肺がん患者を比較した。1977年に初めて治療を受けた群は、1953年から1964年に治療を受けた群より、すべてのTNM病期で六か月生存率が高かった。しかし新しい群は多くの新しい画像検査を受けており、それまで沈黙し、見つかっていなかった転移が明らかになったため、かつては予後の良い病期に入っていた多くの患者が、予後の悪い病期へ移されていた。名前は、アメリカのユーモア作家ウィル・ロジャースのものとされる冗談に由来する。オクラホマの人々がカリフォルニアへ移住すると、両州の平均知能が上がった、というものだ。",
+              "鍵は、移る人々の予後がどこに位置するかである。物語の数字で確かめよう。移動前、朝光病棟は82÷100＝82％、長夜病棟は20÷100＝20％だった。移った二十人の生存率は10÷20＝50％で、朝光病棟に残った人々の72÷80＝90％より悪く、長夜病棟の元々の入院者の20％より良い。移動後、朝光病棟は90％に、長夜病棟は30÷120＝25％に上がる。しかし病院全体では終始102÷200＝51％のままである。",
+              "だからといって、より良い画像検査に価値がないわけではない。患者の状態を正確に知ることは、その人に合った治療を選ぶ助けになる。問題は比較の仕方である。診断技術が「誰が早期で、誰が進行期か」を変えてしまえば、病期ごとの生存率は同じ物差しで測られたものではなくなる。ファインスタインらは、診断技術では変わらない症状による病期で分類すると、二つの時代の生存率は似ていたと報告した。すべての病期が改善したように見えたら、全患者の総生存率、人口全体の死亡率、そして病期分類の基準が一貫していたかを併せて確認すべきである。"
+            ],
+            "mapping": [
+              {
+                "from": "明るい検査灯が二十人の小さな影を照らし出す",
+                "to": "感度の高い画像検査が、これまで見逃されていた転移を見つける"
+              },
+              {
+                "from": "二十人が朝光病棟から長夜病棟へ移る",
+                "to": "病期の移行：患者が予後の良い病期から悪い病期へ分類し直される"
+              },
+              {
+                "from": "移った人々の生存率50％が、90％と20％の間にある",
+                "to": "移る人々の予後は、離れる群より悪く、加わる群より良い。これが両方の平均が同時に上がる条件である"
+              },
+              {
+                "from": "朝光病棟は82％から90％へ、長夜病棟は20％から25％へ上がる",
+                "to": "すべての病期で生存率が上がり、治療が全面的に進歩したように見える"
+              },
+              {
+                "from": "病院全体では常に百二人が五年を超えて生き、総生存率は51％",
+                "to": "どの患者の結末も変わらず、総生存率は不変。変わったのは分類だけである"
+              }
+            ],
+            "limits": [
+              "分かりやすくするため、寓話では阿蘅が同じ患者集団を分類し直している。実際の研究では通常、異なる時代の患者同士を比べるため、病期の移行以外にも治療内容、患者構成、受診のタイミングが同時に変わっている可能性があり、一つずつ確かめる必要がある。病期ごとの上昇がすべて見かけ倒しだと決めつけてはいけない。また、この現象には条件がある。移る人々の予後が二つの群の間になければ、両方の平均は同時に上がらない。最後に、総生存率が変わらないことは、今回の上昇が分類によるものだという意味であって、より正確な診断が個々の患者の役に立たないという意味ではない。"
+            ],
+            "takeaway": "中間の人々が群を移るだけで、すべての群の平均は良くなりうる。進歩を祝う前に、まず合計を見よう。",
+            "sources": [
+              {
+                "label": "Feinstein, Sosin & Wells (1985), “The Will Rogers Phenomenon: Stage Migration and New Diagnostic Techniques as a Source of Misleading Statistics for Survival in Cancer”, The New England Journal of Medicine",
+                "url": "https://pubmed.ncbi.nlm.nih.gov:443/4000199/"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
       "issue": 10,
       "date": "2026-12-22",
       "difficulty": "intro",
