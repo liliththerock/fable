@@ -1,6 +1,284 @@
 {
   "stories": [
     {
+      "issue": 12,
+      "date": "2026-12-24",
+      "difficulty": "intro",
+      "title": "哪一滴讓水變紅",
+      "subtitle": "一萬滴的賬",
+      "story": [
+        "青溪鎮的染坊裡，阿緋接了一件嫁衣的活。布商在合約上寫得明明白白：染缸裡的水一變紅，工錢加倍；若始終不紅，只付一半。阿緋怕布商事後賴賬，請了鎮上十位老人坐在缸邊作證，自己站在缸的另一側，命徒弟小滿把茜草汁一滴一滴往清水裡加。",
+        "起初缸裡只有清水，誰都說不紅。小滿滴下第一滴，水還是清的；滴下第二滴、第三滴，老人們搖搖頭：「跟剛才沒有分別。」阿緋在石板上劃一筆，小滿再滴一滴。整個上午，缸邊只聽見滴答聲，和老人們一遍又一遍的同一句話：「跟剛才沒有分別。」",
+        "滴到三千滴時，水面浮起淡淡的粉色。有人說這已經算紅，有人說這只是沾了點顏色。滴到五千滴，爭論更熱鬧：年輕的媳婦說這是紅，年長的婆婆說還差得遠。可是無論他們怎樣爭，每個人都同意一件事——剛落下的那一滴，單獨看，什麼也沒有改變。",
+        "小滿的手腕酸了，石板上的記號密密麻麻。滴到第九千九百九十九滴，缸裡已是一片濃烈的緋色，老人們早已改口，齊聲說紅。布商卻站起來，指著石板問：「合約說水一變紅工錢就加倍。請你指出來，究竟是哪一滴落下時，水由不紅變成了紅？」",
+        "阿緋答不上來。她從頭算起：零滴時不紅。若一滴之差永遠不能把不紅變成紅，那麼一滴時不紅，兩滴時不紅，一路推下去，一萬滴時也應該不紅。可缸裡的水明明紅得像晚霞，十位老人都看得見。",
+        "她又倒著算：第一萬滴落下後，水是紅的。若少一滴永遠不影響紅不紅，那麼九千九百九十九滴時也是紅的，九千九百九十八滴時也是紅的，一路退回去，連一滴都沒有的清水也該是紅的。可那缸清水，早上人人都看過。",
+        "最後阿緋把石板翻過來，在背面寫了一行字，遞給布商：「每一滴都小得看不見，一萬滴卻紅得誰都看得見。你若要我指出那一滴，我指不出；你若說因此從來沒有變紅，請你先看看這缸水。」布商看著缸裡的緋色，沉默了很久，還是付了雙倍工錢。"
+      ],
+      "reveal": {
+        "concept": "連鎖悖論",
+        "field": "哲學 · 語言哲學與邏輯",
+        "explanation": [
+          "這個論證叫連鎖悖論，英文 sorites 源自希臘文 soros，意思是「一堆」；它通常歸於公元前四世紀的麥加拉學派哲學家歐布里德。原版問的是一粒麥子算不算一堆、兩粒算不算，一路問下去；另一個版本問一根頭髮的人算不算禿頭。故事把麥粒換成染料滴，問的是同一個問題：「紅」這類詞有清楚的兩端——清水不紅、深緋是紅——中間卻有一段邊界地帶，沒有人能指出跨界的那一步。這種現象叫模糊性，「紅」「高」「老」「一堆」都是模糊謂詞。",
+          "把論證寫清楚：設 P(n) 表示「n 滴時水已夠紅」。我們有 P(0) 為假、P(10000) 為真。再加上一條看似無可反駁的容忍原則：少一滴或多一滴，不可能決定紅不紅，也就是對每個 n，若 P(n) 為假，則 P(n+1) 也為假。由 P(0) 為假，一步一步推下去，經過一萬步，就得到 P(10000) 為假——與親眼所見矛盾。整個序列有一萬零一個狀態、一萬次相鄰比較；每一步都像是安全的，連起來卻把人帶到荒謬的結論。既然前提看似都真、推理看似有效、結論卻明顯為假，哲學家必須放棄或修改其中至少一環。",
+          "回應大致分幾路。認知主義主張界線其實存在且精確，只是我們永遠無法知道它在哪一滴：確實有某一滴使 P 由假變真，只是那一步小得無法察覺。程度理論主張「紅」可以有程度，真值由 0 逐漸升到 1，每一滴只增加極微小的程度，因此沒有哪一步需要承擔全部跳躍。超級真值理論主張邊界地帶的說法既非確定為真、也非確定為假。無論採哪一路，實務上要執法或簽合約時，人們通常另行約定一個明確門檻，例如六千滴即算紅；那解決了做事的問題，卻沒有回答詞義本身的界線在哪裡。"
+        ],
+        "mapping": [
+          {
+            "from": "零滴時是清水，一萬滴時是深緋，十位老人都同意",
+            "to": "模糊謂詞的清楚兩端：一端確定不適用，另一端確定適用"
+          },
+          {
+            "from": "每一滴落下，老人們都說「跟剛才沒有分別」",
+            "to": "容忍原則：相鄰狀態只差極微小的一步，似乎不可能改變謂詞是否適用"
+          },
+          {
+            "from": "三千滴、五千滴時眾人爭論算不算紅",
+            "to": "邊界地帶：能熟練使用這個詞的人也會意見不一，說法既非明顯真也非明顯假"
+          },
+          {
+            "from": "由零滴一路推到一萬滴，得出水不紅的荒謬結論",
+            "to": "連鎖推理：把容忍原則重複一萬次，得到與清楚個案矛盾的結論"
+          },
+          {
+            "from": "布商要求指出變紅的那一滴，阿緋指不出",
+            "to": "界線問題：若界線精確存在，它落在哪一步、我們又如何知道；若不存在，兩端分別從何而來"
+          }
+        ],
+        "limits": [
+          "寓言用「看不出差別」來呈現容忍原則，但悖論的關鍵不只是知覺：即使儀器能精確量出每一滴帶來的濃度變化，「夠紅」這個詞的適用界線仍然模糊。反過來，有些詞天生精確，例如「恰好一萬滴」，對它就沒有連鎖論證。故事也把光線、觀察者等條件固定下來；真實的顏色判斷還受這些因素影響，但就算條件完全理想，模糊謂詞的界線問題依然存在。最後，約定門檻能解決合約與執法，卻不應被誤認為發現了詞義中原有的界線。"
+        ],
+        "takeaway": "一步小到看不見，不等於一萬步也沒有跨過界線；界線難找，不等於兩端沒有分別。",
+        "sources": [
+          {
+            "label": "Sorites Paradox, Stanford Encyclopedia of Philosophy",
+            "url": "https://plato.stanford.edu/Entries/sorites-paradox/"
+          }
+        ]
+      },
+      "i18n": {
+        "zh": {
+          "title": "哪一滴讓水變紅",
+          "subtitle": "一萬滴的賬",
+          "hook": "一萬滴染料能把一缸清水染成深紅，可若每一滴都小得看不出差別，紅究竟從哪一滴開始？",
+          "story": [
+            "青溪鎮的染坊裡，阿緋接了一件嫁衣的活。布商在合約上寫得明明白白：染缸裡的水一變紅，工錢加倍；若始終不紅，只付一半。阿緋怕布商事後賴賬，請了鎮上十位老人坐在缸邊作證，自己站在缸的另一側，命徒弟小滿把茜草汁一滴一滴往清水裡加。",
+            "起初缸裡只有清水，誰都說不紅。小滿滴下第一滴，水還是清的；滴下第二滴、第三滴，老人們搖搖頭：「跟剛才沒有分別。」阿緋在石板上劃一筆，小滿再滴一滴。整個上午，缸邊只聽見滴答聲，和老人們一遍又一遍的同一句話：「跟剛才沒有分別。」",
+            "滴到三千滴時，水面浮起淡淡的粉色。有人說這已經算紅，有人說這只是沾了點顏色。滴到五千滴，爭論更熱鬧：年輕的媳婦說這是紅，年長的婆婆說還差得遠。可是無論他們怎樣爭，每個人都同意一件事——剛落下的那一滴，單獨看，什麼也沒有改變。",
+            "小滿的手腕酸了，石板上的記號密密麻麻。滴到第九千九百九十九滴，缸裡已是一片濃烈的緋色，老人們早已改口，齊聲說紅。布商卻站起來，指著石板問：「合約說水一變紅工錢就加倍。請你指出來，究竟是哪一滴落下時，水由不紅變成了紅？」",
+            "阿緋答不上來。她從頭算起：零滴時不紅。若一滴之差永遠不能把不紅變成紅，那麼一滴時不紅，兩滴時不紅，一路推下去，一萬滴時也應該不紅。可缸裡的水明明紅得像晚霞，十位老人都看得見。",
+            "她又倒著算：第一萬滴落下後，水是紅的。若少一滴永遠不影響紅不紅，那麼九千九百九十九滴時也是紅的，九千九百九十八滴時也是紅的，一路退回去，連一滴都沒有的清水也該是紅的。可那缸清水，早上人人都看過。",
+            "最後阿緋把石板翻過來，在背面寫了一行字，遞給布商：「每一滴都小得看不見，一萬滴卻紅得誰都看得見。你若要我指出那一滴，我指不出；你若說因此從來沒有變紅，請你先看看這缸水。」布商看著缸裡的緋色，沉默了很久，還是付了雙倍工錢。"
+          ],
+          "guess": {
+            "options": [
+              "說謊者悖論",
+              "連鎖悖論",
+              "特修斯之船"
+            ],
+            "answer": 1
+          },
+          "quiz": {
+            "question": "一座城市的條例禁止店鋪掛「過高」的招牌，卻沒寫明多高才算過高；店主每週把招牌升高一厘米，說一厘米不可能讓招牌由不過高變成過高。執法上最合理的做法是什麼？",
+            "options": [
+              "接受店主的說法，一厘米永遠不算數，所以招牌升多高都可以",
+              "公開訂明一個執法界線，例如高於三米即屬過高，並承認這是為了執法而定的約定",
+              "派專家找出「過高」這個詞本身藏著的那一厘米，精確到毫米"
+            ],
+            "answer": 1,
+            "explanation": "「過高」是邊界模糊的詞，單靠詞義找不出唯一的一厘米；為了公平執法，可以公開約定一個明確界線，但要承認那是約定，不是從詞裡發現的天然界線。"
+          },
+          "reveal": {
+            "concept": "連鎖悖論",
+            "field": "哲學 · 語言哲學與邏輯",
+            "explanation": [
+              "這個論證叫連鎖悖論，英文 sorites 源自希臘文 soros，意思是「一堆」；它通常歸於公元前四世紀的麥加拉學派哲學家歐布里德。原版問的是一粒麥子算不算一堆、兩粒算不算，一路問下去；另一個版本問一根頭髮的人算不算禿頭。故事把麥粒換成染料滴，問的是同一個問題：「紅」這類詞有清楚的兩端——清水不紅、深緋是紅——中間卻有一段邊界地帶，沒有人能指出跨界的那一步。這種現象叫模糊性，「紅」「高」「老」「一堆」都是模糊謂詞。",
+              "把論證寫清楚：設 P(n) 表示「n 滴時水已夠紅」。我們有 P(0) 為假、P(10000) 為真。再加上一條看似無可反駁的容忍原則：少一滴或多一滴，不可能決定紅不紅，也就是對每個 n，若 P(n) 為假，則 P(n+1) 也為假。由 P(0) 為假，一步一步推下去，經過一萬步，就得到 P(10000) 為假——與親眼所見矛盾。整個序列有一萬零一個狀態、一萬次相鄰比較；每一步都像是安全的，連起來卻把人帶到荒謬的結論。既然前提看似都真、推理看似有效、結論卻明顯為假，哲學家必須放棄或修改其中至少一環。",
+              "回應大致分幾路。認知主義主張界線其實存在且精確，只是我們永遠無法知道它在哪一滴：確實有某一滴使 P 由假變真，只是那一步小得無法察覺。程度理論主張「紅」可以有程度，真值由 0 逐漸升到 1，每一滴只增加極微小的程度，因此沒有哪一步需要承擔全部跳躍。超級真值理論主張邊界地帶的說法既非確定為真、也非確定為假。無論採哪一路，實務上要執法或簽合約時，人們通常另行約定一個明確門檻，例如六千滴即算紅；那解決了做事的問題，卻沒有回答詞義本身的界線在哪裡。"
+            ],
+            "mapping": [
+              {
+                "from": "零滴時是清水，一萬滴時是深緋，十位老人都同意",
+                "to": "模糊謂詞的清楚兩端：一端確定不適用，另一端確定適用"
+              },
+              {
+                "from": "每一滴落下，老人們都說「跟剛才沒有分別」",
+                "to": "容忍原則：相鄰狀態只差極微小的一步，似乎不可能改變謂詞是否適用"
+              },
+              {
+                "from": "三千滴、五千滴時眾人爭論算不算紅",
+                "to": "邊界地帶：能熟練使用這個詞的人也會意見不一，說法既非明顯真也非明顯假"
+              },
+              {
+                "from": "由零滴一路推到一萬滴，得出水不紅的荒謬結論",
+                "to": "連鎖推理：把容忍原則重複一萬次，得到與清楚個案矛盾的結論"
+              },
+              {
+                "from": "布商要求指出變紅的那一滴，阿緋指不出",
+                "to": "界線問題：若界線精確存在，它落在哪一步、我們又如何知道；若不存在，兩端分別從何而來"
+              }
+            ],
+            "limits": [
+              "寓言用「看不出差別」來呈現容忍原則，但悖論的關鍵不只是知覺：即使儀器能精確量出每一滴帶來的濃度變化，「夠紅」這個詞的適用界線仍然模糊。反過來，有些詞天生精確，例如「恰好一萬滴」，對它就沒有連鎖論證。故事也把光線、觀察者等條件固定下來；真實的顏色判斷還受這些因素影響，但就算條件完全理想，模糊謂詞的界線問題依然存在。最後，約定門檻能解決合約與執法，卻不應被誤認為發現了詞義中原有的界線。"
+            ],
+            "takeaway": "一步小到看不見，不等於一萬步也沒有跨過界線；界線難找，不等於兩端沒有分別。",
+            "sources": [
+              {
+                "label": "Sorites Paradox, Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/Entries/sorites-paradox/"
+              }
+            ]
+          }
+        },
+        "en": {
+          "title": "Which Drop Made the Water Red",
+          "subtitle": "An account of ten thousand drops",
+          "hook": "Ten thousand drops can turn a vat of clear water deep red — but if each drop is too small to make a visible difference, which drop started the red?",
+          "story": [
+            "In the dyehouse at Qingxi, A-Fei had taken on a wedding dress. The cloth merchant's contract was plain: once the water in the vat turned red, her pay would double; if it never turned red, she would get only half. Afraid the merchant would wriggle out of it later, she seated ten elders of the town beside the vat as witnesses, stood on the other side, and told her apprentice Xiaoman to add madder juice to the clear water one drop at a time.",
+            "At first the vat held only clear water, and everyone agreed it was not red. Xiaoman let fall the first drop; the water stayed clear. The second and third drops fell, and the elders shook their heads: \"No different from just now.\" A-Fei made a mark on a slate, and Xiaoman added another drop. All morning the dyehouse heard only the dripping, and the elders repeating the same sentence: \"No different from just now.\"",
+            "At three thousand drops a faint pink floated on the surface. Some said that already counted as red; others said it was merely tinged. At five thousand drops the argument grew lively: the young wives called it red, the older women said it had a long way to go. Yet however they argued, everyone agreed on one thing — the drop that had just fallen, taken alone, had changed nothing.",
+            "Xiaoman's wrist ached, and the slate was dense with marks. At the nine thousand nine hundred and ninety-ninth drop the vat was a fierce crimson, and the elders had long since changed their tune, calling it red in one voice. But the merchant stood up, pointed at the slate, and asked: \"The contract says your pay doubles once the water turns red. Show me: at which drop did it change from not red to red?\"",
+            "A-Fei could not answer. She reckoned from the start: at zero drops, not red. If a single drop can never turn not-red into red, then at one drop it is not red, at two drops it is not red, and so on down the line, until at ten thousand drops it should still not be red. Yet the water in the vat was as red as sunset, and all ten elders could see it.",
+            "Then she reckoned backwards: after the ten thousandth drop, the water is red. If one drop less never affects whether it is red, then at nine thousand nine hundred and ninety-nine drops it is red, at nine thousand nine hundred and ninety-eight it is red, and so back and back, until even clear water with no drops at all should be red. But that clear water, everyone had seen it that morning.",
+            "At last A-Fei turned the slate over, wrote a line on the back, and handed it to the merchant: \"Each drop is too small to see, yet ten thousand drops are red for all to see. If you ask me to point to that one drop, I cannot; if you say the water therefore never turned red, look at the vat first.\" The merchant gazed at the crimson for a long while, and paid double after all."
+          ],
+          "guess": {
+            "options": [
+              "The liar paradox",
+              "The sorites paradox",
+              "The ship of Theseus"
+            ],
+            "answer": 1
+          },
+          "quiz": {
+            "question": "A city ordinance forbids shop signs that are \"too high\" without saying how high that is. A shopkeeper raises his sign one centimetre a week, arguing that one centimetre can never turn a sign from not-too-high into too-high. What is the most reasonable approach to enforcement?",
+            "options": [
+              "Accept his argument: one centimetre never counts, so the sign may rise as high as he likes",
+              "Publicly stipulate a clear enforcement line, such as above three metres, while admitting it is a convention adopted for enforcement",
+              "Send experts to find the exact centimetre hidden inside the word \"too high\", precise to the millimetre"
+            ],
+            "answer": 1,
+            "explanation": "\"Too high\" has a fuzzy boundary, and no single centimetre can be extracted from the word's meaning alone; fair enforcement can stipulate an explicit line, as long as it is acknowledged as a convention rather than a natural boundary discovered in the word."
+          },
+          "reveal": {
+            "concept": "Sorites Paradox",
+            "field": "Philosophy · Philosophy of Language and Logic",
+            "explanation": [
+              "The argument is the sorites paradox. Sorites comes from the Greek soros, meaning a heap, and the puzzle is usually credited to Eubulides, a Megarian philosopher of the fourth century BC. The original asked whether one grain of wheat makes a heap, then two, and so on; a companion version asked whether a man with one hair is bald. The story swaps grains for drops of dye and asks the same question. Words like \"red\" have clear ends — clear water is not red, deep crimson is — with a borderline region between, where no one can point to the step that crosses the line. This phenomenon is vagueness, and \"red\", \"tall\", \"old\" and \"heap\" are vague predicates.",
+              "Stated precisely: let P(n) mean \"at n drops the water is red enough\". We have P(0) false and P(10000) true. Add the seemingly undeniable tolerance principle: one drop more or less cannot settle whether it is red — for every n, if P(n) is false then P(n+1) is false too. Starting from P(0) and applying that step ten thousand times yields P(10000) false, contradicting what everyone can see. The series has 10,001 states and 10,000 neighbouring comparisons; each step looks safe, yet chained together they deliver an absurd conclusion. Since the premises look true, the reasoning looks valid, and the conclusion is plainly false, philosophers must give up or revise at least one part of the package.",
+              "Responses take several routes. Epistemicism holds that the boundary is sharp but unknowable: some particular drop really does flip P from false to true, only the step is too small for us to detect. Degree theories let \"red\" come in degrees, with truth rising gradually from 0 to 1, so no single drop has to carry the whole jump. Supervaluationism holds that borderline claims are neither determinately true nor determinately false. Whichever route one takes, contracts and enforcement usually stipulate an explicit threshold — say, six thousand drops counts as red. That settles what to do, without answering where the word's own boundary lies."
+            ],
+            "mapping": [
+              {
+                "from": "At zero drops the water is clear and at ten thousand it is deep crimson, as all ten elders agree",
+                "to": "The clear ends of a vague predicate: one end where it definitely does not apply, one where it definitely does"
+              },
+              {
+                "from": "At each drop the elders say \"no different from just now\"",
+                "to": "The tolerance principle: neighbouring states differ so slightly that the predicate's application seemingly cannot change"
+              },
+              {
+                "from": "At three and five thousand drops the onlookers argue over whether it counts as red",
+                "to": "The borderline region, where competent speakers disagree and claims are neither clearly true nor clearly false"
+              },
+              {
+                "from": "Reasoning from zero drops to ten thousand concludes the water is not red",
+                "to": "Sorites reasoning: applying tolerance ten thousand times reaches a conclusion contradicting a clear case"
+              },
+              {
+                "from": "The merchant demands the drop that made it red, and A-Fei cannot point to it",
+                "to": "The boundary problem: if a sharp boundary exists, where does it fall and how could we know; if none exists, whence the difference between the ends"
+              }
+            ],
+            "limits": [
+              "The fable presents tolerance through what the eye cannot see, but the paradox is not only about perception: even if instruments measured the concentration change from every drop exactly, the boundary of \"red enough\" would remain fuzzy. Conversely, some predicates are precise by design, such as \"exactly ten thousand drops\", and no sorites argument gets going for them. The story also holds lighting and observers fixed; real colour judgements depend on those too, yet the boundary problem for vague predicates persists even under ideal conditions. Finally, a stipulated threshold settles contracts and enforcement, but should not be mistaken for a boundary discovered inside the word's meaning."
+            ],
+            "takeaway": "A step too small to see does not mean ten thousand steps cross no line; a boundary hard to find does not mean the two ends are the same.",
+            "sources": [
+              {
+                "label": "Sorites Paradox, Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/Entries/sorites-paradox/"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "title": "どの一滴で水は赤くなったのか",
+          "subtitle": "一万滴の勘定",
+          "hook": "一万滴の染料は桶の清水を深紅に変えられる。だが一滴ごとに目に見える違いがないなら、赤はどの一滴から始まったのか。",
+          "story": [
+            "青溪の町の染物屋で、阿緋（アーフェイ）は嫁衣装の仕事を受けた。布商人の契約書にははっきり書かれていた。染め桶の水が赤くなれば工賃は倍、最後まで赤くならなければ半分だけ。阿緋は後で言い逃れされないよう、町の長老十人を桶のそばに証人として座らせ、自分は反対側に立ち、弟子の小満に茜の汁を清水へ一滴ずつ加えるよう命じた。",
+            "初め桶にあるのは清水だけで、誰もが赤くないと言った。小満が一滴落としても水は澄んだまま。二滴目、三滴目でも長老たちは首を振った。「今と変わらん」。阿緋が石板に印を一つ付け、小満がもう一滴落とす。午前中ずっと、染物屋に聞こえるのは滴る音と、長老たちの同じ言葉の繰り返しだった。「今と変わらん」。",
+            "三千滴になると、水面に薄い桃色が浮かんだ。もう赤だと言う者もいれば、色が付いただけだと言う者もいた。五千滴では議論がにぎやかになった。若い嫁たちは赤だと言い、年配の女たちはまだまだだと言った。けれども、どれだけ言い争っても、全員が同意することが一つあった。たった今落ちたその一滴は、それだけでは何も変えていない、ということだ。",
+            "小満の手首は痛み、石板は印で埋まった。九千九百九十九滴目には桶の中は烈しい緋色となり、長老たちはとっくに意見を変えて、口をそろえて赤いと言った。ところが布商人が立ち上がり、石板を指して尋ねた。「契約では、水が赤くなれば工賃は倍だ。示してくれ。いったい何滴目で、水は赤くないものから赤いものに変わったのか」。",
+            "阿緋は答えられなかった。最初から数えてみる。零滴では赤くない。一滴の差が決して赤くないものを赤くできないなら、一滴でも赤くなく、二滴でも赤くなく、そのまま進めば一万滴でも赤くないはずだ。けれども桶の水は夕焼けのように赤く、十人の長老全員に見えていた。",
+            "次に逆向きに数えた。一万滴目が落ちた後、水は赤い。一滴少ないことが赤いかどうかを決して左右しないなら、九千九百九十九滴でも赤く、九千九百九十八滴でも赤く、そのまま戻れば、一滴も入っていない清水さえ赤いはずだ。けれどもその清水は、朝に全員が見ていた。",
+            "最後に阿緋は石板を裏返し、裏に一行書いて布商人に渡した。「一滴ずつは小さくて見えないのに、一万滴は誰の目にも赤い。その一滴を指せと言われても指せない。だから一度も赤くなっていないと言うなら、まずこの桶を見てほしい」。布商人は緋色を長いこと見つめ、結局、倍の工賃を払った。"
+          ],
+          "guess": {
+            "options": [
+              "嘘つきのパラドックス",
+              "ソリテス・パラドックス",
+              "テセウスの船"
+            ],
+            "answer": 1
+          },
+          "quiz": {
+            "question": "ある市の条例は「高すぎる」看板を禁じているが、どれほど高いと高すぎるのかは書かれていない。店主は毎週看板を一センチずつ上げ、一センチで高すぎない看板が高すぎる看板に変わるはずがないと主張する。執行として最も合理的なのはどれか。",
+            "options": [
+              "店主の主張を受け入れる。一センチは決して数に入らないので、看板はいくら高くてもよい",
+              "三メートルを超えたら高すぎるとするなど、執行の線を公に定め、それが執行のための約束事であることを認める",
+              "専門家を送り、「高すぎる」という言葉自体に隠れたその一センチをミリ単位で見つける"
+            ],
+            "answer": 1,
+            "explanation": "「高すぎる」は境界の曖昧な言葉で、意味だけからは唯一の一センチを取り出せない。公正な執行のためには明確な線を約束として定めることができ、ただしそれを言葉の中に発見された自然な境界と混同してはならない。"
+          },
+          "reveal": {
+            "concept": "ソリテス・パラドックス",
+            "field": "哲学 · 言語哲学と論理学",
+            "explanation": [
+              "この論証はソリテス・パラドックスと呼ばれる。ソリテスはギリシャ語の soros、すなわち「山」や「堆積」に由来し、通常は紀元前四世紀のメガラ派の哲学者エウブリデスに帰される。元の問いは、小麦一粒は山か、二粒はどうか、と続けていくもので、対になる版では髪一本の人は禿げているかを問う。物語は小麦の粒を染料の滴に置き換え、同じ問いを立てている。「赤い」のような言葉には明確な両端がある。清水は赤くなく、深い緋色は赤い。その間には境界地帯があり、線を越えた一歩を誰も指せない。この現象が曖昧性であり、「赤い」「高い」「老いた」「山」は曖昧な述語である。",
+              "正確に述べる。P(n) を「n 滴の時点で水は十分に赤い」とする。P(0) は偽、P(10000) は真である。ここに、疑いようのないように見える寛容の原則を加える。一滴多いか少ないかで赤いかどうかは決まらない。すなわち、どの n についても、P(n) が偽なら P(n+1) も偽である。P(0) からこの一歩を一万回適用すると P(10000) は偽となり、誰の目にも明らかな事実と矛盾する。系列には一万一の状態と一万回の隣同士の比較がある。一歩一歩は安全に見えるのに、つなげると不合理な結論に至る。前提は真に見え、推論は妥当に見え、結論は明らかに偽である以上、哲学者は少なくともどれか一つを捨てるか修正しなければならない。",
+              "応答はいくつかの道に分かれる。認識主義は、境界は鋭いが知ることができないと主張する。実際にある一滴が P を偽から真へ変えるのだが、その一歩は小さすぎて検出できない。程度理論は「赤い」に程度を認め、真理値が 0 から 1 へ徐々に上がるとするので、どの一滴も跳躍の全部を担う必要がない。超付値主義は、境界地帯の主張は確定的に真でも確定的に偽でもないとする。どの道を取るにせよ、契約や執行では通常、六千滴で赤いとするような明確な閾値を別に約束する。それで何をすべきかは決まるが、言葉自体の境界がどこにあるかには答えていない。"
+            ],
+            "mapping": [
+              {
+                "from": "零滴では清水、一万滴では深い緋色で、十人の長老が同意する",
+                "to": "曖昧な述語の明確な両端。一端では確かに当てはまらず、他端では確かに当てはまる"
+              },
+              {
+                "from": "一滴ごとに長老たちが「今と変わらん」と言う",
+                "to": "寛容の原則。隣り合う状態の差はごくわずかで、述語が当てはまるかどうかは変わらないように見える"
+              },
+              {
+                "from": "三千滴と五千滴で、赤いと言えるか見物人が言い争う",
+                "to": "境界地帯。言葉を自在に使う人々の間でも意見が分かれ、主張は明らかに真でも明らかに偽でもない"
+              },
+              {
+                "from": "零滴から一万滴まで推論すると、水は赤くないという結論になる",
+                "to": "ソリテス推論。寛容の原則を一万回適用し、明確な事例と矛盾する結論に至る"
+              },
+              {
+                "from": "布商人が赤くした一滴を示せと求め、阿緋は指せない",
+                "to": "境界の問題。鋭い境界があるならどこにあり、どう知りうるのか。ないなら、両端の違いはどこから来るのか"
+              }
+            ],
+            "limits": [
+              "寓話は寛容の原則を目に見えないことで表しているが、パラドックスは知覚だけの問題ではない。器具で一滴ごとの濃度変化を正確に測れても、「十分に赤い」の境界は曖昧なままである。逆に、「ちょうど一万滴」のように初めから正確な述語には、ソリテス論証は成り立たない。物語は光や観察者の条件も固定している。実際の色の判断はそれらにも左右されるが、条件が理想的でも曖昧な述語の境界問題は残る。最後に、閾値を約束することは契約や執行を解決するが、言葉の意味の中に発見された境界と取り違えてはならない。"
+            ],
+            "takeaway": "一歩が小さくて見えないことは、一万歩が線を越えていないことを意味しない。境界が見つけにくいことは、両端が同じであることを意味しない。",
+            "sources": [
+              {
+                "label": "Sorites Paradox, Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/Entries/sorites-paradox/"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
       "issue": 11,
       "date": "2026-12-23",
       "difficulty": "intro",
