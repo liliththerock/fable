@@ -1,6 +1,300 @@
 {
   "stories": [
     {
+      "issue": 13,
+      "date": "2026-12-25",
+      "difficulty": "intro",
+      "title": "趕走守門人之後",
+      "subtitle": "十五種鄰居的賬",
+      "story": [
+        "潮汐鎮外有一面八米長的礁石牆，退潮時露在陽光下。漁女阿潮從小在牆邊數鄰居：貽貝、藤壺、笠螺、石鱉、海葵、海綿，還有幾種海藻，連那隻紫色五臂的守門人算在內，一共十五種。守門人走得很慢，數量也不多，卻專吃貽貝；它把殼撬開，將胃翻進去慢慢消化，一頓能吃掉好幾隻。",
+        "牆上的位置就那麼多，誰佔住岩石，誰就能活。貽貝是其中最強的一家：長得快、黏得牢，還會一層疊一層往外擴。藤壺和海藻需要裸露的石面，笠螺需要能爬過的空地；若沒有誰攔著，貽貝遲早把整面牆鋪滿。守門人每吃掉一片貽貝，牆上就空出一小塊，別的鄰居便趁機在那裡安家。",
+        "鎮上的人卻只看見守門人在吃他們能賣錢的貽貝。有一年貽貝價錢好，眾人商量：「把這吃貨趕走，貽貝多了，其他鄰居也不必再被它嚇著，豈不是大家都好？」阿潮勸不住，只求留下一面相鄰的牆不要動，好作對照。於是人們把八米牆上的守門人一隻隻搬到深水裡，往後每月回來檢查，見一隻搬一隻。",
+        "起初事情正如眾人所料。貽貝一季比一季厚，採下來能裝滿好幾籃，鎮上人人稱讚趕得對。可是第二年，阿潮發現藤壺的白殼少了，海藻只剩邊緣幾叢，笠螺爬過的地方全是貽貝殼。貽貝不再被吃，便把空位一塊塊填滿；它不吃任何鄰居，只是讓鄰居無處落腳。",
+        "三年後，阿潮帶著石板來重新數。沒有動過的那面牆，仍然是十五種，貽貝、藤壺、海藻各佔一塊，守門人慢吞吞地巡邏。趕走守門人的那面牆，只剩下八種，整面幾乎被一層貽貝毯蓋住。少掉的七種裡，只有一種是被人們親手搬走的守門人；其餘六種，是被貽貝擠走的。",
+        "阿潮把兩塊石板並排放在眾人面前，說：「我們以為守門人站在所有鄰居的對面，其實它只站在最強那一家的對面。它吃掉的不是大家的份額，而是那一家獨佔整面牆的機會。沒有它，牆上不是少了一個吃貨，而是多了一個誰也攔不住的主人。」",
+        "後來鎮上把幾隻守門人請了回來。牠們照樣吃貽貝，貽貝照樣罵牠們是吃貨；可是貽貝毯上重新出現一塊塊空地，藤壺和海藻又慢慢爬了回來。阿潮在石板背面寫道：趕走一個吃鄰居的，鄰居反而更少——因為它吃的，正是那個會把所有鄰居擠走的。"
+      ],
+      "reveal": {
+        "concept": "關鍵種",
+        "field": "生態學 · 群落生態學",
+        "explanation": [
+          "這個概念叫關鍵種，由生態學家羅伯特·潘恩（Robert T. Paine）提出。1963 年起，他在美國華盛頓州外海的穆考灣（Mukkaw Bay）做了一個簡單而大膽的實驗：把一段礁石上的赭色海星（Pisaster ochraceus）反覆移走，相鄰的對照區則不動。海星主要吃加州貽貝。結果三年內，移走海星的岩面上，大型生物的物種數由 15 種降到 8 種，貽貝幾乎鋪滿整個岩面。潘恩 1966 年發表這項研究，1969 年借用拱門頂端那塊楔形石頭的名字，稱這類物種為關鍵種：抽掉那一塊石頭，整座拱門就會垮。",
+          "關鍵種的定義不在於「重要」，而在於不成比例：它對群落結構的影響，遠大於它的數量或生物量所能預期的程度。海星在岩面上並不佔多數，卻專門壓制競爭力最強的貽貝；貽貝一旦不受控制，就會獨佔岩石這個有限資源，把藤壺、笠螺、海藻等競爭較弱的物種擠走。故事裡的賬正是原實驗的賬：15 種變 8 種，少了 7 種，約佔原來物種數的 47%（7 ÷ 15 ≈ 0.47）；而被移走的，只是一種數量不多的捕食者。這與優勢種不同——優勢種影響大，是因為它本身就佔了大部分空間或生物量，影響與份量相稱；關鍵種的影響則遠超它的份量。",
+          "後來這個概念被擴展到海獺（吃海膽，保護海帶林）、某些傳粉者、築壩的河狸等身上，機制也不限於捕食。但生態學家同時提醒：關鍵種不是一個物種永遠貼著的標籤，而要看它在某個群落、某種條件下實際造成的影響；判定通常需要移走實驗或自然實驗的證據，不能只憑「看起來很重要」。"
+        ],
+        "mapping": [
+          {
+            "from": "紫色五臂的守門人數量不多、走得慢，卻專吃貽貝",
+            "to": "關鍵種：數量或生物量不大，影響卻不成比例地大；赭色海星主要捕食貽貝"
+          },
+          {
+            "from": "貽貝長得快、黏得牢，能一層疊一層鋪滿整面牆",
+            "to": "競爭優勢種：若不受壓制，會獨佔有限資源（岩石表面），排擠其他物種"
+          },
+          {
+            "from": "守門人吃出一塊塊空地，藤壺、海藻趁機安家",
+            "to": "捕食者壓制優勢競爭者，為弱勢競爭者保留空間，維持物種多樣性"
+          },
+          {
+            "from": "趕走守門人後，物種由十五種降到八種，整面牆變成貽貝毯",
+            "to": "潘恩的移走實驗：物種數 15 → 8，貽貝近乎單一優勢；對照區保持不變"
+          },
+          {
+            "from": "阿潮留下一面相鄰的牆不動，好作對照",
+            "to": "實驗對照：只有與未處理的對照區比較，才能把變化歸因於移走海星"
+          }
+        ],
+        "limits": [
+          "寓言把食物網簡化成「一個捕食者、一個最強競爭者、其餘鄰居」，真實群落裡的相互作用多得多，同一物種在不同地點、不同年份的影響可以差很遠——赭色海星在浪大暴露的岩岸影響強烈，在平靜水域就弱得多。另一個邊界是「數什麼」：2016 年有研究重新檢視潘恩的實驗，指出貽貝床本身是三維棲地，住著三百多種小型伴生物種；若把這些也算進去，移走海星後某些尺度上的多樣性反而上升。所以關鍵種說的是某個物種對群落結構的不成比例影響，不是一句「有它多樣性必然更高」的口號；故事裡把守門人請回來、鄰居很快回來的結局也比現實順利，真實的恢復往往更慢，甚至不會回到原狀。"
+        ],
+        "takeaway": "數量少不等於影響小：有些成員的作用，是不讓最強的那一個佔滿所有位置。",
+        "sources": [
+          {
+            "label": "Paine, R. T. (1966). Food Web Complexity and Species Diversity. The American Naturalist",
+            "url": "http://www.jstor.org/stable/2459379"
+          },
+          {
+            "label": "Lafferty & Suchanek (2016). Revisiting Paine's 1966 Sea Star Removal Experiment. The American Naturalist (PubMed)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/27622872/"
+          }
+        ]
+      },
+      "i18n": {
+        "zh": {
+          "title": "趕走守門人之後",
+          "subtitle": "十五種鄰居的賬",
+          "hook": "趕走一個專吃鄰居的守門人，鄰居不但沒有變多，反而少了將近一半——為什麼？",
+          "story": [
+            "潮汐鎮外有一面八米長的礁石牆，退潮時露在陽光下。漁女阿潮從小在牆邊數鄰居：貽貝、藤壺、笠螺、石鱉、海葵、海綿，還有幾種海藻，連那隻紫色五臂的守門人算在內，一共十五種。守門人走得很慢，數量也不多，卻專吃貽貝；它把殼撬開，將胃翻進去慢慢消化，一頓能吃掉好幾隻。",
+            "牆上的位置就那麼多，誰佔住岩石，誰就能活。貽貝是其中最強的一家：長得快、黏得牢，還會一層疊一層往外擴。藤壺和海藻需要裸露的石面，笠螺需要能爬過的空地；若沒有誰攔著，貽貝遲早把整面牆鋪滿。守門人每吃掉一片貽貝，牆上就空出一小塊，別的鄰居便趁機在那裡安家。",
+            "鎮上的人卻只看見守門人在吃他們能賣錢的貽貝。有一年貽貝價錢好，眾人商量：「把這吃貨趕走，貽貝多了，其他鄰居也不必再被它嚇著，豈不是大家都好？」阿潮勸不住，只求留下一面相鄰的牆不要動，好作對照。於是人們把八米牆上的守門人一隻隻搬到深水裡，往後每月回來檢查，見一隻搬一隻。",
+            "起初事情正如眾人所料。貽貝一季比一季厚，採下來能裝滿好幾籃，鎮上人人稱讚趕得對。可是第二年，阿潮發現藤壺的白殼少了，海藻只剩邊緣幾叢，笠螺爬過的地方全是貽貝殼。貽貝不再被吃，便把空位一塊塊填滿；它不吃任何鄰居，只是讓鄰居無處落腳。",
+            "三年後，阿潮帶著石板來重新數。沒有動過的那面牆，仍然是十五種，貽貝、藤壺、海藻各佔一塊，守門人慢吞吞地巡邏。趕走守門人的那面牆，只剩下八種，整面幾乎被一層貽貝毯蓋住。少掉的七種裡，只有一種是被人們親手搬走的守門人；其餘六種，是被貽貝擠走的。",
+            "阿潮把兩塊石板並排放在眾人面前，說：「我們以為守門人站在所有鄰居的對面，其實它只站在最強那一家的對面。它吃掉的不是大家的份額，而是那一家獨佔整面牆的機會。沒有它，牆上不是少了一個吃貨，而是多了一個誰也攔不住的主人。」",
+            "後來鎮上把幾隻守門人請了回來。牠們照樣吃貽貝，貽貝照樣罵牠們是吃貨；可是貽貝毯上重新出現一塊塊空地，藤壺和海藻又慢慢爬了回來。阿潮在石板背面寫道：趕走一個吃鄰居的，鄰居反而更少——因為它吃的，正是那個會把所有鄰居擠走的。"
+          ],
+          "guess": {
+            "options": [
+              "指示種",
+              "優勢種",
+              "關鍵種"
+            ],
+            "answer": 2
+          },
+          "quiz": {
+            "question": "一座保護區把數量不多的狼全部移走後，鹿群暴增，啃光了幼樹，靠幼樹棲息的鳥類也跟著減少。這最能說明什麼？",
+            "options": [
+              "狼是保護區裡數量最多的物種，所以影響最大",
+              "狼的影響遠大於它的數量：它壓制鹿群，反而為其他物種留下了空間",
+              "只要移走捕食者，物種多樣性必然上升"
+            ],
+            "answer": 1,
+            "explanation": "狼數量不多，卻透過壓制鹿群間接保護了幼樹和鳥類，影響與數量不成比例，這正是關鍵種的特徵；移走捕食者反而可能讓被壓制的物種獨佔資源、降低多樣性。"
+          },
+          "reveal": {
+            "concept": "關鍵種",
+            "field": "生態學 · 群落生態學",
+            "explanation": [
+              "這個概念叫關鍵種，由生態學家羅伯特·潘恩（Robert T. Paine）提出。1963 年起，他在美國華盛頓州外海的穆考灣（Mukkaw Bay）做了一個簡單而大膽的實驗：把一段礁石上的赭色海星（Pisaster ochraceus）反覆移走，相鄰的對照區則不動。海星主要吃加州貽貝。結果三年內，移走海星的岩面上，大型生物的物種數由 15 種降到 8 種，貽貝幾乎鋪滿整個岩面。潘恩 1966 年發表這項研究，1969 年借用拱門頂端那塊楔形石頭的名字，稱這類物種為關鍵種：抽掉那一塊石頭，整座拱門就會垮。",
+              "關鍵種的定義不在於「重要」，而在於不成比例：它對群落結構的影響，遠大於它的數量或生物量所能預期的程度。海星在岩面上並不佔多數，卻專門壓制競爭力最強的貽貝；貽貝一旦不受控制，就會獨佔岩石這個有限資源，把藤壺、笠螺、海藻等競爭較弱的物種擠走。故事裡的賬正是原實驗的賬：15 種變 8 種，少了 7 種，約佔原來物種數的 47%（7 ÷ 15 ≈ 0.47）；而被移走的，只是一種數量不多的捕食者。這與優勢種不同——優勢種影響大，是因為它本身就佔了大部分空間或生物量，影響與份量相稱；關鍵種的影響則遠超它的份量。",
+              "後來這個概念被擴展到海獺（吃海膽，保護海帶林）、某些傳粉者、築壩的河狸等身上，機制也不限於捕食。但生態學家同時提醒：關鍵種不是一個物種永遠貼著的標籤，而要看它在某個群落、某種條件下實際造成的影響；判定通常需要移走實驗或自然實驗的證據，不能只憑「看起來很重要」。"
+            ],
+            "mapping": [
+              {
+                "from": "紫色五臂的守門人數量不多、走得慢，卻專吃貽貝",
+                "to": "關鍵種：數量或生物量不大，影響卻不成比例地大；赭色海星主要捕食貽貝"
+              },
+              {
+                "from": "貽貝長得快、黏得牢，能一層疊一層鋪滿整面牆",
+                "to": "競爭優勢種：若不受壓制，會獨佔有限資源（岩石表面），排擠其他物種"
+              },
+              {
+                "from": "守門人吃出一塊塊空地，藤壺、海藻趁機安家",
+                "to": "捕食者壓制優勢競爭者，為弱勢競爭者保留空間，維持物種多樣性"
+              },
+              {
+                "from": "趕走守門人後，物種由十五種降到八種，整面牆變成貽貝毯",
+                "to": "潘恩的移走實驗：物種數 15 → 8，貽貝近乎單一優勢；對照區保持不變"
+              },
+              {
+                "from": "阿潮留下一面相鄰的牆不動，好作對照",
+                "to": "實驗對照：只有與未處理的對照區比較，才能把變化歸因於移走海星"
+              }
+            ],
+            "limits": [
+              "寓言把食物網簡化成「一個捕食者、一個最強競爭者、其餘鄰居」，真實群落裡的相互作用多得多，同一物種在不同地點、不同年份的影響可以差很遠——赭色海星在浪大暴露的岩岸影響強烈，在平靜水域就弱得多。另一個邊界是「數什麼」：2016 年有研究重新檢視潘恩的實驗，指出貽貝床本身是三維棲地，住著三百多種小型伴生物種；若把這些也算進去，移走海星後某些尺度上的多樣性反而上升。所以關鍵種說的是某個物種對群落結構的不成比例影響，不是一句「有它多樣性必然更高」的口號；故事裡把守門人請回來、鄰居很快回來的結局也比現實順利，真實的恢復往往更慢，甚至不會回到原狀。"
+            ],
+            "takeaway": "數量少不等於影響小：有些成員的作用，是不讓最強的那一個佔滿所有位置。",
+            "sources": [
+              {
+                "label": "Paine, R. T. (1966). Food Web Complexity and Species Diversity. The American Naturalist",
+                "url": "http://www.jstor.org/stable/2459379"
+              },
+              {
+                "label": "Lafferty & Suchanek (2016). Revisiting Paine's 1966 Sea Star Removal Experiment. The American Naturalist (PubMed)",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/27622872/"
+              }
+            ]
+          }
+        },
+        "en": {
+          "title": "After the Gatekeeper Was Driven Away",
+          "subtitle": "An account of fifteen neighbours",
+          "hook": "Drive away a gatekeeper who eats the neighbours, and the neighbours do not multiply — nearly half of them vanish. Why?",
+          "story": [
+            "Outside the town of Tidewater stood a reef wall eight metres long, bare to the sun at low tide. The fisherwoman A-Chao had counted its neighbours since childhood: mussels, barnacles, limpets, chitons, anemones, sponges, and several kinds of seaweed — fifteen kinds in all, counting the purple, five-armed gatekeeper. The gatekeeper moved slowly and was never numerous, but it ate mussels above all else, prising the shells apart and pushing its stomach inside to digest them, several at a sitting.",
+            "There was only so much wall, and whoever held the rock, lived. The mussels were the strongest family on it: fast-growing, firmly glued, piling layer upon layer outward. Barnacles and seaweed needed bare stone; limpets needed open ground to crawl. Left unchecked, the mussels would in time carpet the whole wall. Every patch the gatekeeper ate opened a small gap, and into that gap some other neighbour would move and make a home.",
+            "The townspeople, though, saw only that the gatekeeper ate mussels they could sell. One year, when mussel prices were good, they agreed: drive the glutton away, and there will be more mussels, and no neighbour need live in fear of it — surely everyone wins. A-Chao could not talk them out of it; she only begged them to leave the neighbouring wall untouched, for comparison. So they carried every gatekeeper off the eight-metre wall into deep water, and came back monthly to remove any that returned.",
+            "At first things went exactly as promised. The mussels grew thicker season by season, filling basket after basket, and everyone praised the decision. But in the second year A-Chao noticed fewer white barnacle shells, seaweed only at the edges, and limpets crawling over nothing but mussel shell. Uneaten, the mussels filled gap after gap. They ate no neighbour at all; they simply left the neighbours nowhere to stand.",
+            "Three years on, A-Chao brought her slate and counted again. The untouched wall still held fifteen kinds — mussels, barnacles and seaweed each in their patches, the gatekeeper patrolling at its slow pace. The wall cleared of gatekeepers held eight, and nearly all of it lay under a single carpet of mussels. Of the seven kinds that were gone, only one had been carried away by human hands. The other six had been crowded out by the mussels.",
+            "A-Chao set the two slates side by side before the town. \"We thought the gatekeeper stood against every neighbour,\" she said. \"In fact it stood only against the strongest family. What it ate was not everyone's share, but that family's chance to take the whole wall. Without it, the wall did not lose a glutton. It gained a master no one could stop.\"",
+            "In time the town invited a few gatekeepers back. They ate mussels as before, and the mussels cursed them as gluttons as before; but gaps reappeared in the mussel carpet, and barnacles and seaweed slowly crept back. On the back of her slate A-Chao wrote: drive away the one who eats the neighbours, and the neighbours grow fewer — because what it eats is the one who would crowd out all the rest."
+          ],
+          "guess": {
+            "options": [
+              "Indicator species",
+              "Dominant species",
+              "Keystone species"
+            ],
+            "answer": 2
+          },
+          "quiz": {
+            "question": "A reserve removes its small population of wolves. Deer multiply, browse away the young trees, and the birds that lived in those trees decline too. What does this best show?",
+            "options": [
+              "Wolves were the most numerous species in the reserve, so their effect was largest",
+              "The wolves' effect far exceeded their numbers: by holding down the deer, they left room for other species",
+              "Removing a predator always raises species diversity"
+            ],
+            "answer": 1,
+            "explanation": "The wolves were few, yet by suppressing the deer they indirectly protected young trees and birds — an effect out of proportion to their numbers, the mark of a keystone species. Removing a predator can instead let the suppressed species monopolise resources and lower diversity."
+          },
+          "reveal": {
+            "concept": "Keystone species",
+            "field": "Ecology · Community ecology",
+            "explanation": [
+              "The concept is the keystone species, introduced by the ecologist Robert T. Paine. From 1963, on the rocky shore of Mukkaw Bay on Washington's outer coast, Paine ran a simple, bold experiment: he repeatedly removed the ochre sea star (Pisaster ochraceus) from one stretch of rock, leaving a neighbouring stretch untouched as a control. The sea star fed mainly on California mussels. Within three years, the number of large species on the cleared rock fell from 15 to 8, and mussels carpeted nearly the whole surface. Paine published the study in 1966, and in 1969 borrowed the name of the wedge-shaped stone at the top of an arch — pull that one stone out, and the arch collapses — for species like this.",
+              "What defines a keystone species is not importance but disproportion: its effect on the structure of the community is far larger than its numbers or biomass would predict. The sea star was never the majority on the rock, but it held down the mussels, the strongest competitors for space. Unchecked, the mussels monopolised the limited resource — bare rock — and crowded out weaker competitors such as barnacles, limpets and algae. The account in the story is the experiment's own: 15 species down to 8 is a loss of 7, about 47% of the original count (7 ÷ 15 ≈ 0.47), caused by removing one not-very-numerous predator. This differs from a dominant species, whose large effect matches its large share of space or biomass; a keystone's effect far exceeds its share.",
+              "The idea was later extended to sea otters (which eat sea urchins and thereby protect kelp forests), some pollinators, dam-building beavers and others, and the mechanism need not be predation. But ecologists also caution that keystone status is not a permanent label on a species: it depends on what the species actually does in a particular community under particular conditions, and judging it usually takes removal experiments or natural experiments — not merely that a species looks important."
+            ],
+            "mapping": [
+              {
+                "from": "The purple five-armed gatekeeper is few in number and slow, but eats mussels above all",
+                "to": "A keystone species: small in numbers or biomass, disproportionately large in effect; the ochre sea star preys mainly on mussels"
+              },
+              {
+                "from": "Mussels grow fast, glue themselves firmly, and can carpet the whole wall layer upon layer",
+                "to": "The competitively dominant species: unchecked, it monopolises the limited resource (rock surface) and excludes others"
+              },
+              {
+                "from": "Each patch the gatekeeper eats opens a gap where barnacles and seaweed settle",
+                "to": "The predator suppresses the dominant competitor, leaving space for weaker competitors and maintaining diversity"
+              },
+              {
+                "from": "After the gatekeepers are driven away, kinds fall from fifteen to eight under a mussel carpet",
+                "to": "Paine's removal experiment: species richness 15 → 8, mussels near-monoculture, control unchanged"
+              },
+              {
+                "from": "A-Chao insists the neighbouring wall be left untouched, for comparison",
+                "to": "The experimental control: only comparison with an untreated shore lets the change be attributed to the removal"
+              }
+            ],
+            "limits": [
+              "The fable simplifies the food web to one predator, one strongest competitor, and the rest; real communities have far more interactions, and the same species can matter greatly in one place or year and little in another — the ochre sea star's effect is strong on wave-exposed shores and much weaker in sheltered ones. A second boundary is what you count: a 2016 revisit of Paine's experiment noted that mussel beds are themselves three-dimensional habitat housing over 300 small associated species, so at some scales and for some taxa, diversity can rise after sea stars are removed. Keystone status is a claim about disproportionate influence on community structure, not a slogan that diversity is always higher with the species present; and the story's tidy ending, neighbours returning soon after the gatekeepers come back, is kinder than reality, where recovery is often slow or never returns to the original state."
+            ],
+            "takeaway": "Few in number does not mean small in effect: some members matter by keeping the strongest one from taking every place.",
+            "sources": [
+              {
+                "label": "Paine, R. T. (1966). Food Web Complexity and Species Diversity. The American Naturalist",
+                "url": "http://www.jstor.org/stable/2459379"
+              },
+              {
+                "label": "Lafferty & Suchanek (2016). Revisiting Paine's 1966 Sea Star Removal Experiment. The American Naturalist (PubMed)",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/27622872/"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "title": "門番を追い出したあと",
+          "subtitle": "十五種の隣人の勘定",
+          "hook": "隣人を食べる門番を追い出したら、隣人は増えるどころか、半分近く消えてしまった。なぜだろう？",
+          "story": [
+            "潮の町の外れに、長さ八メートルの岩礁の壁があった。干潮のとき、陽にさらされる。漁師の娘アーチャオは子どもの頃から、その壁の隣人たちを数えてきた。ムール貝、フジツボ、カサガイ、ヒザラガイ、イソギンチャク、カイメン、それに何種類かの海藻。紫色の五本腕の門番を入れて、全部で十五種。門番は動きが遅く、数も多くなかったが、ムール貝を好んで食べた。殻をこじ開け、胃を中へ押し込んでゆっくり消化し、一度に何個も平らげた。",
+            "壁の場所は限られていて、岩を占めた者だけが生きられた。ムール貝はその中でいちばん強い一家だった。育つのが速く、しっかり張り付き、層の上に層を重ねて広がっていく。フジツボと海藻にはむき出しの岩肌が、カサガイには這い回れる空き地が必要だった。誰も止めなければ、ムール貝はいずれ壁全体を覆ってしまう。門番がムール貝を一区画食べるたび、壁に小さな空きができ、別の隣人がそこへ移り住んだ。",
+            "だが町の人々の目には、門番が売り物になるムール貝を食べていることしか映らなかった。ある年、ムール貝の値が良く、人々は相談した。「あの食いしん坊を追い出せば、ムール貝は増えるし、隣人たちも怯えずに済む。みんな得をするはずだ」。アーチャオは止められず、せめて隣の壁には手を付けず、比べられるように残してほしいと頼んだ。こうして人々は八メートルの壁から門番を一匹ずつ深い水へ運び、その後も毎月戻って、現れた門番を取り除いた。",
+            "初めは約束どおりだった。ムール貝は季節ごとに厚くなり、何籠も採れて、誰もが決断を褒めた。だが二年目、アーチャオは気づいた。フジツボの白い殻が減り、海藻は縁に少し残るだけ、カサガイが這う先はムール貝の殻ばかり。食べられなくなったムール貝は、空きを次々に埋めていった。隣人を食べるわけではない。ただ、隣人の立つ場所をなくしてしまうのだ。",
+            "三年後、アーチャオは石板を持って数え直した。手付かずの壁は依然十五種。ムール貝、フジツボ、海藻がそれぞれの区画を占め、門番がゆっくり巡回していた。門番を追い出した壁は八種だけになり、ほぼ全体が一枚のムール貝の絨毯に覆われていた。消えた七種のうち、人の手で運び去られたのは一種だけ。残りの六種は、ムール貝に押し出されたのだった。",
+            "アーチャオは二枚の石板を並べて町の人々に見せた。「私たちは門番がすべての隣人の敵だと思っていた。でも実際は、いちばん強い一家の敵だっただけ。門番が食べていたのは、みんなの分け前ではなく、あの一家が壁全体を独り占めする機会だった。門番がいなくなって、壁は食いしん坊を失ったのではない。誰にも止められない主人が現れたのだ」。",
+            "やがて町は、門番を何匹か呼び戻した。門番は前と同じようにムール貝を食べ、ムール貝は前と同じように食いしん坊と罵った。けれどムール貝の絨毯には再び空きが現れ、フジツボと海藻がゆっくり戻ってきた。アーチャオは石板の裏に書いた。隣人を食べる者を追い出すと、隣人はかえって減る――その者が食べているのは、すべての隣人を押し出してしまう者だから。"
+          ],
+          "guess": {
+            "options": [
+              "指標種",
+              "優占種",
+              "キーストーン種"
+            ],
+            "answer": 2
+          },
+          "quiz": {
+            "question": "ある保護区が、数の多くないオオカミをすべて移したところ、シカが増えすぎて若木を食べ尽くし、若木に棲む鳥も減ってしまった。これは何を最もよく示しているだろう？",
+            "options": [
+              "オオカミは保護区でいちばん数の多い種だったので、影響も最大だった",
+              "オオカミの影響は数をはるかに超えていた。シカを抑えることで、他の種の場所を残していた",
+              "捕食者を取り除けば、種の多様性は必ず上がる"
+            ],
+            "answer": 1,
+            "explanation": "オオカミは少なかったが、シカを抑えることで若木と鳥を間接的に守っていた。数に不釣り合いな影響こそキーストーン種の特徴であり、捕食者の除去は、抑えられていた種に資源を独占させ、多様性を下げることもある。"
+          },
+          "reveal": {
+            "concept": "キーストーン種",
+            "field": "生態学 · 群集生態学",
+            "explanation": [
+              "この概念はキーストーン種といい、生態学者ロバート・ペイン（Robert T. Paine）が提唱した。1963年から、ペインはワシントン州外海のマッカウ湾（Mukkaw Bay）の岩礁海岸で、単純で大胆な実験を行った。一区画の岩からヒトデ（Pisaster ochraceus）を繰り返し取り除き、隣の区画は対照として手付かずに残したのだ。ヒトデは主にカリフォルニアムール貝を食べていた。三年以内に、ヒトデを取り除いた岩では大型生物の種数が15種から8種へ減り、ムール貝がほぼ岩面全体を覆った。ペインは1966年にこの研究を発表し、1969年、アーチの頂点にある楔形の石――それを抜くとアーチ全体が崩れる――の名を借りて、このような種をキーストーン種と呼んだ。",
+              "キーストーン種を定義するのは「重要さ」ではなく、不釣り合いさである。群集の構造への影響が、その個体数や生物量から予想されるよりもはるかに大きい。ヒトデは岩の上で多数派ではなかったが、場所をめぐる競争でいちばん強いムール貝を抑えていた。抑えがなくなると、ムール貝は限られた資源――むき出しの岩面――を独占し、フジツボ、カサガイ、海藻といった競争の弱い種を押し出した。物語の勘定は実験そのものの勘定である。15種から8種へ、7種の減少は元の種数の約47％（7 ÷ 15 ≈ 0.47）であり、それを引き起こしたのは、数の多くない捕食者一種の除去だった。これは優占種とは異なる。優占種の影響が大きいのは、空間や生物量の大部分を占めているからで、影響は分量に見合っている。キーストーン種の影響は、分量をはるかに超える。",
+              "この考えは後に、ウニを食べてケルプの森を守るラッコ、一部の送粉者、ダムを築くビーバーなどへ広げられ、仕組みも捕食に限られなくなった。ただし生態学者は、キーストーンであることは種に永遠に貼られるレッテルではないとも注意する。ある群集のある条件のもとで実際に何をするかによるのであり、判定には通常、除去実験や自然実験の証拠が要る。「重要そうに見える」だけでは足りない。"
+            ],
+            "mapping": [
+              {
+                "from": "紫色の五本腕の門番は数が少なく動きも遅いが、ムール貝を好んで食べる",
+                "to": "キーストーン種：個体数や生物量は小さくても影響は不釣り合いに大きい。ヒトデは主にムール貝を捕食する"
+              },
+              {
+                "from": "ムール貝は育つのが速くしっかり張り付き、層を重ねて壁全体を覆える",
+                "to": "競争的優占種：抑えがなければ限られた資源（岩面）を独占し、他を排除する"
+              },
+              {
+                "from": "門番が食べた跡の空きに、フジツボや海藻が移り住む",
+                "to": "捕食者が優占する競争者を抑え、弱い競争者の場所を残して多様性を保つ"
+              },
+              {
+                "from": "門番を追い出した後、種は十五から八へ減り、ムール貝の絨毯になる",
+                "to": "ペインの除去実験：種数15→8、ムール貝のほぼ単一種化、対照区は不変"
+              },
+              {
+                "from": "アーチャオが、比べるために隣の壁を残すよう頼む",
+                "to": "実験の対照：処理していない海岸と比べて初めて、変化を除去のせいにできる"
+              }
+            ],
+            "limits": [
+              "寓話は食物網を「捕食者一種、最強の競争者一種、その他の隣人」に単純化している。実際の群集の相互作用はずっと多く、同じ種でも場所や年によって影響は大きく変わる。ヒトデの影響は波の強い岩岸では強く、穏やかな場所ではずっと弱い。もう一つの境界は「何を数えるか」である。2016年にペインの実験を再検討した研究は、ムール貝の床そのものが三次元の生息地で、300種を超える小型の随伴種が住んでいると指摘した。規模や対象によっては、ヒトデの除去後に多様性が上がることもある。キーストーン種とは群集構造への不釣り合いな影響についての主張であり、「いれば多様性が必ず高い」という標語ではない。門番を呼び戻せば隣人がすぐ戻るという結末も現実より親切で、実際の回復は遅いか、元の状態には戻らないことが多い。"
+            ],
+            "takeaway": "数が少ないことは、影響が小さいことではない。いちばん強い者がすべての場所を占めないよう止めている者もいる。",
+            "sources": [
+              {
+                "label": "Paine, R. T. (1966). Food Web Complexity and Species Diversity. The American Naturalist",
+                "url": "http://www.jstor.org/stable/2459379"
+              },
+              {
+                "label": "Lafferty & Suchanek (2016). Revisiting Paine's 1966 Sea Star Removal Experiment. The American Naturalist (PubMed)",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/27622872/"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
       "issue": 12,
       "date": "2026-12-24",
       "difficulty": "intro",
