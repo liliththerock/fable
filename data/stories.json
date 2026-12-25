@@ -1,6 +1,300 @@
 {
   "stories": [
     {
+      "issue": 14,
+      "date": "2026-12-26",
+      "difficulty": "advanced",
+      "title": "小島自己走散了",
+      "subtitle": "一千顆冰晶的賬",
+      "story": [
+        "冬市裡，賣雪酪的阿雪有一手絕活：她攪出來的雪酪細得像霧，含在嘴裡，舌頭找不到一顆冰。有一天她借來放大鏡，往剛做好的雪酪裡看，看見一片微小的冰海——成千上萬座冰島浮在尚未凍住的甜水裡，大多數小得像沙，少數幾座卻明顯大得多。",
+        "阿雪注意到，住在小島邊緣的冰粒最不安分。島太小，幾乎每一粒都站在邊上，身邊只有兩三個鄰居拉著它，稍微一晃就鬆了手，漂進甜水裡。那些大島不同：內陸的冰粒被四面八方圍住，邊緣又平緩，站在岸邊的冰粒身後有一整座島撐著，不容易走散。",
+        "那天收攤後，阿雪把剩下的雪酪封好，放進冰窖。她特意在桶上寫明：沒有開封，沒有加水，冰窖的溫度也一直低於冰點。照理說，裡面的冰一粒也不該少。一個星期後她打開桶蓋，先嚐一口，眉頭立刻皺了起來——雪酪還凍得結結實實，舌頭卻一顆一顆硌到了冰。",
+        "她再拿放大鏡看，冰海已經變了樣。許多小島不見了，剩下的也瘦了一圈；那幾座大島卻長胖了，邊緣一層層添上新冰。沒有誰攻打過誰，大島沒有伸手去搶，小島也沒有被咬掉一口。只是小島邊緣的冰粒一粒一粒鬆手，漂過甜水，到了大島岸邊，便安安穩穩地住下，再也不回來。",
+        "阿雪把賬算了一遍：桶裡的水還是那些水，冰的總量大致沒變，變的是冰的住法。從前冰分散在成千上萬座小島上，每座都小到舌頭察覺不到；如今同樣的冰擠進少數幾座大島，每座都大到舌頭躲不開。總量沒變，顆粒卻變大了，綿密自然就成了粗糙。",
+        "「原來大島不用欺負小島。」阿雪說，「小島自己就留不住人。」她又想起剛攪好的雪酪為什麼綿密：那時小島多得數不清，可是每一座都太小，邊緣太多，注定留不久。要讓它們留得久，只能把冰窖再壓冷一點，讓漂流慢下來；或者一開始就讓每座島差不多大，誰也不比誰更容易走散。",
+        "後來阿雪在桶上添了一行字：小的不是被大的吃掉的，是自己一粒一粒走散的。每一粒漂走的冰，都找到了更安穩的岸；可是對整桶雪酪來說，所有冰粒各自過得更安穩，換來的卻是再也回不去的粗糙。"
+      ],
+      "reveal": {
+        "concept": "奧斯特瓦爾德熟化",
+        "field": "化學 · 物理化學與膠體科學",
+        "explanation": [
+          "這個概念叫奧斯特瓦爾德熟化，以德國化學家威廉·奧斯特瓦爾德（Wilhelm Ostwald）命名，他在 1896 年描述了這個現象：在許多小顆粒與少數大顆粒共存的體系裡——冰晶浮在未凍的液體中、油滴分散在水中、奈米粒子懸浮在溶液裡——小顆粒會逐漸溶解，溶解出的物質再沉積到大顆粒上。結果是顆粒總數減少、平均尺寸增大，而分散相的總量大致不變。雪酪、冰淇淋放久了變粗糙，正是其中最日常的例子。",
+          "機制的關鍵在表面。球形顆粒的表面積與體積之比是 3 ÷ r（r 為半徑）：半徑 10 微米的冰晶，這個比值是每微米 0.3；半徑 100 微米的只有 0.03，相差十倍。顆粒越小，處在表面、鄰居較少、結合較不穩定的分子比例越高，化學勢也越高，寫成公式是 μ = μ0 + 2γVm ÷ r。開爾文方程進一步給出溶解度隨半徑的變化：c(r) = c(∞) × exp(2γVm ÷ (rRT))，即小顆粒周圍的平衡濃度高於大顆粒。於是同一片液體對小顆粒是未飽和的、對大顆粒卻是過飽和的：小顆粒溶解，分子擴散過去，在大顆粒表面沉積。舉個極端的賬：一千顆半徑為 1 的小球，總體積與一顆半徑為 10 的大球相同（10 的三次方正好是 1000），但總表面積從 4000π 降到 400π，少了九成——體系就是朝著表面總量減少的方向自發演化。",
+          "在擴散控制的理想情況下，利夫希茨—斯廖佐夫—瓦格納（LSW）理論預言，平均半徑隨時間的立方根增長（r ∝ t 的三分之一次方）：起初變化快，後來越來越慢，但不會自己停下。這個過程出現在乳液、藥物奈米懸浮液、合金與沉澱老化中，也是奈米材料難以長期保存粒徑的原因。減慢它的方法都圍繞同一邏輯：降低溫度、提高連續相黏度、降低分散相的溶解度、加入穩定劑或表面活性劑降低界面張力，或者一開始就讓粒徑盡量均一——大小越接近，驅動力越小。"
+        ],
+        "mapping": [
+          {
+            "from": "小島幾乎每一粒冰都站在邊上，鄰居少、容易鬆手漂走",
+            "to": "小顆粒表面積與體積之比大（3 ÷ r），表面分子比例高、化學勢高，溶解度較大"
+          },
+          {
+            "from": "大島邊緣平緩，岸邊的冰粒身後有一整座島撐著",
+            "to": "大顆粒曲率小、化學勢低，周圍平衡濃度較低，同一片液體對它是過飽和的"
+          },
+          {
+            "from": "冰粒漂過未凍的甜水，在大島岸邊住下",
+            "to": "溶解出的分子經連續相擴散，再沉積到大顆粒表面"
+          },
+          {
+            "from": "冰的總量大致沒變，島卻變少、變大，雪酪由綿密變粗糙",
+            "to": "分散相總量大致守恆，顆粒數減少、平均粒徑增大，口感或性能隨之改變"
+          },
+          {
+            "from": "把冰窖壓得更冷、讓每座島差不多大，能留得久一點",
+            "to": "降溫、增黏、降低溶解度或縮小粒徑分布，都能減慢或減弱熟化的驅動力"
+          }
+        ],
+        "limits": [
+          "寓言裡的冰粒像在自己選擇去留，現實中的分子沒有意圖，只是表面能與濃度差推動的自發過程。故事也把冰晶畫成球形島嶼、把溫度設為恆定；真實冰淇淋裡晶體形狀不規則，還有晶體互相黏連、以及溫度波動造成的部分融化再凍結，都會讓顆粒變粗，不能把所有粗糙都歸給這一個機制。此外，若顆粒被穩定劑包覆、連續相太黏或溶解度極低，熟化可以慢到幾乎停滯——大顆粒「必勝」只在分子能自由遷移的條件下成立。"
+        ],
+        "takeaway": "總量不變，分布卻會自己改寫：邊緣太多的存在留不住自己，物質會一粒一粒搬去更安穩的地方。",
+        "sources": [
+          {
+            "label": "On the Ostwald ripening of crystalline and amorphous nanoparticles, Soft Matter (2025), Royal Society of Chemistry",
+            "url": "https://pubs.rsc.org/en/content/articlehtml/2025/sm/d4sm01544d"
+          },
+          {
+            "label": "Recrystallization in Ice Cream After Constant and Cycling Temperature Storage Conditions as Affected by Stabilizers, Journal of Dairy Science (1999)",
+            "url": "https://www.journalofdairyscience.org/article/S0022-0302(99)75367-1/pdf"
+          }
+        ]
+      },
+      "i18n": {
+        "zh": {
+          "title": "小島自己走散了",
+          "subtitle": "一千顆冰晶的賬",
+          "hook": "一桶雪酪沒有融化，也沒有加水，放久了卻從綿密變得粗糙——冰明明還是那些冰，為什麼口感全變了？",
+          "story": [
+            "冬市裡，賣雪酪的阿雪有一手絕活：她攪出來的雪酪細得像霧，含在嘴裡，舌頭找不到一顆冰。有一天她借來放大鏡，往剛做好的雪酪裡看，看見一片微小的冰海——成千上萬座冰島浮在尚未凍住的甜水裡，大多數小得像沙，少數幾座卻明顯大得多。",
+            "阿雪注意到，住在小島邊緣的冰粒最不安分。島太小，幾乎每一粒都站在邊上，身邊只有兩三個鄰居拉著它，稍微一晃就鬆了手，漂進甜水裡。那些大島不同：內陸的冰粒被四面八方圍住，邊緣又平緩，站在岸邊的冰粒身後有一整座島撐著，不容易走散。",
+            "那天收攤後，阿雪把剩下的雪酪封好，放進冰窖。她特意在桶上寫明：沒有開封，沒有加水，冰窖的溫度也一直低於冰點。照理說，裡面的冰一粒也不該少。一個星期後她打開桶蓋，先嚐一口，眉頭立刻皺了起來——雪酪還凍得結結實實，舌頭卻一顆一顆硌到了冰。",
+            "她再拿放大鏡看，冰海已經變了樣。許多小島不見了，剩下的也瘦了一圈；那幾座大島卻長胖了，邊緣一層層添上新冰。沒有誰攻打過誰，大島沒有伸手去搶，小島也沒有被咬掉一口。只是小島邊緣的冰粒一粒一粒鬆手，漂過甜水，到了大島岸邊，便安安穩穩地住下，再也不回來。",
+            "阿雪把賬算了一遍：桶裡的水還是那些水，冰的總量大致沒變，變的是冰的住法。從前冰分散在成千上萬座小島上，每座都小到舌頭察覺不到；如今同樣的冰擠進少數幾座大島，每座都大到舌頭躲不開。總量沒變，顆粒卻變大了，綿密自然就成了粗糙。",
+            "「原來大島不用欺負小島。」阿雪說，「小島自己就留不住人。」她又想起剛攪好的雪酪為什麼綿密：那時小島多得數不清，可是每一座都太小，邊緣太多，注定留不久。要讓它們留得久，只能把冰窖再壓冷一點，讓漂流慢下來；或者一開始就讓每座島差不多大，誰也不比誰更容易走散。",
+            "後來阿雪在桶上添了一行字：小的不是被大的吃掉的，是自己一粒一粒走散的。每一粒漂走的冰，都找到了更安穩的岸；可是對整桶雪酪來說，所有冰粒各自過得更安穩，換來的卻是再也回不去的粗糙。"
+          ],
+          "guess": {
+            "options": [
+              "奧斯特瓦爾德熟化",
+              "布朗運動",
+              "過冷現象"
+            ],
+            "answer": 0
+          },
+          "quiz": {
+            "question": "你做了一盒雪酪，想讓它在冰箱裡多放幾天還保持綿密，哪種做法最對？",
+            "options": [
+              "放在冰箱門邊，方便每天拿出來看一看",
+              "先讓它半融化，再慢慢凍回去，冰會自己變細",
+              "保持低溫而穩定的溫度，少讓它反覆升溫，盡快吃完"
+            ],
+            "answer": 2,
+            "explanation": "低溫而穩定的環境能減慢分子遷移，反覆升溫則會加速小冰晶消失、大冰晶長大，口感只會越來越粗糙。"
+          },
+          "reveal": {
+            "concept": "奧斯特瓦爾德熟化",
+            "field": "化學 · 物理化學與膠體科學",
+            "explanation": [
+              "這個概念叫奧斯特瓦爾德熟化，以德國化學家威廉·奧斯特瓦爾德（Wilhelm Ostwald）命名，他在 1896 年描述了這個現象：在許多小顆粒與少數大顆粒共存的體系裡——冰晶浮在未凍的液體中、油滴分散在水中、奈米粒子懸浮在溶液裡——小顆粒會逐漸溶解，溶解出的物質再沉積到大顆粒上。結果是顆粒總數減少、平均尺寸增大，而分散相的總量大致不變。雪酪、冰淇淋放久了變粗糙，正是其中最日常的例子。",
+              "機制的關鍵在表面。球形顆粒的表面積與體積之比是 3 ÷ r（r 為半徑）：半徑 10 微米的冰晶，這個比值是每微米 0.3；半徑 100 微米的只有 0.03，相差十倍。顆粒越小，處在表面、鄰居較少、結合較不穩定的分子比例越高，化學勢也越高，寫成公式是 μ = μ0 + 2γVm ÷ r。開爾文方程進一步給出溶解度隨半徑的變化：c(r) = c(∞) × exp(2γVm ÷ (rRT))，即小顆粒周圍的平衡濃度高於大顆粒。於是同一片液體對小顆粒是未飽和的、對大顆粒卻是過飽和的：小顆粒溶解，分子擴散過去，在大顆粒表面沉積。舉個極端的賬：一千顆半徑為 1 的小球，總體積與一顆半徑為 10 的大球相同（10 的三次方正好是 1000），但總表面積從 4000π 降到 400π，少了九成——體系就是朝著表面總量減少的方向自發演化。",
+              "在擴散控制的理想情況下，利夫希茨—斯廖佐夫—瓦格納（LSW）理論預言，平均半徑隨時間的立方根增長（r ∝ t 的三分之一次方）：起初變化快，後來越來越慢，但不會自己停下。這個過程出現在乳液、藥物奈米懸浮液、合金與沉澱老化中，也是奈米材料難以長期保存粒徑的原因。減慢它的方法都圍繞同一邏輯：降低溫度、提高連續相黏度、降低分散相的溶解度、加入穩定劑或表面活性劑降低界面張力，或者一開始就讓粒徑盡量均一——大小越接近，驅動力越小。"
+            ],
+            "mapping": [
+              {
+                "from": "小島幾乎每一粒冰都站在邊上，鄰居少、容易鬆手漂走",
+                "to": "小顆粒表面積與體積之比大（3 ÷ r），表面分子比例高、化學勢高，溶解度較大"
+              },
+              {
+                "from": "大島邊緣平緩，岸邊的冰粒身後有一整座島撐著",
+                "to": "大顆粒曲率小、化學勢低，周圍平衡濃度較低，同一片液體對它是過飽和的"
+              },
+              {
+                "from": "冰粒漂過未凍的甜水，在大島岸邊住下",
+                "to": "溶解出的分子經連續相擴散，再沉積到大顆粒表面"
+              },
+              {
+                "from": "冰的總量大致沒變，島卻變少、變大，雪酪由綿密變粗糙",
+                "to": "分散相總量大致守恆，顆粒數減少、平均粒徑增大，口感或性能隨之改變"
+              },
+              {
+                "from": "把冰窖壓得更冷、讓每座島差不多大，能留得久一點",
+                "to": "降溫、增黏、降低溶解度或縮小粒徑分布，都能減慢或減弱熟化的驅動力"
+              }
+            ],
+            "limits": [
+              "寓言裡的冰粒像在自己選擇去留，現實中的分子沒有意圖，只是表面能與濃度差推動的自發過程。故事也把冰晶畫成球形島嶼、把溫度設為恆定；真實冰淇淋裡晶體形狀不規則，還有晶體互相黏連、以及溫度波動造成的部分融化再凍結，都會讓顆粒變粗，不能把所有粗糙都歸給這一個機制。此外，若顆粒被穩定劑包覆、連續相太黏或溶解度極低，熟化可以慢到幾乎停滯——大顆粒「必勝」只在分子能自由遷移的條件下成立。"
+            ],
+            "takeaway": "總量不變，分布卻會自己改寫：邊緣太多的存在留不住自己，物質會一粒一粒搬去更安穩的地方。",
+            "sources": [
+              {
+                "label": "On the Ostwald ripening of crystalline and amorphous nanoparticles, Soft Matter (2025), Royal Society of Chemistry",
+                "url": "https://pubs.rsc.org/en/content/articlehtml/2025/sm/d4sm01544d"
+              },
+              {
+                "label": "Recrystallization in Ice Cream After Constant and Cycling Temperature Storage Conditions as Affected by Stabilizers, Journal of Dairy Science (1999)",
+                "url": "https://www.journalofdairyscience.org/article/S0022-0302(99)75367-1/pdf"
+              }
+            ]
+          }
+        },
+        "en": {
+          "title": "The Islets That Wandered Away",
+          "subtitle": "The account of a thousand ice crystals",
+          "hook": "A tub of sorbet never melts and gains no water, yet left alone it turns from silky to coarse — if the ice is the same ice, why does the texture change completely?",
+          "story": [
+            "At the winter market, A-Xue had a gift: the sorbet she churned was fine as mist, and on the tongue you could not find a single crystal of ice. One day she borrowed a magnifying glass and peered into a fresh batch. Inside was a miniature frozen sea — tens of thousands of ice islets floating in sweet water that had not yet frozen. Most were small as grains of sand; a few were plainly much larger.",
+            "She noticed that the grains of ice on the shores of the small islets were the most restless. An islet that small has nearly every grain standing at its edge, held by only two or three neighbours. The slightest stir loosened their grip, and off they drifted into the sweet water. The large islets were different: their inland grains were surrounded on every side, their shores were gently curved, and a grain at the water's edge had a whole island at its back. It had little reason to wander.",
+            "That evening A-Xue sealed the leftover sorbet and put it in the ice cellar. On the tub she wrote, pointedly: unopened, no water added, cellar kept below freezing the whole time. By rights, not one grain of ice should have been lost. A week later she lifted the lid, tasted a spoonful, and frowned. The sorbet was still frozen solid — but now her tongue bumped into crystal after crystal.",
+            "Through the magnifying glass, the frozen sea had changed its map. Many small islets were gone, and the survivors had shrunk; the few large islets had grown fat, layer upon layer of new ice along their shores. Nobody had attacked anybody. The large islets had never reached out to grab, and the small ones had not been bitten. Grain by grain, the ice at the small shores had simply let go, drifted across the sweet water, and settled on the large shores for good.",
+            "A-Xue did the accounts. The water in the tub was the same water, and the total amount of ice was roughly unchanged. What had changed was how the ice was housed. Before, it was scattered across tens of thousands of islets, each too small for a tongue to notice. Now the same ice was crowded into a handful of large ones, each too big for a tongue to miss. Same total, larger grains — and silkiness had become coarseness.",
+            "\"So the big islets never needed to bully the small ones,\" A-Xue said. \"The small ones cannot hold on to their own people.\" She understood, too, why fresh sorbet is silky: at first the islets are countless, but each is so small, with so much edge, that it cannot last. To make them last, she could only chill the cellar harder, slowing the drifting — or make every islet nearly the same size from the start, so that none was readier to wander than another.",
+            "Afterwards she added a line to the label on the tub: the small were not eaten by the large; they wandered away, grain by grain. Every drifting grain had found a steadier shore. But for the tub as a whole, each grain of ice living more securely meant a coarseness that would never turn back."
+          ],
+          "guess": {
+            "options": [
+              "Ostwald ripening",
+              "Brownian motion",
+              "Supercooling"
+            ],
+            "answer": 0
+          },
+          "quiz": {
+            "question": "You have made a tub of sorbet and want it to stay silky in the freezer for several days. Which approach is best?",
+            "options": [
+              "Keep it in the freezer door, so you can take it out and check it every day",
+              "Let it half-melt, then refreeze it slowly so the ice refines itself",
+              "Keep it cold and at a steady temperature, avoid repeated warming, and eat it soon"
+            ],
+            "answer": 2,
+            "explanation": "Cold, steady storage slows molecular migration, while repeated warming speeds up the disappearance of small crystals and the growth of large ones, so the texture only gets coarser."
+          },
+          "reveal": {
+            "concept": "Ostwald Ripening",
+            "field": "Chemistry · Physical and Colloid Chemistry",
+            "explanation": [
+              "The concept is Ostwald ripening, named after the German chemist Wilhelm Ostwald, who described it in 1896. In a system where many small particles coexist with a few large ones — ice crystals in unfrozen liquid, oil droplets in water, nanoparticles suspended in solution — the small particles gradually dissolve, and the dissolved material redeposits on the large ones. The number of particles falls and the average size grows, while the total amount of the dispersed phase stays roughly constant. Sorbet and ice cream turning coarse in storage is its most everyday example.",
+              "The key is surface. For a spherical particle, the ratio of surface area to volume is 3 / r, where r is the radius: for an ice crystal of radius 10 micrometres the ratio is 0.3 per micrometre; for one of radius 100 micrometres it is 0.03 — ten times smaller. The smaller the particle, the larger the share of its molecules sitting at the surface with fewer neighbours and weaker binding, and the higher its chemical potential, written μ = μ0 + 2γVm / r. The Kelvin equation gives the resulting size-dependent solubility, c(r) = c(∞) × exp(2γVm / (rRT)): the equilibrium concentration around a small particle is higher than around a large one. So the same liquid is undersaturated with respect to the small particles and supersaturated with respect to the large ones — the small dissolve, molecules diffuse across, and deposit on the large. An extreme piece of accounting makes the drive plain: a thousand spheres of radius 1 have the same total volume as one sphere of radius 10 (10 cubed is exactly 1000), but their total surface falls from 4000π to 400π, a reduction of ninety percent. The system evolves spontaneously toward less total surface.",
+              "Under ideal diffusion-limited conditions, Lifshitz–Slyozov–Wagner (LSW) theory predicts that the average radius grows as the cube root of time (r ∝ t^(1/3)): fast at first, ever slower, but never stopping on its own. The process appears in emulsions, pharmaceutical nanosuspensions, alloys and ageing precipitates, and it is why nanomaterials struggle to keep their particle size over time. Every way of slowing it follows the same logic: lower the temperature, raise the viscosity of the continuous phase, reduce the solubility of the dispersed phase, add stabilizers or surfactants to lower interfacial tension, or make the particles as uniform in size as possible from the start — the closer the sizes, the weaker the driving force."
+            ],
+            "mapping": [
+              {
+                "from": "On a small islet nearly every grain stands at the edge, with few neighbours, and easily lets go and drifts away",
+                "to": "Small particles have a large surface-to-volume ratio (3 / r); a high share of surface molecules means higher chemical potential and higher solubility"
+              },
+              {
+                "from": "The large islets have gently curved shores, and a grain at the edge has a whole island at its back",
+                "to": "Large particles have low curvature and low chemical potential; the equilibrium concentration around them is lower, so the same liquid is supersaturated with respect to them"
+              },
+              {
+                "from": "Grains drift across the unfrozen sweet water and settle on the large shores",
+                "to": "Dissolved molecules diffuse through the continuous phase and redeposit on the surface of large particles"
+              },
+              {
+                "from": "The total ice is roughly unchanged, but the islets are fewer and larger, and the sorbet turns coarse",
+                "to": "The dispersed phase is roughly conserved while particle number falls and average size grows, changing texture or performance"
+              },
+              {
+                "from": "A colder cellar, or islets all of similar size, would let them last longer",
+                "to": "Cooling, thickening, lowering solubility or narrowing the size distribution all slow the process or weaken its driving force"
+              }
+            ],
+            "limits": [
+              "The grains in the fable seem to choose whether to stay or leave; real molecules have no intentions — this is a spontaneous process driven by surface energy and concentration differences. The story also draws the crystals as spherical islets at constant temperature. In real ice cream the crystals are irregular, they can fuse where they touch, and temperature fluctuations cause partial melting and refreezing, all of which coarsen the texture, so not every graininess is this one mechanism. And if particles are coated with stabilizer, the continuous phase is very viscous, or solubility is extremely low, ripening can slow almost to a halt — the large only inevitably win when molecules can move freely."
+            ],
+            "takeaway": "The total stays the same while the distribution rewrites itself: whatever has too much edge cannot hold on to itself, and matter moves, grain by grain, to steadier ground.",
+            "sources": [
+              {
+                "label": "On the Ostwald ripening of crystalline and amorphous nanoparticles, Soft Matter (2025), Royal Society of Chemistry",
+                "url": "https://pubs.rsc.org/en/content/articlehtml/2025/sm/d4sm01544d"
+              },
+              {
+                "label": "Recrystallization in Ice Cream After Constant and Cycling Temperature Storage Conditions as Affected by Stabilizers, Journal of Dairy Science (1999)",
+                "url": "https://www.journalofdairyscience.org/article/S0022-0302(99)75367-1/pdf"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "title": "ひとりでに散っていく小島",
+          "subtitle": "千の氷晶の勘定",
+          "hook": "溶けてもいない、水も足していないソルベが、置いておくだけで滑らかさから粗さへ変わる——氷は同じ氷のはずなのに、なぜ食感がまるごと変わるのだろう？",
+          "story": [
+            "冬の市でソルベを売る阿雪には特技があった。彼女が攪拌したソルベは霧のように細かく、口に含んでも舌は氷の粒を一つも見つけられない。ある日、拡大鏡を借りて出来たてのソルベを覗くと、中には小さな氷の海が広がっていた——何万もの氷の小島が、まだ凍っていない甘い水に浮かんでいる。ほとんどは砂粒ほど小さいが、数えるほどの島だけが明らかに大きかった。",
+            "阿雪は気づいた。小さな島の岸辺に立つ氷の粒ほど落ち着きがない。島が小さいと、ほとんどすべての粒が縁に立ち、支える隣人は二、三人だけ。少し揺れただけで手を離し、甘い水へ漂い出してしまう。大きな島は違う。内陸の粒は四方から囲まれ、岸辺の曲がりも緩やかで、水際の粒の背後には島全体が控えている。散っていく理由がほとんどないのだ。",
+            "その日、店を閉めたあと、阿雪は残りのソルベを密封して氷室に入れた。桶にはわざわざ書き添えた。開封なし、水の追加なし、氷室はずっと氷点以下。理屈では、氷は一粒も減らないはずだった。一週間後、蓋を開けて一口味わうと、眉が寄った。ソルベはしっかり凍っているのに、舌が粒々と氷にぶつかる。",
+            "拡大鏡で見ると、氷の海の地図は変わっていた。多くの小島が消え、残ったものも痩せていた。数少ない大きな島は太り、岸辺に新しい氷を幾層も重ねていた。誰も誰かを攻めてはいない。大きな島が手を伸ばして奪ったわけでも、小さな島が噛み取られたわけでもない。小さな岸辺の氷の粒が一粒ずつ手を離し、甘い水を漂って、大きな島の岸に落ち着き、二度と戻らなかっただけだ。",
+            "阿雪は勘定をした。桶の中の水は同じ水で、氷の総量もほぼ変わっていない。変わったのは氷の住まい方だ。以前は氷が何万もの小島に散らばり、どれも舌に気づかれないほど小さかった。今は同じ氷が少数の大きな島に集まり、どれも舌が避けられないほど大きい。総量は同じ、粒だけが大きくなった——滑らかさが粗さに変わるのは当然だった。",
+            "「大きな島が小さな島をいじめなくてもよかったんだ」と阿雪は言った。「小さな島は、自分の住人を留めておけない」。出来たてのソルベが滑らかな理由も分かった。初めは島が数えきれないほどあるが、どれも小さすぎて縁が多すぎ、長くは持たない。長持ちさせるには、氷室をもっと冷やして漂流を遅らせるか、最初からどの島もほぼ同じ大きさにして、どれも同じくらい散りにくくするしかない。",
+            "のちに阿雪は桶の札に一行書き加えた。小さいものは大きいものに食べられたのではない、一粒ずつ自分で散っていったのだ、と。漂っていった粒はどれも、より安定した岸を見つけた。けれども桶全体にとっては、すべての氷の粒がそれぞれ安定して暮らすことが、二度と戻らない粗さと引き換えになっていた。"
+          ],
+          "guess": {
+            "options": [
+              "オストワルド熟成",
+              "ブラウン運動",
+              "過冷却"
+            ],
+            "answer": 0
+          },
+          "quiz": {
+            "question": "作ったソルベを冷凍庫で数日置いても滑らかに保ちたい。最もよい方法はどれだろう？",
+            "options": [
+              "冷凍庫のドア側に置き、毎日取り出して様子を見る",
+              "半分溶かしてからゆっくり凍らせ直せば、氷は自分で細かくなる",
+              "低温で安定した温度に保ち、繰り返し温めず、早めに食べる"
+            ],
+            "answer": 2,
+            "explanation": "低温で安定した保存は分子の移動を遅らせる。繰り返し温めると小さい氷晶の消失と大きい氷晶の成長が進み、食感は粗くなる一方だ。"
+          },
+          "reveal": {
+            "concept": "オストワルド熟成",
+            "field": "化学 · 物理化学・コロイド化学",
+            "explanation": [
+              "この概念はオストワルド熟成と呼ばれ、1896年にこれを記述したドイツの化学者ヴィルヘルム・オストワルド（Wilhelm Ostwald）にちなむ。多くの小さな粒子と少数の大きな粒子が共存する系——凍っていない液体に浮かぶ氷晶、水に分散した油滴、溶液に懸濁したナノ粒子——では、小さな粒子が徐々に溶解し、溶けた物質が大きな粒子に再び沈着する。粒子の総数は減り、平均サイズは大きくなり、分散相の総量はほぼ変わらない。置いておいたソルベやアイスクリームが粗くなるのは、その最も日常的な例だ。",
+              "鍵は表面にある。球形粒子の表面積と体積の比は 3 ÷ r（r は半径）である。半径10マイクロメートルの氷晶では1マイクロメートルあたり0.3、半径100マイクロメートルでは0.03と、十倍の差がある。粒子が小さいほど、隣人が少なく結合の弱い表面の分子の割合が高く、化学ポテンシャルも高い。式では μ = μ0 + 2γVm ÷ r と書く。ケルビンの式は溶解度のサイズ依存性を与え、c(r) = c(∞) × exp(2γVm ÷ (rRT))、すなわち小さな粒子の周りの平衡濃度は大きな粒子より高い。したがって同じ液体でも、小さな粒子に対しては未飽和、大きな粒子に対しては過飽和になる。小さな粒子が溶け、分子が拡散し、大きな粒子の表面に沈着するのだ。極端な勘定をすると駆動力がよく見える。半径1の小球1000個は、半径10の大球1個と総体積が同じ（10の三乗がちょうど1000）だが、総表面積は 4000π から 400π へ、九割も減る。系は表面の総量が減る方向へ自発的に進むのである。",
+              "拡散律速の理想的な条件では、リフシッツ＝スリョーゾフ＝ワグナー（LSW）理論により、平均半径は時間の立方根で増大する（r ∝ t の三分の一乗）。初めは速く、次第に遅くなるが、自分では止まらない。この過程は乳濁液、医薬品のナノ懸濁液、合金、沈殿の老化に現れ、ナノ材料の粒径を長期間保てない理由でもある。遅らせる方法はすべて同じ論理に基づく。温度を下げる、連続相の粘度を上げる、分散相の溶解度を下げる、安定剤や界面活性剤で界面張力を下げる、あるいは最初から粒径をできるだけ揃える——大きさが近いほど、駆動力は小さい。"
+            ],
+            "mapping": [
+              {
+                "from": "小さな島ではほぼすべての粒が縁に立ち、隣人が少なく、手を離して漂いやすい",
+                "to": "小さな粒子は表面積と体積の比が大きく（3 ÷ r）、表面分子の割合が高いため化学ポテンシャルが高く、溶解度も大きい"
+              },
+              {
+                "from": "大きな島の岸辺は緩やかで、水際の粒の背後には島全体が控えている",
+                "to": "大きな粒子は曲率が小さく化学ポテンシャルが低い。周りの平衡濃度が低いため、同じ液体でも過飽和になる"
+              },
+              {
+                "from": "氷の粒が凍っていない甘い水を漂い、大きな島の岸に落ち着く",
+                "to": "溶解した分子が連続相を拡散し、大きな粒子の表面に再沈着する"
+              },
+              {
+                "from": "氷の総量はほぼ変わらないのに、島は減って大きくなり、ソルベは粗くなる",
+                "to": "分散相の総量はほぼ保存される一方、粒子数は減り平均粒径が増大して、食感や性能が変わる"
+              },
+              {
+                "from": "氷室をもっと冷やすか、島の大きさを揃えれば長持ちする",
+                "to": "冷却、増粘、溶解度の低下、粒径分布の狭小化はいずれも過程を遅らせるか駆動力を弱める"
+              }
+            ],
+            "limits": [
+              "寓話の氷の粒は留まるか去るかを自分で選んでいるように見えるが、実際の分子に意図はなく、表面エネルギーと濃度差に駆動される自発的な過程である。物語は氷晶を球形の小島として描き、温度も一定とした。実際のアイスクリームでは結晶の形は不規則で、触れ合った結晶同士が融合したり、温度変動で部分的に溶けて凍り直したりも粗さの原因になるため、粗さのすべてをこの一つの機構に帰すことはできない。また、粒子が安定剤に覆われていたり、連続相の粘度が非常に高かったり、溶解度が極端に低かったりすれば、熟成はほぼ止まるほど遅くなる——大きな粒子が必然的に勝つのは、分子が自由に移動できる条件のもとだけである。"
+            ],
+            "takeaway": "総量は変わらなくても、分布は自ら書き換わる。縁の多すぎる存在は自分を留められず、物質は一粒ずつ、より安定した場所へ移っていく。",
+            "sources": [
+              {
+                "label": "On the Ostwald ripening of crystalline and amorphous nanoparticles, Soft Matter (2025), Royal Society of Chemistry",
+                "url": "https://pubs.rsc.org/en/content/articlehtml/2025/sm/d4sm01544d"
+              },
+              {
+                "label": "Recrystallization in Ice Cream After Constant and Cycling Temperature Storage Conditions as Affected by Stabilizers, Journal of Dairy Science (1999)",
+                "url": "https://www.journalofdairyscience.org/article/S0022-0302(99)75367-1/pdf"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
       "issue": 13,
       "date": "2026-12-25",
       "difficulty": "intro",
