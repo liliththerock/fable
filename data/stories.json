@@ -1,6 +1,214 @@
 {
   "stories": [
     {
+      "issue": 15,
+      "date": "2026-12-27",
+      "difficulty": "advanced",
+      "title": "無形的手織不出絕對的網",
+      "subtitle": "一場關於市場均衡與動態調整的荒誕拍賣",
+      "story": [
+        "貝克教授站在老舊的大學講堂中央，黑板上畫滿了令人眼花撩亂的非線性微分方程。他的桌上擺著一箱古老的黃銅齒輪和一根精密的槓桿。台下的研究生們正襟危坐，等待著這位以嚴謹著稱的導師揭開本學期最後一堂課的序幕。貝克教授清了清嗓子，沒有直接講述理論，而是講起了一座名為「瓦爾拉斯」的孤島。",
+        "島上的人們每天早上聚在中央廣場，進行一場盛大的商品拍賣。這場拍賣由一位德高望重的長老主持，他被稱為「拍賣員」。每種商品的價格在拍賣開始時都是未知的。拍賣員大聲喊出一個試探性的價格向量，島上的居民根據這個價格計算自己對各種商品的過剩需求。如果某種麵包供不應求，拍賣員就會提高它的價格；如果小麥過剩，他就會降低價格。在所有市場的過剩需求向量收斂到零之前，任何實際的交易都不被允許發生。所有人都在等待那個完美的、所有市場同時清倉的均衡價格向量出現。",
+        "然而，這場拍賣的規則極其苛刻。拍賣員喊價的速度必須足夠快，而居民們調整預期的速度必須足夠平滑。更重要的是，整個過程依賴於一個隱含的假設：當價格發生微小的擾動時，系統內部必須具備足夠的穩定性，能夠自動將偏離軌跡拉回中心。貝克教授轉過身，拿起粉筆在黑板上寫下了一個代表雅可比矩陣特徵值的公式，指出若矩陣的實部全為負，系統便能漸近穩定。",
+        "故事裡的島民們日復一日地等待著拍賣員的指令。可是，現實往往比理想方程更加殘酷。有一天，氣候突變，小麥的產量驟降，居民們對未來的不確定性恐慌劇增。拍賣員開始瘋狂地調整價格，喊價的速度越來越快，居民們的反應函數也隨之劇烈震盪。價格不再平穩收斂，而是像脫韁的野馬一樣在幾個極端數值之間劇烈擺動。過剩需求向量不僅沒有歸零，反而越擴越大，整個市場陷入了混亂的混沌狀態。",
+        "「為什麼完美的均衡會變成一場災難？」貝克教授停下粉筆，環視四周，「我們總是相信看不見的手會引導一切，但當系統的動態調整路徑遭遇非線性反饋時，價格可能永遠無法停歇。這種在動態調整過程中，價格與數量無法收斂至穩定狀態的現象，正是我們今天要探討的核心。」他輕輕敲了敲講桌，黃銅齒輪在震動中發出清脆的鳴響。"
+      ],
+      "reveal": {
+        "concept": "塔爾博特效應"
+      },
+      "i18n": {
+        "zh": {
+          "title": "無形的手織不出絕對的網",
+          "subtitle": "一場關於市場均衡與動態調整的荒誕拍賣",
+          "hook": "為什麼當所有人都根據最新資訊理性調整價格時，市場反而會陷入永無止境的混亂？",
+          "story": [
+            "貝克教授站在老舊的大學講堂中央，黑板上畫滿了令人眼花撩亂的非線性微分方程。他的桌上擺著一箱古老的黃銅齒輪和一根精密的槓桿。台下的研究生們正襟危坐，等待著這位以嚴謹著稱的導師揭開本學期最後一堂課的序幕。貝克教授清了清嗓子，沒有直接講述理論，而是講起了一座名為「瓦爾拉斯」的孤島。",
+            "島上的人們每天早上聚在中央廣場，進行一場盛大的商品拍賣。這場拍賣由一位德高望重的長老主持，他被稱為「拍賣員」。每種商品的價格在拍賣開始時都是未知的。拍賣員大聲喊出一個試探性的價格向量，島上的居民根據這個價格計算自己對各種商品的過剩需求。如果某種麵包供不應求，拍賣員就會提高它的價格；如果小麥過剩，他就會降低價格。在所有市場的過剩需求向量收斂到零之前，任何實際的交易都不被允許發生。所有人都在等待那個完美的、所有市場同時清倉的均衡價格向量出現。",
+            "然而，這場拍賣的規則極其苛刻。拍賣員喊價的速度必須足夠快，而居民們調整預期的速度必須足夠平滑。更重要的是，整個過程依賴於一個隱含的假設：當價格發生微小的擾動時，系統內部必須具備足夠的穩定性，能夠自動將偏離軌跡拉回中心。貝克教授轉過身，拿起粉筆在黑板上寫下了一個代表雅可比矩陣特徵值的公式，指出若矩陣的實部全為負，系統便能漸近穩定。",
+            "故事裡的島民們日復一日地等待著拍賣員的指令。可是，現實往往比理想方程更加殘酷。有一天，氣候突變，小麥的產量驟降，居民們對未來的不確定性恐慌劇增。拍賣員開始瘋狂地調整價格，喊價的速度越來越快，居民們的反應函數也隨之劇烈震盪。價格不再平穩收斂，而是像脫韁的野馬一樣在幾個極端數值之間劇烈擺動。過剩需求向量不僅沒有歸零，反而越擴越大，整個市場陷入了混亂的混沌狀態。",
+            "「為什麼完美的均衡會變成一場災難？」貝克教授停下粉筆，環視四周，「我們總是相信看不見的手會引導一切，但當系統的動態調整路徑遭遇非線性反饋時，價格可能永遠無法停歇。這種在動態調整過程中，價格與數量無法收斂至穩定狀態的現象，正是我們今天要探討的核心。」他輕輕敲了敲講桌，黃銅齒輪在震動中發出清脆的鳴響。"
+          ],
+          "guess": {
+            "options": [
+              "一般均衡的穩定性與塔頓納奇過程",
+              "有限理性博弈中的納什均衡",
+              "資產定價模型中的隨機漫步"
+            ],
+            "answer": 0
+          },
+          "quiz": {
+            "question": "在經濟學中，當市場面臨劇烈衝擊而無法透過價格調整自動回到均衡時，這主要違反了哪一項傳統假設？",
+            "options": [
+              "拍賣過程中的連續性與漸近穩定性",
+              "消費者效用最大化的嚴格遞增性",
+              "生產技術規模報酬不變的性質"
+            ],
+            "answer": 0,
+            "explanation": "傳統瓦爾拉斯一般均衡高度依賴拍賣過程（Tattonnement）能夠順利收斂，若動態路徑不穩定，市場便無法實現預期的均衡。"
+          },
+          "reveal": {
+            "concept": "瓦爾拉斯穩定性",
+            "field": "經濟學 · 數理經濟學",
+            "explanation": [
+              "瓦爾拉斯穩定性（Walrasian Stability）探討的是經濟系統在偏離一般均衡價格後，能否透過價格機制自動回歸均衡。在這種動態過程中，價格的調整方向取決於過剩需求的符號：當某商品的過剩需求大於零（供不應求），其價格應當上升；反之則下降。",
+              "數學上，若以 $p$ 代表價格向量，$z(p)$ 代表過剩需求函數，價格調整的速度可表示為微分方程 $\\frac{dp}{dt} = k z(p)$。系統的局部穩定性取決於雅可比矩陣 $\\frac{\\partial z}{\\partial p}$ 的特徵值實部是否全為負數。若特徵值具備正實部，微小的價格擾動將被放大，導致系統發散或陷入混沌。",
+              "著名的「申森-芒特定理」（Sonneschein-Mantel-Debreu Theorem）進一步指出，若無額外限制，一般均衡模型的過剩需求函數幾乎可以擬合任意連續函數，這意味著市場均衡的唯一性與穩定性在理論上並非必然。"
+            ],
+            "mapping": [
+              {
+                "from": "孤島的中央廣場拍賣",
+                "to": "瓦爾拉斯一般均衡框架"
+              },
+              {
+                "from": "拍賣員根據過剩需求喊價",
+                "to": "塔頓納奇（Tattonnement）調整過程"
+              },
+              {
+                "from": "價格劇烈擺動無法收斂",
+                "to": "動態系統不穩定與發散"
+              }
+            ],
+            "limits": [
+              "此模型假設交易在均衡達成前不發生（無非均衡交易），忽略了現實中價格不平衡時的實際成交對終點的路徑依賴影響。"
+            ],
+            "takeaway": "價格的導航需要時間與穩定的反饋，若調整過急或反饋失控，看不見的手也會迷失方向。",
+            "sources": [
+              {
+                "label": "Walrasian General Equilibrium - Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/economics/"
+              }
+            ]
+          }
+        },
+        "en": {
+          "title": "The Invisible Hand Cannot Weft an Absolute Web",
+          "subtitle": "An absurd auction on market equilibrium and dynamic adjustment",
+          "hook": "Why does a market plunge into endless chaos when everyone rationally adjusts prices based on the latest information?",
+          "story": [
+            "Professor Baker stood in the center of an old university lecture hall, the blackboard covered in dizzying non-linear differential equations. On his desk sat a box of antique brass gears and a precise lever. The graduate students in the front rows sat upright, waiting for the famously rigorous mentor to kick off the final lecture of the semester. Clearing his throat, Professor Baker bypassed direct theory and instead told a tale of a remote island named 'Walras'.",
+            "Every morning, the islanders gathered in the central square for a grand commodity auction. Presided over by a venerable elder known as the 'auctioneer', the prices of all goods were initially unknown. The auctioneer called out a tentative price vector, and the residents calculated their excess demand for each item based on these numbers. If bread was in short supply, the auctioneer raised its price; if wheat was in surplus, he lowered it. No actual transactions were permitted until the excess demand vector across all markets converged to zero. Everyone waited for that perfect, simultaneous clearing price vector.",
+            "However, the rules of this auction were ruthlessly strict. The auctioneer had to call out prices fast enough, and the residents' expectations had to adjust smoothly. Crucially, the entire process relied on a hidden assumption: when prices suffered minor disturbances, the internal system had to possess enough stability to automatically pull the trajectory back to the center. Professor Baker turned around and chalked a formula representing the eigenvalues of the Jacobian matrix, noting that if all real parts were negative, the system would be asymptotically stable.",
+            "Day after day, the islanders awaited the auctioneer's decrees. Yet reality proved far harsher than ideal equations. One day, a sudden climate anomaly caused wheat yields to plummet, and panic over future uncertainty surged among the residents. The auctioneer began adjusting prices frantically, calling out numbers faster and faster, while the residents' reaction functions oscillated violently. Prices no longer converged smoothly; instead, they swung wildly between extreme values like wild horses. Not only did the excess demand fail to zero out, but it widened further, plunging the entire market into a state of chaotic turbulence.",
+            "\"Why does a pristine equilibrium turn into a catastrophe?\" Professor Baker stopped writing and scanned the room. \"We always believe the invisible hand guides all, but when dynamic adjustment paths encounter non-linear feedback, prices may never come to rest. This failure of prices and quantities to converge to a stable state during dynamic adjustment is the core phenomenon we explore today.\" He tapped the desk lightly, the brass gears ringing crisply in the vibration."
+          ],
+          "guess": {
+            "options": [
+              "Walrasian stability and the tâtonnement process",
+              "Nash equilibrium in boundedly rational games",
+              "Random walks in asset pricing models"
+            ],
+            "answer": 0
+          },
+          "quiz": {
+            "question": "In economics, when a market faces severe shocks and fails to automatically return to equilibrium through price adjustments, which traditional assumption is primarily violated?",
+            "options": [
+              "Continuity and asymptotic stability of the tâtonnement process",
+              "Strict monotonicity of consumer utility maximization",
+              "Constant returns to scale in production technology"
+            ],
+            "answer": 0,
+            "explanation": "Traditional Walrasian general equilibrium heavily relies on the successful convergence of the tâtonnement process; if the dynamic path is unstable, the market fails to achieve the expected equilibrium."
+          },
+          "reveal": {
+            "concept": "Walrasian stability",
+            "field": "Economics · Mathematical Economics",
+            "explanation": [
+              "Walrasian stability examines whether an economic system can automatically return to general equilibrium after a price disturbance. In this dynamic process, the direction of price adjustment depends on the sign of excess demand: when excess demand for a good is positive (shortage), its price should rise; otherwise, it falls.",
+              "Mathematically, letting $p$ denote the price vector and $z(p)$ the excess demand function, the speed of price adjustment can be expressed by the differential equation $\\frac{dp}{dt} = k z(p)$. Local stability depends on whether the real parts of the eigenvalues of the Jacobian matrix $\\frac{\\partial z}{\\partial p}$ are all negative. If any eigenvalue has a positive real part, minor price disturbances will be amplified, causing the system to diverge or become chaotic.",
+              "The famous Sonnenschein-Mantel-Debreu Theorem further indicates that without additional restrictions, the excess demand function of a general equilibrium model can approximate almost any continuous function, implying that the uniqueness and stability of market equilibrium are not guaranteed theoretically."
+            ],
+            "mapping": [
+              {
+                "from": "Central square auction on the remote island",
+                "to": "Walrasian general equilibrium framework"
+              },
+              {
+                "from": "Auctioneer calling prices based on excess demand",
+                "to": "Tâtonnement adjustment process"
+              },
+              {
+                "from": "Wildly swinging prices failing to converge",
+                "to": "Dynamic system instability and divergence"
+              }
+            ],
+            "limits": [
+              "The model assumes no trade takes place before equilibrium is reached (no out-of-equilibrium trading), ignoring how actual transactions during price imbalances affect path-dependent outcomes."
+            ],
+            "takeaway": "Price navigation requires time and stable feedback; if adjustments are too hasty or feedback fails, the invisible hand loses its way.",
+            "sources": [
+              {
+                "label": "Walrasian General Equilibrium - Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/economics/"
+              }
+            ]
+          }
+        },
+        "ja": {
+          "title": "見えざる手は絶対の網を織ることはできない",
+          "subtitle": "市場均衡と動態調整をめぐる不条理なオークション",
+          "hook": "なぜ全員が最新情報に基づいて合理的に価格を調整しているとき、市場は終わりなき混沌へと陥るのだろうか？",
+          "story": [
+            "ベーカー教授は古い大学の講義室の中央に立ち、黒板には目をくらむような非線形の微分方程式がびっしりと書かれていた。彼の机の上には、古い真鍮の歯車が入った箱と一本の精密なレバーが置かれている。最前列の大学院生たちは背筋を伸ばし、厳格さで知られる指導教員が今学期最後の講義の幕を開けるのを待っていた。ベーカー教授は咳払いをして直接理論に入るのではなく、「ワルラス」という名の孤島についての物語を語り始めた。",
+            "島の人々は毎朝中央広場に集まり、盛大な商品オークションを行った。このオークションは「オークション係」と呼ばれる人望厚い長老によって主宰されていた。すべての商品の価格はオークション開始時には不明である。オークション係は試行的な価格ベクトルを大声で呼び上げ、島民たちはその価格に基づいて各種商品の過剩需要を計算した。ある種のパンが供給不足であればオークション係はその価格を引き上げ、小麦が過剰であれば引き下げた。すべての市場の過剩需要ベクトルがゼロに収束するまで、実際の取引はいっさい許可されなかった。誰もが、すべての市場が同時に清算されるその完璧な均衡価格ベクトルの出現を待ち望んでいた。",
+            "しかし、このオークションの規則は極めて過酷であった。オークション係が価格を叫ぶ速度は十分に速く、島民の期待調整の速度は十分に滑らかでなければならなかった。さらに重要なことに、プロセス全体がひとつの暗黙の仮定に依存していた。それは、価格に微小な攪乱が生じた際、システム内部が自ら軌道を中央に引き戻す十分な安定性を備えているという点である。ベーカー教授は振り返り、ヤコビ行列の固有値を表す数式を黒板に書き、すべての実部が負であればシステムは漸近安定になると指摘した。",
+            "物語の島民たちは日増しにオークション係の指示を待った。しかし、現実のほうが理想的な方程式よりもはるかに残酷だった。ある日、気候の急変により小麦の収穫量が激減し、未来の不確実性に対する島民のパニックが急増した。オークション係は狂ったように価格調整を始め、呼値の速度はますます速くなり、島民の反応関数もそれに伴って激しく振動した。価格はもはや滑らかに収束せず、暴れ馬のようにいくつかの極端な数値の間で激しく揺れ動いた。過剰需要ベクトルはゼロになるどころかますます拡大し、市場全体が混沌とした混乱状態に陥った。",
+            "「なぜ完璧な均衡が災厄へと変貌してしまうのか？」ベーカー教授は書き手を止め、教室を見回した。「私たちは常に見えざる手がすべてを導いてくれると信じているが、動態調整の道筋が非線形フィードバックに直面するとき、価格は決して静止しないかもしれない。動態調整の過程において、価格と数量が安定状態に収束できないこの現象こそが、私たちが今日探求する核心である。」彼は机を軽く叩き、真鍮の歯車が振動の中で澄んだ音を響かせた。"
+          ],
+          "guess": {
+            "options": [
+              "ワルラス的安定性とタトヌマン過程",
+              "制限された合理性ゲームにおけるナッシュ均衡",
+              "資産価格モデルにおけるランダムウォーク"
+            ],
+            "answer": 0
+          },
+          "quiz": {
+            "question": "経済学において、市場が激しいショックに直面し、価格調整を通じて自動的に均衡へ戻れなくなったとき、これは主にどの伝統的な仮定に違反しているか？",
+            "options": [
+              "タトヌマン過程における連続性と漸近安定性",
+              "消費者の効用最大化における厳格な単調性",
+              "生産技術の規模に対する収穫不変の性質"
+            ],
+            "answer": 0,
+            "explanation": "従来のワルラス的一般均衡はタトヌマン（競売）過程の順調な収束に大きく依存しており、動態経路が不安定な場合、市場は期待される均衡に到達できない。"
+          },
+          "reveal": {
+            "concept": "ワルラス的安定性",
+            "field": "経済学 · 数理経済学",
+            "explanation": [
+              "ワルラス的安定性（Walrasian Stability）とは、経済システム一般均衡価格から乖離した後に、価格メカニズムを通じて自動的に均衡へ回帰できるかどうかを考察するものである。この動態過程において、価格の調整方向は超過需要の符号に依存する。ある商品の超過需要がゼロより大きい（供給不足）場合、その価格は上昇すべきであり、逆の場合は下落する。",
+              "数学的には、$p$ を価格ベクトル、$z(p)$ を超過需要関数とすると、価格の調整速度は微分方程式 $\\frac{dp}{dt} = k z(p)$ で表される。局所的安定性は、ヤコビ行列 $\\frac{\\partial z}{\\partial p}$ の固有値の実部がすべて負であるかどうかに依存する。もし固有値に正の実部が存在する場合、微小な価格の攪乱が拡大され、システムは発散するか混沌状態に陥る。",
+              "有名な「ソンネシャイン＝マンテル＝ドブルーの定理」（Sonnenschein-Mantel-Debreu Theorem）はさらに、追加の制限がない場合、一般均衡モデルの超過需要関数はほぼ任意の連続関数を近似できることを示しており、これは市場均衡の唯一性と安定性が理論的に保証されていないことを意味している。"
+            ],
+            "mapping": [
+              {
+                "from": "孤島の中央広場でのオークション",
+                "to": "ワルラス的一般均衡の枠組み"
+              },
+              {
+                "from": "超過需要に基づいて価格を呼ぶオークション係",
+                "to": "タトヌマン（競売）調整プロセス"
+              },
+              {
+                "from": "激しく揺れ動き収束しない価格",
+                "to": "動態システムの不安定性と発散"
+              }
+            ],
+            "limits": [
+              "このモデルは均衡が達成される前に取引が行われない（非均衡取引の不在）と仮定しており、現実の価格不均衡時の実際の取引が終点の経路依存性に与える影響を無視している。"
+            ],
+            "takeaway": "価格のナビゲーションには時間と安定したフィードバックが必要であり、調整が急ぎすぎたりフィードバックが破綻したりすると、見えざる手も道を見失う。",
+            "sources": [
+              {
+                "label": "Walrasian General Equilibrium - Stanford Encyclopedia of Philosophy",
+                "url": "https://plato.stanford.edu/entries/economics/"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
       "issue": 14,
       "date": "2026-12-26",
       "difficulty": "advanced",
