@@ -4,7 +4,7 @@ Idempotent: if today's story exists, do nothing. Validates schema before writing
 import json, os, sys, urllib.request, datetime, pathlib
 ROOT=pathlib.Path(__file__).resolve().parent.parent
 KEY=os.environ.get("GEMINI_API_KEY","")
-MODEL=os.environ.get("GEMINI_MODEL","gemini-2.5-flash")
+MODEL=os.environ.get("GEMINI_MODEL","gemini-3.5-flash-lite")
 today=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).date().isoformat()
 data=json.loads((ROOT/"data/stories.json").read_text())
 if data["stories"] and data["stories"][0].get("date")==today:
