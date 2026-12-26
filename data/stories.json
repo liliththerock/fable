@@ -3,205 +3,291 @@
     {
       "issue": 15,
       "date": "2026-12-27",
-      "difficulty": "advanced",
-      "title": "無形的手織不出絕對的網",
-      "subtitle": "一場關於市場均衡與動態調整的荒誕拍賣",
+      "difficulty": "intro",
+      "title": "一年只見一次的人",
+      "subtitle": "五十四個人的賬",
       "story": [
-        "貝克教授站在老舊的大學講堂中央，黑板上畫滿了令人眼花撩亂的非線性微分方程。他的桌上擺著一箱古老的黃銅齒輪和一根精密的槓桿。台下的研究生們正襟危坐，等待著這位以嚴謹著稱的導師揭開本學期最後一堂課的序幕。貝克教授清了清嗓子，沒有直接講述理論，而是講起了一座名為「瓦爾拉斯」的孤島。",
-        "島上的人們每天早上聚在中央廣場，進行一場盛大的商品拍賣。這場拍賣由一位德高望重的長老主持，他被稱為「拍賣員」。每種商品的價格在拍賣開始時都是未知的。拍賣員大聲喊出一個試探性的價格向量，島上的居民根據這個價格計算自己對各種商品的過剩需求。如果某種麵包供不應求，拍賣員就會提高它的價格；如果小麥過剩，他就會降低價格。在所有市場的過剩需求向量收斂到零之前，任何實際的交易都不被允許發生。所有人都在等待那個完美的、所有市場同時清倉的均衡價格向量出現。",
-        "然而，這場拍賣的規則極其苛刻。拍賣員喊價的速度必須足夠快，而居民們調整預期的速度必須足夠平滑。更重要的是，整個過程依賴於一個隱含的假設：當價格發生微小的擾動時，系統內部必須具備足夠的穩定性，能夠自動將偏離軌跡拉回中心。貝克教授轉過身，拿起粉筆在黑板上寫下了一個代表雅可比矩陣特徵值的公式，指出若矩陣的實部全為負，系統便能漸近穩定。",
-        "故事裡的島民們日復一日地等待著拍賣員的指令。可是，現實往往比理想方程更加殘酷。有一天，氣候突變，小麥的產量驟降，居民們對未來的不確定性恐慌劇增。拍賣員開始瘋狂地調整價格，喊價的速度越來越快，居民們的反應函數也隨之劇烈震盪。價格不再平穩收斂，而是像脫韁的野馬一樣在幾個極端數值之間劇烈擺動。過剩需求向量不僅沒有歸零，反而越擴越大，整個市場陷入了混亂的混沌狀態。",
-        "「為什麼完美的均衡會變成一場災難？」貝克教授停下粉筆，環視四周，「我們總是相信看不見的手會引導一切，但當系統的動態調整路徑遭遇非線性反饋時，價格可能永遠無法停歇。這種在動態調整過程中，價格與數量無法收斂至穩定狀態的現象，正是我們今天要探討的核心。」他輕輕敲了敲講桌，黃銅齒輪在震動中發出清脆的鳴響。"
+        "阿澄在城西的裝訂作坊做了四年學徒，冬天剛到，作坊因欠租關了門。她把工具包好，第一件事是去找最親近的人：姐姐、師傅，還有六個一起吃午飯的同門。八個人圍著她，有人借她房租，有人替她寫推薦信，師傅甚至把自己珍藏的骨摺刀塞進她手裡。",
+        "消息也很快來了。城北的印刷坊缺人，教會學校要修一批舊書，老街的紙店在招店員——三則消息，一天之內從三張嘴裡說出來。阿澄高興得睡不著，第二天一早逐一去問，結果三處都已有人捷足先登，或者根本不缺裝訂工。",
+        "接下來一星期，她問得更勤。姐姐每天下班替她打聽，師傅逢人便提她的名字，同門在飯桌上交換各自聽到的風聲。可名單越寫越長，消息卻越來越眼熟：同一間印刷坊被提了五次，同一間紙店被提了四次，繞來繞去，還是那三扇門。八個人像八面鏡子，照來照去，照的都是同一個院子。",
+        "阿澄這才看清一件事：她最親近的人，彼此也都認識。姐姐和師傅一起吃過年夜飯，同門的表哥正是紙店的夥計。她認識的人認識的人，大多還是她認識的人。大家真心想幫忙，手裡卻只有同一疊消息，傳得再快，也傳不出新東西。",
+        "年底，她去渡口買回鄉的船票。售票的阿渡她一年只見一次，連姓氏都叫不全，只知道他冬天守渡口、夏天跟船去下游的港鎮。排隊時兩人閒聊，阿渡隨口說，港鎮新開的海圖坊正愁找不到會線裝的人，船長們的地圖都等著修——他表妹在那裡管賬，上週還託他留意。",
+        "阿澄愣住了。這消息她身邊八個人沒有一個聽過，因為他們的圈子裡沒有船員、沒有港鎮的人、沒有海圖坊。阿渡與她的交情薄得像一張船票，卻恰好搭在兩個素不往來的圈子之間；消息要從那邊過來，只能走這一條細線。她請阿渡在票根背面寫下地址和表妹的名字——交情雖薄，總算年年見面，對方願意認她這個介紹。",
+        "開春後，阿澄在港鎮的海圖坊上了工。她後來常想，姐姐的房租、師傅的骨摺刀，是最親近的人把她托住，沒有他們，她撐不到年底；而改變去向的那句話，卻來自一年只見一次的人。托住一個人的，和把新消息送到她面前的，原來常常不是同一雙手。"
       ],
       "reveal": {
-        "concept": "塔爾博特效應"
+        "concept": "弱連結的力量",
+        "field": "社會學 · 社會網絡",
+        "explanation": [
+          "這個概念叫弱連結的力量，來自社會學家馬克·格蘭諾維特（Mark Granovetter）1973 年發表於《美國社會學期刊》的論文。他把人際連結的強弱定義為相處時間、情感強度、親密程度與互惠服務的組合：至親好友是強連結，泛泛之交是弱連結。他的核心主張是，強連結的兩端通常共享同一個圈子——你的好友彼此多半也認識——所以他們知道的消息你大多已經知道；弱連結則伸向你圈子之外，更可能帶來不重疊的新資訊。",
+          "論證的關鍵在三個人之間：若甲與乙、甲與丙都是強連結，乙與丙幾乎必然也會有連結（至少是弱連結），否則這個三人組合會很不穩定。由此可推：連接兩個群體的「橋樑」——兩群之間少數甚至唯一的通路——不可能是強連結，因為強連結的兩端總有其他共同熟人可以繞道；橋樑只能是弱連結。格蘭諾維特調查波士頓郊區換過工作的專業、技術與管理人員，在 54 位經由人際關係找到新工作、並回答見面頻率的人之中，常與消息來源見面（每週至少兩次）的只佔 16.7%（約 9 人），偶爾見面（一年多於一次、每週少於兩次）的佔 55.6%（30 人），很少見面（一年一次或更少）的佔 27.8%（15 人）。偶爾加很少合計 45 人，佔 83.3%——帶來工作消息的，多半不是天天見面的人。",
+          "半個世紀後，這個主張得到了大規模實驗檢驗。2022 年發表於《Science》的研究利用 LinkedIn「你可能認識的人」推薦演算法的隨機實驗，涵蓋五年間超過兩千萬名用戶、約二十億條新連結與六十萬份新工作，證實弱連結確實更能帶來工作流動。但關係不是越弱越好，而是倒 U 形：以共同朋友數衡量時，中等程度的弱連結最有用——太強，消息重疊；太弱，對方根本不會理你。此外效果因行業而異，數位化程度高的行業弱連結優勢明顯，數位化程度低的行業反而是強連結更能帶來工作。"
+        ],
+        "mapping": [
+          {
+            "from": "八個最親近的人彼此認識，消息繞來繞去還是那三扇門",
+            "to": "強連結的網絡高度重疊：好友的好友多半也是你的好友，資訊彼此冗餘"
+          },
+          {
+            "from": "姐姐借房租、師傅給骨摺刀，把阿澄托住",
+            "to": "強連結的價值在信任、情感與實質支援，而不是帶來新消息"
+          },
+          {
+            "from": "一年只見一次的阿渡，圈子裡有船員、港鎮與海圖坊",
+            "to": "弱連結伸向不同群體，帶來你圈子裡沒有的非冗餘資訊"
+          },
+          {
+            "from": "消息要從港鎮傳過來，只能走阿渡這一條細線",
+            "to": "橋樑或局部橋樑：兩個群體之間少數甚至唯一的通路，而橋樑只能是弱連結"
+          },
+          {
+            "from": "交情雖薄，年年見面，對方願意認這個介紹",
+            "to": "中等程度的弱連結最有用：夠遠，帶來新圈子；夠熟，對方願意回應"
+          }
+        ],
+        "limits": [
+          "弱連結不自動等於橋樑：一位泛泛之交若與你同屬一個圈子，消息同樣重疊；真正起作用的是連結是否跨越群體，而不只是交情深淺。故事也把圈子畫得邊界分明，現實中的網絡彼此交疊、還有演算法在中間篩選消息。原始調查樣本很小（54 人），且只涵蓋波士頓郊區的專業與管理人員，用見面頻率代替連結強度也只是粗略的代理指標。最後，強連結絕非無用：需要信任、擔保、長期照顧或複雜協助時，托住你的正是他們——弱連結贏的是新消息這一場，不是全部。"
+        ],
+        "takeaway": "最親近的人托住你，泛泛之交把世界的新消息送到你面前——兩種連結，各有各的用處。",
+        "sources": [
+          {
+            "label": "Granovetter, The Strength of Weak Ties, American Journal of Sociology (1973)",
+            "url": "https://doi.org/10.1086/225469"
+          },
+          {
+            "label": "Rajkumar et al., A causal test of the strength of weak ties, Science (2022)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/36107999/"
+          }
+        ]
       },
       "i18n": {
         "zh": {
-          "title": "無形的手織不出絕對的網",
-          "subtitle": "一場關於市場均衡與動態調整的荒誕拍賣",
-          "hook": "為什麼當所有人都根據最新資訊理性調整價格時，市場反而會陷入永無止境的混亂？",
+          "title": "一年只見一次的人",
+          "subtitle": "五十四個人的賬",
+          "hook": "找工作時，天天見面的至親好友帶來的消息，常常不如一年只碰面一次的人——為什麼？",
           "story": [
-            "貝克教授站在老舊的大學講堂中央，黑板上畫滿了令人眼花撩亂的非線性微分方程。他的桌上擺著一箱古老的黃銅齒輪和一根精密的槓桿。台下的研究生們正襟危坐，等待著這位以嚴謹著稱的導師揭開本學期最後一堂課的序幕。貝克教授清了清嗓子，沒有直接講述理論，而是講起了一座名為「瓦爾拉斯」的孤島。",
-            "島上的人們每天早上聚在中央廣場，進行一場盛大的商品拍賣。這場拍賣由一位德高望重的長老主持，他被稱為「拍賣員」。每種商品的價格在拍賣開始時都是未知的。拍賣員大聲喊出一個試探性的價格向量，島上的居民根據這個價格計算自己對各種商品的過剩需求。如果某種麵包供不應求，拍賣員就會提高它的價格；如果小麥過剩，他就會降低價格。在所有市場的過剩需求向量收斂到零之前，任何實際的交易都不被允許發生。所有人都在等待那個完美的、所有市場同時清倉的均衡價格向量出現。",
-            "然而，這場拍賣的規則極其苛刻。拍賣員喊價的速度必須足夠快，而居民們調整預期的速度必須足夠平滑。更重要的是，整個過程依賴於一個隱含的假設：當價格發生微小的擾動時，系統內部必須具備足夠的穩定性，能夠自動將偏離軌跡拉回中心。貝克教授轉過身，拿起粉筆在黑板上寫下了一個代表雅可比矩陣特徵值的公式，指出若矩陣的實部全為負，系統便能漸近穩定。",
-            "故事裡的島民們日復一日地等待著拍賣員的指令。可是，現實往往比理想方程更加殘酷。有一天，氣候突變，小麥的產量驟降，居民們對未來的不確定性恐慌劇增。拍賣員開始瘋狂地調整價格，喊價的速度越來越快，居民們的反應函數也隨之劇烈震盪。價格不再平穩收斂，而是像脫韁的野馬一樣在幾個極端數值之間劇烈擺動。過剩需求向量不僅沒有歸零，反而越擴越大，整個市場陷入了混亂的混沌狀態。",
-            "「為什麼完美的均衡會變成一場災難？」貝克教授停下粉筆，環視四周，「我們總是相信看不見的手會引導一切，但當系統的動態調整路徑遭遇非線性反饋時，價格可能永遠無法停歇。這種在動態調整過程中，價格與數量無法收斂至穩定狀態的現象，正是我們今天要探討的核心。」他輕輕敲了敲講桌，黃銅齒輪在震動中發出清脆的鳴響。"
+            "阿澄在城西的裝訂作坊做了四年學徒，冬天剛到，作坊因欠租關了門。她把工具包好，第一件事是去找最親近的人：姐姐、師傅，還有六個一起吃午飯的同門。八個人圍著她，有人借她房租，有人替她寫推薦信，師傅甚至把自己珍藏的骨摺刀塞進她手裡。",
+            "消息也很快來了。城北的印刷坊缺人，教會學校要修一批舊書，老街的紙店在招店員——三則消息，一天之內從三張嘴裡說出來。阿澄高興得睡不著，第二天一早逐一去問，結果三處都已有人捷足先登，或者根本不缺裝訂工。",
+            "接下來一星期，她問得更勤。姐姐每天下班替她打聽，師傅逢人便提她的名字，同門在飯桌上交換各自聽到的風聲。可名單越寫越長，消息卻越來越眼熟：同一間印刷坊被提了五次，同一間紙店被提了四次，繞來繞去，還是那三扇門。八個人像八面鏡子，照來照去，照的都是同一個院子。",
+            "阿澄這才看清一件事：她最親近的人，彼此也都認識。姐姐和師傅一起吃過年夜飯，同門的表哥正是紙店的夥計。她認識的人認識的人，大多還是她認識的人。大家真心想幫忙，手裡卻只有同一疊消息，傳得再快，也傳不出新東西。",
+            "年底，她去渡口買回鄉的船票。售票的阿渡她一年只見一次，連姓氏都叫不全，只知道他冬天守渡口、夏天跟船去下游的港鎮。排隊時兩人閒聊，阿渡隨口說，港鎮新開的海圖坊正愁找不到會線裝的人，船長們的地圖都等著修——他表妹在那裡管賬，上週還託他留意。",
+            "阿澄愣住了。這消息她身邊八個人沒有一個聽過，因為他們的圈子裡沒有船員、沒有港鎮的人、沒有海圖坊。阿渡與她的交情薄得像一張船票，卻恰好搭在兩個素不往來的圈子之間；消息要從那邊過來，只能走這一條細線。她請阿渡在票根背面寫下地址和表妹的名字——交情雖薄，總算年年見面，對方願意認她這個介紹。",
+            "開春後，阿澄在港鎮的海圖坊上了工。她後來常想，姐姐的房租、師傅的骨摺刀，是最親近的人把她托住，沒有他們，她撐不到年底；而改變去向的那句話，卻來自一年只見一次的人。托住一個人的，和把新消息送到她面前的，原來常常不是同一雙手。"
           ],
           "guess": {
             "options": [
-              "一般均衡的穩定性與塔頓納奇過程",
-              "有限理性博弈中的納什均衡",
-              "資產定價模型中的隨機漫步"
+              "鄧巴數",
+              "弱連結的力量",
+              "六度分隔"
             ],
-            "answer": 0
+            "answer": 1
           },
           "quiz": {
-            "question": "在經濟學中，當市場面臨劇烈衝擊而無法透過價格調整自動回到均衡時，這主要違反了哪一項傳統假設？",
+            "question": "你想轉到一個全新的行業打聽真實情況，下列哪種做法最可能帶來你圈子裡沒有的新消息？",
             "options": [
-              "拍賣過程中的連續性與漸近穩定性",
-              "消費者效用最大化的嚴格遞增性",
-              "生產技術規模報酬不變的性質"
+              "私訊一位毫無共同朋友、素未謀面的陌生人，請他傾囊相授",
+              "每天追問同部門的至交好友，請他們把聽到的消息再講一遍",
+              "聯絡一位如今在那個行業、一年只見一兩次的舊同學，請他介紹或聊聊"
             ],
-            "answer": 0,
-            "explanation": "傳統瓦爾拉斯一般均衡高度依賴拍賣過程（Tattonnement）能夠順利收斂，若動態路徑不穩定，市場便無法實現預期的均衡。"
+            "answer": 2,
+            "explanation": "舊同學身在另一個圈子，消息不與你的重疊，又有足夠的舊交情願意回應——這正是橋樑所在的位置。"
           },
           "reveal": {
-            "concept": "瓦爾拉斯穩定性",
-            "field": "經濟學 · 數理經濟學",
+            "concept": "弱連結的力量",
+            "field": "社會學 · 社會網絡",
             "explanation": [
-              "瓦爾拉斯穩定性（Walrasian Stability）探討的是經濟系統在偏離一般均衡價格後，能否透過價格機制自動回歸均衡。在這種動態過程中，價格的調整方向取決於過剩需求的符號：當某商品的過剩需求大於零（供不應求），其價格應當上升；反之則下降。",
-              "數學上，若以 $p$ 代表價格向量，$z(p)$ 代表過剩需求函數，價格調整的速度可表示為微分方程 $\\frac{dp}{dt} = k z(p)$。系統的局部穩定性取決於雅可比矩陣 $\\frac{\\partial z}{\\partial p}$ 的特徵值實部是否全為負數。若特徵值具備正實部，微小的價格擾動將被放大，導致系統發散或陷入混沌。",
-              "著名的「申森-芒特定理」（Sonneschein-Mantel-Debreu Theorem）進一步指出，若無額外限制，一般均衡模型的過剩需求函數幾乎可以擬合任意連續函數，這意味著市場均衡的唯一性與穩定性在理論上並非必然。"
+              "這個概念叫弱連結的力量，來自社會學家馬克·格蘭諾維特（Mark Granovetter）1973 年發表於《美國社會學期刊》的論文。他把人際連結的強弱定義為相處時間、情感強度、親密程度與互惠服務的組合：至親好友是強連結，泛泛之交是弱連結。他的核心主張是，強連結的兩端通常共享同一個圈子——你的好友彼此多半也認識——所以他們知道的消息你大多已經知道；弱連結則伸向你圈子之外，更可能帶來不重疊的新資訊。",
+              "論證的關鍵在三個人之間：若甲與乙、甲與丙都是強連結，乙與丙幾乎必然也會有連結（至少是弱連結），否則這個三人組合會很不穩定。由此可推：連接兩個群體的「橋樑」——兩群之間少數甚至唯一的通路——不可能是強連結，因為強連結的兩端總有其他共同熟人可以繞道；橋樑只能是弱連結。格蘭諾維特調查波士頓郊區換過工作的專業、技術與管理人員，在 54 位經由人際關係找到新工作、並回答見面頻率的人之中，常與消息來源見面（每週至少兩次）的只佔 16.7%（約 9 人），偶爾見面（一年多於一次、每週少於兩次）的佔 55.6%（30 人），很少見面（一年一次或更少）的佔 27.8%（15 人）。偶爾加很少合計 45 人，佔 83.3%——帶來工作消息的，多半不是天天見面的人。",
+              "半個世紀後，這個主張得到了大規模實驗檢驗。2022 年發表於《Science》的研究利用 LinkedIn「你可能認識的人」推薦演算法的隨機實驗，涵蓋五年間超過兩千萬名用戶、約二十億條新連結與六十萬份新工作，證實弱連結確實更能帶來工作流動。但關係不是越弱越好，而是倒 U 形：以共同朋友數衡量時，中等程度的弱連結最有用——太強，消息重疊；太弱，對方根本不會理你。此外效果因行業而異，數位化程度高的行業弱連結優勢明顯，數位化程度低的行業反而是強連結更能帶來工作。"
             ],
             "mapping": [
               {
-                "from": "孤島的中央廣場拍賣",
-                "to": "瓦爾拉斯一般均衡框架"
+                "from": "八個最親近的人彼此認識，消息繞來繞去還是那三扇門",
+                "to": "強連結的網絡高度重疊：好友的好友多半也是你的好友，資訊彼此冗餘"
               },
               {
-                "from": "拍賣員根據過剩需求喊價",
-                "to": "塔頓納奇（Tattonnement）調整過程"
+                "from": "姐姐借房租、師傅給骨摺刀，把阿澄托住",
+                "to": "強連結的價值在信任、情感與實質支援，而不是帶來新消息"
               },
               {
-                "from": "價格劇烈擺動無法收斂",
-                "to": "動態系統不穩定與發散"
+                "from": "一年只見一次的阿渡，圈子裡有船員、港鎮與海圖坊",
+                "to": "弱連結伸向不同群體，帶來你圈子裡沒有的非冗餘資訊"
+              },
+              {
+                "from": "消息要從港鎮傳過來，只能走阿渡這一條細線",
+                "to": "橋樑或局部橋樑：兩個群體之間少數甚至唯一的通路，而橋樑只能是弱連結"
+              },
+              {
+                "from": "交情雖薄，年年見面，對方願意認這個介紹",
+                "to": "中等程度的弱連結最有用：夠遠，帶來新圈子；夠熟，對方願意回應"
               }
             ],
             "limits": [
-              "此模型假設交易在均衡達成前不發生（無非均衡交易），忽略了現實中價格不平衡時的實際成交對終點的路徑依賴影響。"
+              "弱連結不自動等於橋樑：一位泛泛之交若與你同屬一個圈子，消息同樣重疊；真正起作用的是連結是否跨越群體，而不只是交情深淺。故事也把圈子畫得邊界分明，現實中的網絡彼此交疊、還有演算法在中間篩選消息。原始調查樣本很小（54 人），且只涵蓋波士頓郊區的專業與管理人員，用見面頻率代替連結強度也只是粗略的代理指標。最後，強連結絕非無用：需要信任、擔保、長期照顧或複雜協助時，托住你的正是他們——弱連結贏的是新消息這一場，不是全部。"
             ],
-            "takeaway": "價格的導航需要時間與穩定的反饋，若調整過急或反饋失控，看不見的手也會迷失方向。",
+            "takeaway": "最親近的人托住你，泛泛之交把世界的新消息送到你面前——兩種連結，各有各的用處。",
             "sources": [
               {
-                "label": "Walrasian General Equilibrium - Stanford Encyclopedia of Philosophy",
-                "url": "https://plato.stanford.edu/entries/economics/"
+                "label": "Granovetter, The Strength of Weak Ties, American Journal of Sociology (1973)",
+                "url": "https://doi.org/10.1086/225469"
+              },
+              {
+                "label": "Rajkumar et al., A causal test of the strength of weak ties, Science (2022)",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/36107999/"
               }
             ]
           }
         },
         "en": {
-          "title": "The Invisible Hand Cannot Weft an Absolute Web",
-          "subtitle": "An absurd auction on market equilibrium and dynamic adjustment",
-          "hook": "Why does a market plunge into endless chaos when everyone rationally adjusts prices based on the latest information?",
+          "title": "The Person She Saw Once a Year",
+          "subtitle": "An account of fifty-four people",
+          "hook": "When you are looking for work, why do the friends you see every day so often bring less news than someone you meet once a year?",
           "story": [
-            "Professor Baker stood in the center of an old university lecture hall, the blackboard covered in dizzying non-linear differential equations. On his desk sat a box of antique brass gears and a precise lever. The graduate students in the front rows sat upright, waiting for the famously rigorous mentor to kick off the final lecture of the semester. Clearing his throat, Professor Baker bypassed direct theory and instead told a tale of a remote island named 'Walras'.",
-            "Every morning, the islanders gathered in the central square for a grand commodity auction. Presided over by a venerable elder known as the 'auctioneer', the prices of all goods were initially unknown. The auctioneer called out a tentative price vector, and the residents calculated their excess demand for each item based on these numbers. If bread was in short supply, the auctioneer raised its price; if wheat was in surplus, he lowered it. No actual transactions were permitted until the excess demand vector across all markets converged to zero. Everyone waited for that perfect, simultaneous clearing price vector.",
-            "However, the rules of this auction were ruthlessly strict. The auctioneer had to call out prices fast enough, and the residents' expectations had to adjust smoothly. Crucially, the entire process relied on a hidden assumption: when prices suffered minor disturbances, the internal system had to possess enough stability to automatically pull the trajectory back to the center. Professor Baker turned around and chalked a formula representing the eigenvalues of the Jacobian matrix, noting that if all real parts were negative, the system would be asymptotically stable.",
-            "Day after day, the islanders awaited the auctioneer's decrees. Yet reality proved far harsher than ideal equations. One day, a sudden climate anomaly caused wheat yields to plummet, and panic over future uncertainty surged among the residents. The auctioneer began adjusting prices frantically, calling out numbers faster and faster, while the residents' reaction functions oscillated violently. Prices no longer converged smoothly; instead, they swung wildly between extreme values like wild horses. Not only did the excess demand fail to zero out, but it widened further, plunging the entire market into a state of chaotic turbulence.",
-            "\"Why does a pristine equilibrium turn into a catastrophe?\" Professor Baker stopped writing and scanned the room. \"We always believe the invisible hand guides all, but when dynamic adjustment paths encounter non-linear feedback, prices may never come to rest. This failure of prices and quantities to converge to a stable state during dynamic adjustment is the core phenomenon we explore today.\" He tapped the desk lightly, the brass gears ringing crisply in the vibration."
+            "Cheng had been an apprentice at a bookbinding workshop in the west of the city for four years when, just as winter arrived, the workshop closed over unpaid rent. She packed her tools and went first to the people closest to her: her elder sister, her master, and the six fellow apprentices she ate lunch with every day. Eight people gathered round her. One lent her the rent, another wrote her a letter of recommendation, and her master pressed his treasured bone folder into her hand.",
+            "News came quickly, too. A printing house in the north of the city needed hands; the mission school wanted a batch of old books repaired; the paper shop on the old street was hiring. Three pieces of news, spoken by three different mouths within a single day. Cheng could hardly sleep for excitement, but when she went to ask at all three places the next morning, every post had already been taken, or had never needed a bookbinder at all.",
+            "Over the following week she asked harder. Her sister made enquiries after work every day, her master mentioned her name to everyone he met, and her fellow apprentices traded whatever they had heard over the dinner table. Yet the longer her list grew, the more familiar the news became: the same printing house mentioned five times, the same paper shop four times, and round and round it went, always the same three doors. Eight people were like eight mirrors, reflecting one another, and all of them showed the same courtyard.",
+            "Then Cheng saw something clearly: the people closest to her all knew one another, too. Her sister and her master had shared a New Year's Eve dinner; a fellow apprentice's cousin was the clerk at the paper shop. The people her people knew were mostly people she already knew. Everyone truly wanted to help, but they all held the same small stack of news, and however fast it circulated, it could not circulate into anything new.",
+            "At the end of the year she went to the ferry landing to buy a ticket home. The ticket seller, Du, was someone she saw once a year; she could not even have given his full name. She knew only that he kept the landing in winter and sailed downriver to the port town in summer. Chatting in the queue, Du mentioned in passing that the new chart-maker's shop in the port town was desperate for someone who could sew bindings — the captains' charts were all waiting for repair — and that his cousin, who kept the shop's accounts, had asked him only last week to keep an eye out.",
+            "Cheng stood still. None of her eight people had ever heard this news, because their circle contained no sailors, no one from the port town, no chart-maker's shop. Her acquaintance with Du was as thin as a ferry ticket, yet it happened to lie across the gap between two circles that never met; for news to cross from that side to hers, this one fine thread was the only way. She asked Du to write the address and his cousin's name on the back of her ticket stub — the tie was thin, but they did meet every year, and that was enough for the introduction to be honoured.",
+            "That spring, Cheng started work at the chart-maker's shop in the port town. She often thought afterwards that her sister's rent money and her master's bone folder were how the people closest to her had held her up — without them she would never have lasted until the end of the year — while the sentence that changed her direction had come from a man she saw once a year. The hands that hold a person up, it turns out, are often not the hands that bring her news of the wider world."
           ],
           "guess": {
             "options": [
-              "Walrasian stability and the tâtonnement process",
-              "Nash equilibrium in boundedly rational games",
-              "Random walks in asset pricing models"
+              "Dunbar's number",
+              "The strength of weak ties",
+              "Six degrees of separation"
             ],
-            "answer": 0
+            "answer": 1
           },
           "quiz": {
-            "question": "In economics, when a market faces severe shocks and fails to automatically return to equilibrium through price adjustments, which traditional assumption is primarily violated?",
+            "question": "You want to learn what a completely new industry is really like. Which approach is most likely to bring you news your own circle does not already have?",
             "options": [
-              "Continuity and asymptotic stability of the tâtonnement process",
-              "Strict monotonicity of consumer utility maximization",
-              "Constant returns to scale in production technology"
+              "Message a total stranger with no mutual friends and ask them to tell you everything",
+              "Ask your closest colleagues every day to repeat what they have heard",
+              "Contact a former classmate who now works in that industry and whom you see once or twice a year, and ask for an introduction or a chat"
             ],
-            "answer": 0,
-            "explanation": "Traditional Walrasian general equilibrium heavily relies on the successful convergence of the tâtonnement process; if the dynamic path is unstable, the market fails to achieve the expected equilibrium."
+            "answer": 2,
+            "explanation": "The former classmate stands in a different circle, so their news does not overlap with yours, yet the old tie is strong enough that they will respond — that is exactly where a bridge sits."
           },
           "reveal": {
-            "concept": "Walrasian stability",
-            "field": "Economics · Mathematical Economics",
+            "concept": "The Strength of Weak Ties",
+            "field": "Sociology · Social Networks",
             "explanation": [
-              "Walrasian stability examines whether an economic system can automatically return to general equilibrium after a price disturbance. In this dynamic process, the direction of price adjustment depends on the sign of excess demand: when excess demand for a good is positive (shortage), its price should rise; otherwise, it falls.",
-              "Mathematically, letting $p$ denote the price vector and $z(p)$ the excess demand function, the speed of price adjustment can be expressed by the differential equation $\\frac{dp}{dt} = k z(p)$. Local stability depends on whether the real parts of the eigenvalues of the Jacobian matrix $\\frac{\\partial z}{\\partial p}$ are all negative. If any eigenvalue has a positive real part, minor price disturbances will be amplified, causing the system to diverge or become chaotic.",
-              "The famous Sonnenschein-Mantel-Debreu Theorem further indicates that without additional restrictions, the excess demand function of a general equilibrium model can approximate almost any continuous function, implying that the uniqueness and stability of market equilibrium are not guaranteed theoretically."
+              "The concept is the strength of weak ties, from sociologist Mark Granovetter's 1973 paper in the American Journal of Sociology. He defined the strength of a tie as a combination of time spent together, emotional intensity, intimacy, and reciprocal services: close friends and family are strong ties, mere acquaintances are weak ties. His central claim is that the two ends of a strong tie usually share the same circle — your close friends mostly know one another — so what they know, you mostly know already. Weak ties reach outside your circle and are therefore more likely to carry information that is not redundant.",
+              "The key step concerns three people at a time: if A is strongly tied to both B and C, then B and C will almost always be tied to each other as well, at least weakly, because the alternative is an unstable triad. It follows that a bridge — one of the few, or the only, paths between two groups — cannot be a strong tie, since the ends of a strong tie always have mutual acquaintances offering a way around; bridges must be weak ties. Granovetter surveyed professional, technical, and managerial job changers in a Boston suburb. Among the 54 who had found their new job through a personal contact and reported how often they saw that contact, only 16.7% (about 9 people) saw them often, at least twice a week; 55.6% (30 people) saw them occasionally, more than once a year but less than twice a week; and 27.8% (15 people) saw them rarely, once a year or less. Occasionally plus rarely makes 45 of the 54, or 83.3% — the news of a job usually arrived through someone not seen every day.",
+              "Half a century later the claim received a large-scale experimental test. A 2022 study in Science used randomised experiments in LinkedIn's 'People You May Know' recommendation algorithm, covering more than 20 million users over five years, some two billion new ties, and 600,000 new jobs, and confirmed that weak ties do produce more job mobility. But the relationship is not 'the weaker, the better'; it is an inverted U. Measured by mutual connections, moderately weak ties were the most useful — too strong and the information overlaps, too weak and nobody responds. The effect also varies by industry: weak ties help most in highly digital industries, while in less digital ones strong ties produced more job mobility."
             ],
             "mapping": [
               {
-                "from": "Central square auction on the remote island",
-                "to": "Walrasian general equilibrium framework"
+                "from": "Her eight closest people all know one another, and the news goes round to the same three doors",
+                "to": "Strong ties form heavily overlapping networks: your friends' friends are mostly your friends, so their information is redundant"
               },
               {
-                "from": "Auctioneer calling prices based on excess demand",
-                "to": "Tâtonnement adjustment process"
+                "from": "Her sister's rent money and her master's bone folder hold Cheng up",
+                "to": "The value of strong ties is trust, emotional support, and material help, not new information"
               },
               {
-                "from": "Wildly swinging prices failing to converge",
-                "to": "Dynamic system instability and divergence"
+                "from": "Du, seen once a year, moves among sailors, the port town, and the chart-maker's shop",
+                "to": "Weak ties reach into different groups and carry non-redundant information your circle lacks"
+              },
+              {
+                "from": "News from the port town can only cross along this one fine thread",
+                "to": "A bridge or local bridge: one of the few or the only paths between two groups, and bridges can only be weak ties"
+              },
+              {
+                "from": "The tie is thin, but they meet every year, so the introduction is honoured",
+                "to": "Moderately weak ties work best: distant enough to reach a new circle, familiar enough to get a response"
               }
             ],
             "limits": [
-              "The model assumes no trade takes place before equilibrium is reached (no out-of-equilibrium trading), ignoring how actual transactions during price imbalances affect path-dependent outcomes."
+              "A weak tie is not automatically a bridge: an acquaintance inside your own circle carries the same redundant news, so what matters is whether a tie crosses between groups, not merely how shallow it is. The story also draws circles with clean edges, while real networks overlap and algorithms filter what reaches you. The original survey was small — 54 people, all professional or managerial workers in one Boston suburb — and frequency of contact is only a rough proxy for tie strength. Finally, strong ties are far from useless: when what you need is trust, a guarantee, long-term care, or complex help, they are the ones who hold you up. Weak ties win the contest for new information, not every contest."
             ],
-            "takeaway": "Price navigation requires time and stable feedback; if adjustments are too hasty or feedback fails, the invisible hand loses its way.",
+            "takeaway": "The people closest to you hold you up; your acquaintances bring you news of the wider world — each kind of tie has its own work to do.",
             "sources": [
               {
-                "label": "Walrasian General Equilibrium - Stanford Encyclopedia of Philosophy",
-                "url": "https://plato.stanford.edu/entries/economics/"
+                "label": "Granovetter, The Strength of Weak Ties, American Journal of Sociology (1973)",
+                "url": "https://doi.org/10.1086/225469"
+              },
+              {
+                "label": "Rajkumar et al., A causal test of the strength of weak ties, Science (2022)",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/36107999/"
               }
             ]
           }
         },
         "ja": {
-          "title": "見えざる手は絶対の網を織ることはできない",
-          "subtitle": "市場均衡と動態調整をめぐる不条理なオークション",
-          "hook": "なぜ全員が最新情報に基づいて合理的に価格を調整しているとき、市場は終わりなき混沌へと陥るのだろうか？",
+          "title": "年に一度だけ会う人",
+          "subtitle": "五十四人の勘定",
+          "hook": "仕事を探すとき、毎日会う親しい友人よりも、年に一度しか会わない人のほうが新しい知らせを持ってくるのは、なぜだろう？",
           "story": [
-            "ベーカー教授は古い大学の講義室の中央に立ち、黒板には目をくらむような非線形の微分方程式がびっしりと書かれていた。彼の机の上には、古い真鍮の歯車が入った箱と一本の精密なレバーが置かれている。最前列の大学院生たちは背筋を伸ばし、厳格さで知られる指導教員が今学期最後の講義の幕を開けるのを待っていた。ベーカー教授は咳払いをして直接理論に入るのではなく、「ワルラス」という名の孤島についての物語を語り始めた。",
-            "島の人々は毎朝中央広場に集まり、盛大な商品オークションを行った。このオークションは「オークション係」と呼ばれる人望厚い長老によって主宰されていた。すべての商品の価格はオークション開始時には不明である。オークション係は試行的な価格ベクトルを大声で呼び上げ、島民たちはその価格に基づいて各種商品の過剩需要を計算した。ある種のパンが供給不足であればオークション係はその価格を引き上げ、小麦が過剰であれば引き下げた。すべての市場の過剩需要ベクトルがゼロに収束するまで、実際の取引はいっさい許可されなかった。誰もが、すべての市場が同時に清算されるその完璧な均衡価格ベクトルの出現を待ち望んでいた。",
-            "しかし、このオークションの規則は極めて過酷であった。オークション係が価格を叫ぶ速度は十分に速く、島民の期待調整の速度は十分に滑らかでなければならなかった。さらに重要なことに、プロセス全体がひとつの暗黙の仮定に依存していた。それは、価格に微小な攪乱が生じた際、システム内部が自ら軌道を中央に引き戻す十分な安定性を備えているという点である。ベーカー教授は振り返り、ヤコビ行列の固有値を表す数式を黒板に書き、すべての実部が負であればシステムは漸近安定になると指摘した。",
-            "物語の島民たちは日増しにオークション係の指示を待った。しかし、現実のほうが理想的な方程式よりもはるかに残酷だった。ある日、気候の急変により小麦の収穫量が激減し、未来の不確実性に対する島民のパニックが急増した。オークション係は狂ったように価格調整を始め、呼値の速度はますます速くなり、島民の反応関数もそれに伴って激しく振動した。価格はもはや滑らかに収束せず、暴れ馬のようにいくつかの極端な数値の間で激しく揺れ動いた。過剰需要ベクトルはゼロになるどころかますます拡大し、市場全体が混沌とした混乱状態に陥った。",
-            "「なぜ完璧な均衡が災厄へと変貌してしまうのか？」ベーカー教授は書き手を止め、教室を見回した。「私たちは常に見えざる手がすべてを導いてくれると信じているが、動態調整の道筋が非線形フィードバックに直面するとき、価格は決して静止しないかもしれない。動態調整の過程において、価格と数量が安定状態に収束できないこの現象こそが、私たちが今日探求する核心である。」彼は机を軽く叩き、真鍮の歯車が振動の中で澄んだ音を響かせた。"
+            "阿澄は街の西にある製本工房で四年、徒弟をしていた。冬が来たばかりの頃、工房は家賃を滞納して閉まってしまった。彼女は道具を包み、まず最も親しい人たちのところへ行った。姉、師匠、そして毎日一緒に昼食をとる六人の同門である。八人が彼女を囲み、ある者は家賃を貸し、ある者は推薦状を書き、師匠は大切にしていた骨べらを彼女の手に握らせた。",
+            "知らせもすぐに来た。街の北の印刷所が人手を探している、教会学校が古い本の修理を頼みたい、旧市街の紙屋が店員を募集している。一日のうちに三つの知らせが三つの口から語られた。阿澄はうれしくて眠れなかったが、翌朝三か所すべてを訪ねると、どこもすでに人が決まっていたか、そもそも製本工を必要としていなかった。",
+            "次の週、彼女はもっと熱心に尋ね回った。姉は毎日仕事帰りに聞いて回り、師匠は会う人ごとに彼女の名前を出し、同門は食卓で聞いた話を交換した。ところが名簿が長くなるほど、知らせは見覚えのあるものばかりになった。同じ印刷所が五回、同じ紙屋が四回話題に上り、ぐるぐる回って、いつも同じ三つの扉だった。八人は八枚の鏡のようで、互いを映し合い、どの鏡も同じ中庭を映していた。",
+            "そのとき阿澄ははっきりと気づいた。最も親しい人たちは、互い同士も知り合いなのだ。姉と師匠は一緒に大晦日の夕食を囲んだことがあり、同門のいとこは紙屋の店員だった。彼女の知り合いの知り合いは、たいてい彼女がすでに知っている人だった。みな本気で助けたいと思っていたが、手にしているのは同じ小さな知らせの束で、どれほど速く回っても、新しいものには回らなかった。",
+            "年末、彼女は帰省の船の切符を買いに渡し場へ行った。切符売りの阿渡とは年に一度しか会わず、名字すら正確には言えなかった。冬は渡し場を守り、夏は船に乗って下流の港町へ行く、ということだけ知っていた。列に並んで雑談するうち、阿渡がふと言った。港町に新しくできた海図屋が、糸綴じのできる人を探して困っている。船長たちの海図が修理を待っているのだ。そこの帳簿を預かるいとこが、先週も気にかけてほしいと頼んでいたという。",
+            "阿澄は立ち止まった。この知らせを、身近な八人の誰も聞いたことがなかった。彼らの輪の中には船乗りも、港町の人も、海図屋もいなかったからだ。阿渡との付き合いは船の切符ほど薄かったが、ちょうど往来のない二つの輪のあいだに架かっていた。あちら側の知らせがこちらへ渡るには、この一本の細い糸しか道がなかった。彼女は切符の半券の裏に住所といとこの名前を書いてもらった。付き合いは薄くても、毎年顔を合わせている。それで紹介は通った。",
+            "春になって、阿澄は港町の海図屋で働き始めた。後になって彼女はよく考えた。姉の家賃と師匠の骨べらは、最も親しい人たちが彼女を支えたということであり、それがなければ年末まで持ちこたえられなかった。一方、進む方向を変えた一言は、年に一度しか会わない人から来た。人を支える手と、広い世界の知らせを届ける手は、たいてい同じ手ではないのだ。"
           ],
           "guess": {
             "options": [
-              "ワルラス的安定性とタトヌマン過程",
-              "制限された合理性ゲームにおけるナッシュ均衡",
-              "資産価格モデルにおけるランダムウォーク"
+              "ダンバー数",
+              "弱い紐帯の強さ",
+              "六次の隔たり"
             ],
-            "answer": 0
+            "answer": 1
           },
           "quiz": {
-            "question": "経済学において、市場が激しいショックに直面し、価格調整を通じて自動的に均衡へ戻れなくなったとき、これは主にどの伝統的な仮定に違反しているか？",
+            "question": "まったく新しい業界の実情を知りたいとき、自分の輪の中にない知らせをもたらしやすいのはどれか？",
             "options": [
-              "タトヌマン過程における連続性と漸近安定性",
-              "消費者の効用最大化における厳格な単調性",
-              "生産技術の規模に対する収穫不変の性質"
+              "共通の友人もいない、会ったこともない他人に連絡し、すべてを教えてほしいと頼む",
+              "同じ部署の親友に毎日、聞いた話をもう一度話してほしいと尋ねる",
+              "いまその業界で働き、年に一、二度しか会わない旧友に連絡し、紹介や話を頼む"
             ],
-            "answer": 0,
-            "explanation": "従来のワルラス的一般均衡はタトヌマン（競売）過程の順調な収束に大きく依存しており、動態経路が不安定な場合、市場は期待される均衡に到達できない。"
+            "answer": 2,
+            "explanation": "旧友は別の輪の中にいるので知らせが重ならず、しかも応えてくれるだけの昔の付き合いがある。それこそが橋の位置である。"
           },
           "reveal": {
-            "concept": "ワルラス的安定性",
-            "field": "経済学 · 数理経済学",
+            "concept": "弱い紐帯の強さ",
+            "field": "社会学 · 社会ネットワーク",
             "explanation": [
-              "ワルラス的安定性（Walrasian Stability）とは、経済システム一般均衡価格から乖離した後に、価格メカニズムを通じて自動的に均衡へ回帰できるかどうかを考察するものである。この動態過程において、価格の調整方向は超過需要の符号に依存する。ある商品の超過需要がゼロより大きい（供給不足）場合、その価格は上昇すべきであり、逆の場合は下落する。",
-              "数学的には、$p$ を価格ベクトル、$z(p)$ を超過需要関数とすると、価格の調整速度は微分方程式 $\\frac{dp}{dt} = k z(p)$ で表される。局所的安定性は、ヤコビ行列 $\\frac{\\partial z}{\\partial p}$ の固有値の実部がすべて負であるかどうかに依存する。もし固有値に正の実部が存在する場合、微小な価格の攪乱が拡大され、システムは発散するか混沌状態に陥る。",
-              "有名な「ソンネシャイン＝マンテル＝ドブルーの定理」（Sonnenschein-Mantel-Debreu Theorem）はさらに、追加の制限がない場合、一般均衡モデルの超過需要関数はほぼ任意の連続関数を近似できることを示しており、これは市場均衡の唯一性と安定性が理論的に保証されていないことを意味している。"
+              "この概念は「弱い紐帯の強さ」といい、社会学者マーク・グラノヴェター（Mark Granovetter）が1973年に『アメリカ社会学雑誌』へ発表した論文に由来する。彼は人間関係の強さを、一緒に過ごす時間、感情の強さ、親密さ、互恵的なサービスの組み合わせとして定義した。家族や親友は強い紐帯、顔見知り程度の相手は弱い紐帯である。中心的な主張はこうだ。強い紐帯の両端はたいてい同じ輪を共有している。親友同士も互いに知り合いであることが多いため、彼らが知っていることは大抵あなたも知っている。弱い紐帯はあなたの輪の外へ伸びるので、重ならない新しい情報を運びやすい。",
+              "議論の要は三人の関係にある。甲が乙とも丙とも強く結ばれているなら、乙と丙のあいだにも少なくとも弱い紐帯がほぼ必ず存在する。そうでない三人組は不安定だからである。ここから、二つの集団をつなぐ「橋」——集団間の数少ない、あるいは唯一の通路——は強い紐帯ではありえないことが導かれる。強い紐帯の両端には迂回路となる共通の知人が常いるため、橋は弱い紐帯でしかありえない。グラノヴェターはボストン郊外で転職した専門職・技術職・管理職を調査した。人づてに新しい仕事を見つけ、相手と会う頻度を答えた54人のうち、その相手とよく会う（週に少なくとも二回）のは16.7％（約9人）だけだった。時々会う（年に一回より多く、週に二回未満）が55.6％（30人）、めったに会わない（年に一回以下）が27.8％（15人）である。時々とめったにを合わせると54人中45人、83.3％になる。仕事の知らせは、たいてい毎日会う人からは来なかった。",
+              "半世紀後、この主張は大規模な実験で検証された。2022年に『Science』誌へ発表された研究は、LinkedInの「知り合いかもしれない人」推薦アルゴリズムにおける無作為化実験を用い、五年間で二千万人を超える利用者、約二十億の新しい紐帯、六十万の新しい仕事を対象として、弱い紐帯が実際に仕事の移動を増やすことを確認した。ただし関係は「弱いほどよい」ではなく、逆U字型である。共通の友人の数で測ると、中程度に弱い紐帯が最も役立った。強すぎれば情報が重なり、弱すぎれば相手が応えてくれない。効果は業界によっても異なり、デジタル化の進んだ業界では弱い紐帯の優位が大きく、デジタル化の進んでいない業界ではむしろ強い紐帯が仕事の移動を増やした。"
             ],
             "mapping": [
               {
-                "from": "孤島の中央広場でのオークション",
-                "to": "ワルラス的一般均衡の枠組み"
+                "from": "最も親しい八人が互いに知り合いで、知らせは同じ三つの扉を回る",
+                "to": "強い紐帯のネットワークは大きく重なる。友人の友人はたいてい自分の友人であり、情報は冗長になる"
               },
               {
-                "from": "超過需要に基づいて価格を呼ぶオークション係",
-                "to": "タトヌマン（競売）調整プロセス"
+                "from": "姉の家賃と師匠の骨べらが阿澄を支える",
+                "to": "強い紐帯の価値は信頼、感情面の支え、実質的な助けにあり、新しい情報にはない"
               },
               {
-                "from": "激しく揺れ動き収束しない価格",
-                "to": "動態システムの不安定性と発散"
+                "from": "年に一度しか会わない阿渡は、船乗りや港町や海図屋の輪の中にいる",
+                "to": "弱い紐帯は異なる集団へ伸び、自分の輪にない非冗長な情報を運ぶ"
+              },
+              {
+                "from": "港町の知らせが渡る道は、この一本の細い糸しかない",
+                "to": "橋、あるいは局所的な橋。二つの集団のあいだの数少ない、または唯一の通路であり、橋は弱い紐帯でしかありえない"
+              },
+              {
+                "from": "付き合いは薄くても毎年顔を合わせるので、紹介が通る",
+                "to": "中程度に弱い紐帯が最も役立つ。新しい輪に届くほど遠く、応えてもらえるほど顔なじみである"
               }
             ],
             "limits": [
-              "このモデルは均衡が達成される前に取引が行われない（非均衡取引の不在）と仮定しており、現実の価格不均衡時の実際の取引が終点の経路依存性に与える影響を無視している。"
+              "弱い紐帯が自動的に橋になるわけではない。自分の輪の中にいる顔見知りは同じ冗長な知らせしか持たない。大切なのは付き合いの浅さそのものではなく、紐帯が集団を跨いでいるかどうかである。物語は輪の境界をはっきり描くが、現実のネットワークは重なり合い、アルゴリズムが届く情報を選別している。元の調査は54人と小さく、ボストン郊外の専門職と管理職だけを対象とし、会う頻度は紐帯の強さの粗い代理指標にすぎない。最後に、強い紐帯が役立たずなのではない。信頼や保証、長期の世話、複雑な助けが必要なとき、支えてくれるのは彼らである。弱い紐帯が勝つのは新しい情報の競争であって、すべての競争ではない。"
             ],
-            "takeaway": "価格のナビゲーションには時間と安定したフィードバックが必要であり、調整が急ぎすぎたりフィードバックが破綻したりすると、見えざる手も道を見失う。",
+            "takeaway": "最も親しい人があなたを支え、顔見知りが広い世界の知らせを届ける。どちらの紐帯にも、それぞれの仕事がある。",
             "sources": [
               {
-                "label": "Walrasian General Equilibrium - Stanford Encyclopedia of Philosophy",
-                "url": "https://plato.stanford.edu/entries/economics/"
+                "label": "Granovetter, The Strength of Weak Ties, American Journal of Sociology (1973)",
+                "url": "https://doi.org/10.1086/225469"
+              },
+              {
+                "label": "Rajkumar et al., A causal test of the strength of weak ties, Science (2022)",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/36107999/"
               }
             ]
           }
